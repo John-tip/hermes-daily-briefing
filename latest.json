@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "generated_at": "2026-08-15T08:10:17.109733-06:00",
-  "date": "2026-08-15",
+  "generated_at": "2026-11-29T15:17:15.976326-07:00",
+  "date": "2026-11-29",
   "news_window_hours": 24,
   "weather": {
-    "headline": "Patchy Fog then Chance Showers And Thunderstorms",
-    "detail": "Patchy fog before 9am, then a chance of showers and thunderstorms between noon and 2pm, then showers and thunderstorms likely. Partly sunny. High near 82, with temperatures falling to around 79 in the afternoon. North wind 3 to 8 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
-    "tonight": "Chance Showers And Thunderstorms",
-    "high": 81,
-    "low": 63,
+    "headline": "Mostly Sunny",
+    "detail": "Mostly sunny. High near 50, with temperatures falling to around 45 in the afternoon. South southwest wind around 6 mph.",
+    "tonight": "Mostly Cloudy",
+    "high": 50,
+    "low": 35,
     "source": "https://api.weather.gov/gridpoints/BOU/63,62/forecast"
   },
   "calendar": [],
@@ -18,224 +18,209 @@
     "sports": {
       "Broncos": [
         {
-          "title": "Broncos stock watch: Risers and fallers from first preseason game - Broncos Wire",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbzFNeXRFLS10U3hQd0doRjdQSGtNYkkxbUZhUWhOWnBPbFdYQU1LNDQ1bmpKZTdOT0FYdEktaWc5OXZzZGNFVDhSV25ESHMzWTFOclVnSjVJekJacWItMkduQkNUR3VqQU1WRkhkd182M0t6Y2NBR1FuQzdwMmlNN2hlRnNfVWxoV3JNVEtwLUVWREd5U1E0VHV0Zng4aVRSUV9BbFVQODBaTXlZQ0lxSVRMOVdBaEtMQ2pQYkJBOExscHpIY0JfMkhaZkJqWmM?oc=5",
-          "source": "Broncos Wire",
-          "published": "2026-08-15T07:01:00-06:00",
-          "summary": "Broncos stock watch: Risers and fallers from first preseason game &nbsp;&nbsp; Broncos Wire"
+          "title": "Broncos could bring back a Sean Payton favorite at the perfect time - Predominantly Orange",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSXVvRDg4dFRnWlEzcDNyNnlNNjBHTUtsRDQxQ3NtbmtLTEcwbWM2a3hqS291SHR2VGJKLVd6RzBwMHdBRFdrd2ItZUg5YW9SS2RnWVo3ZlRscG91YjFlNDZlWHVtWXVmZHlybTNUZlJFaXA2Ujc1aV9mZ054U3VRdGxxYzZMaGFlYWFXenhTcHIxMl9Hd05FdFNqVmZtczBzVy1RQVFDaTRLXzI5azdleTJB?oc=5",
+          "source": "Predominantly Orange",
+          "published": "2026-11-29T12:46:25-07:00",
+          "summary": "Broncos could bring back a Sean Payton favorite at the perfect time &nbsp;&nbsp; Predominantly Orange"
         },
         {
-          "title": "Game Breakdown: What happened in Falcons' preseason game vs. Denver Broncos - Atlanta Falcons",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0I5Vmo0OHZKMXVyLUF3NTJCN0VPb3ZQQzlfWnZid2dVRm5ITExuMThWdmlRUmZYUDI0eGhJbF9ydGp2Qk1zUVJNanp0VjlVSThkTm5GZnhDdzY2ZVpSMXBhWExxeGZ3Q0l1YW5XeHpfT014SWUxRDE2cjRoRm93cjhwWFY4MHhRNGY3T3l6cnNJODJjZS1mUkpTVF95dy02dkU0?oc=5",
-          "source": "Atlanta Falcons",
-          "published": "2026-08-14T20:24:12-06:00",
-          "summary": "Game Breakdown: What happened in Falcons' preseason game vs. Denver Broncos &nbsp;&nbsp; Atlanta Falcons"
-        },
-        {
-          "title": "10 Bite-Sized Takeaways From Broncos' 27-7 Rout of Falcons - Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3VCX0duUW5XQzRfRTZOTTU1Nl9lNkk1Yzg5QzZYN1EwMlNvbVkyU1U2T29KSmx1eEJzNnY0c0hNeDd1V1FrLW5zTUhYUjk2R2MzOHZQX3ZCZWVzSGdNN1gzajk1cGx0b2xJRzhaOWo4dVV4LXpfdUJ6dmI4SzQ3cmMteG1lWjNrMG1tMGNaZTNiZUY1cGNoUQ?oc=5",
+          "title": "Maybe the Broncos Were Right All Along About Daiyan Henley - Sports Illustrated",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGV2U3prQ2xOZWh1dTEwM21mS3BPNlVoUG5ka3BFX2dXSWtJdF9ERlNGVDhYYXRITVlGa2NpRExrVnBPc195MkpjS0dTT25HRW9PdUVEeGR4b2R4aUpISTBiSGFUMWptVml0dnlqT0ZPaXd6WnFiLWF1ZERlMXZXRGpmbEwzZDEyOFNfQkVrSG4wYmJYWFlpUmdR?oc=5",
           "source": "Sports Illustrated",
-          "published": "2026-08-15T07:00:02-06:00",
-          "summary": "10 Bite-Sized Takeaways From Broncos' 27-7 Rout of Falcons &nbsp;&nbsp; Sports Illustrated"
+          "published": "2026-11-29T14:48:16-07:00",
+          "summary": "Maybe the Broncos Were Right All Along About Daiyan Henley &nbsp;&nbsp; Sports Illustrated"
+        },
+        {
+          "title": "Denver Broncos face a defining stretch after getting humbled by Pittsburgh Steelers - Mile High Report",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM3NuOEJudjByODEzRUQyUDFOQVBBVEhIOHhZYnJZSmpobzg5SUlwRzBPMWVPc2N2eFFDc0FST01HSnNTNnFKNTZHSnVtdUswTm84YVR0bFc1UGljdEFvZ1NYSkZ6cS1FcWtfZGM3UVh6dThHblJ3dFpqeVBrZVladXpXU25sWnZqNUFNWll4RTdfM2hBemp0c0JOc1JSVTFSRXRlUE9fYVh3UDdJTEdETGJPdXBJNFM2SzROc1RkbmdKcEw5SUE?oc=5",
+          "source": "Mile High Report",
+          "published": "2026-11-29T04:00:00-07:00",
+          "summary": "Denver Broncos face a defining stretch after getting humbled by Pittsburgh Steelers &nbsp;&nbsp; Mile High Report"
         }
       ],
       "Avalanche": [
         {
-          "title": "Avalanche Legend Joe Sakic Is Putting the Skates Back On - Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0p2WmsycXhqWjJENFpySkhOOHJQTjlpNUstWWY5ODU1QWtiSTNfWmxmbXJhNzdoVmRScDlWYUhfUV9VYXRscFVHTWx5TWp1R0l0Zk5nb1JBcW9nWjJFblN1M3JUMlVvS1Qxc1lGVkF2dVdZcGJTajAyRlBNYmxGWnlhMlBCTHd6YXpPaDJNQi1WQ3pza3Rr?oc=5",
-          "source": "Sports Illustrated",
-          "published": "2026-08-14T19:38:13-06:00",
-          "summary": "Avalanche Legend Joe Sakic Is Putting the Skates Back On &nbsp;&nbsp; Sports Illustrated"
-        },
-        {
-          "title": "Avalanche Mailbag: How Will Colorado Handle Its AHL Goalie Competition? - Colorado Hockey Now",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2RIQmV5bUgzQlU5TmxxMlFnNXBnWWxySmRKQ2VEa2ZueVdVdFhWaVpvUGgzSFFmM2MxUjd1c0R2cnBWZUlncXpaTHFjR0hOVG9VZUZ1bjRJT3BFNEdwa0RuaWhmSFNnVjlwOEJSZUZwOEFmMW5XOGRPeHdkemE3Nm95Sy0zZ2xEQnFJWUlGY1hMWG4yZTFWWXNTakxFQmhYdWc?oc=5",
-          "source": "Colorado Hockey Now",
-          "published": "2026-08-14T11:11:00-06:00",
-          "summary": "Avalanche Mailbag: How Will Colorado Handle Its AHL Goalie Competition? &nbsp;&nbsp; Colorado Hockey Now"
-        },
-        {
-          "title": "Avalanche Alumni Game Features Star-Studded Roster - NHL.com",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Dd1B5T1A2ZFNqWlhrN3NBUUZESWpkOVVJZjBSS3FOS2tsa2RocHZ4azBvcUEwY2UwampqM0Y0WTRGRGRGd2piOXVHSFllMmluSS1MVGhzRUNwSFpDdXc4cW9BcHVsLW8?oc=5",
+          "title": "Colorado Avalanche - Boston Bruins - Dec 1, 2026 - NHL.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LQ1doak1KdGZZaW5scDRpa1QxM05fMmx5U2ZVVUZLcHEtMkhLeThkR080NUVqZ1ozLVpjNGpnbVdMdXJ0YkNkOEEzaG9iQVhHRVFwYWQ1VDZuMzRQSHl6bnhja3c3NXN5d0FUdnF0SkU?oc=5",
           "source": "NHL.com",
-          "published": "2026-08-14T11:01:49-06:00",
-          "summary": "Avalanche Alumni Game Features Star-Studded Roster &nbsp;&nbsp; NHL.com"
+          "published": "2026-11-29T10:02:36-07:00",
+          "summary": "Colorado Avalanche - Boston Bruins - Dec 1, 2026 &nbsp;&nbsp; NHL.com"
+        },
+        {
+          "title": "Avalanche eager to prove they can win without MacKinnon | NHL Insider - Denver Gazette",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVk5nbFBuNk1VWEd3NHZxc0RTMDBBN29VSllPRjFXazMzS2tKWWRXVHE5M2toV2RzOXA5Mi03NEZYSWxiMXQ0MUp4eVRDcllVamtreHRCQVZVZXFBOVl1aW9GRHRYVjU1VENSR21GRHV6T1UyRC1GWmxHQUNhWHVGUXFrbWloM0JIa1ZaNHk0ZGdoQ1hhWS1zWGxmdC1BdkhFeXJ5VFA5Y2h5LUt3WGc?oc=5",
+          "source": "Denver Gazette",
+          "published": "2026-11-29T12:57:52-07:00",
+          "summary": "Avalanche eager to prove they can win without MacKinnon | NHL Insider &nbsp;&nbsp; Denver Gazette"
+        },
+        {
+          "title": "Watch NHL Mini: San Jose Sharks vs Colorado Avalanche - Disney Plus",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3JBYkJNWktWZzF5WWtUUlBneGFDakJBVmVQTVA5aEJoRmxOdzFqbk5Ubm9sYXBKc3JMUzI3SnlTNXVsNk1Gb3JFdHNnNGRNdFF0RlBNdGd4UVJlckVCNXBPU2c5dkxzT3U4bFFYb084UWRSbGNxSTd6Vzh1NElKTEhKUlI2elhaTi1v?oc=5",
+          "source": "Disney Plus",
+          "published": "2026-11-29T08:16:18-07:00",
+          "summary": "Watch NHL Mini: San Jose Sharks vs Colorado Avalanche &nbsp;&nbsp; Disney Plus"
         }
       ],
       "Nuggets": [
         {
-          "title": "Nikola Joki\u0107 - NBA.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV1dGSnM3cDBGb3R4eVpkZmpkM3EwZ3Z1WmxOcTh3V0lkUE1VZkcwMHNSS0xtUGhZQi1mZ25lWGgxVDh0bUpZQnhQeWtJcU5lNm5SbG0yTEFJUEg5UWtrYjBWWkZFS2o5bVZRU3QxXzhqMnhDdVFWRk8taURnSEZETEt5NW5pTHU1MWs4ZVlSZjRlRWdRcUU3WDB2YjBZVFMzaEkwUTZ3RWdlWFNQeDYwNDZVME1mOUpPb0QtS05IRzI3d1hVb0tmWmRuWQ?oc=5",
+          "title": "Denver Nuggets vs Toronto Raptors Nov 29, 2026 Game Summary - NBA.com",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5aVlxUzdtVkhuSk1QLUJBdk5ILTZUMkZTV1hpaG9nWUdSRkdaV2dyNF9qaUJfaF9LOGtab2FOSnI0cFBiQmhmdWdJMkJJTGYtamFUdWg3R3IyQQ?oc=5",
           "source": "NBA.com",
-          "published": "2026-08-15T05:08:16-06:00",
-          "summary": "Nikola Joki\u0107 &nbsp;&nbsp; NBA.com"
+          "published": "2026-11-29T09:20:45-07:00",
+          "summary": "Denver Nuggets vs Toronto Raptors Nov 29, 2026 Game Summary &nbsp;&nbsp; NBA.com"
         },
         {
-          "title": "Why the Denver Nuggets\u2019 Schedule is More Favorable in 2026-27 - DNVR",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXpIaERWWGRkMFJuczhPQVU0YmxmZlJqMlNEX0RWbmxtbFpxa3RFNnFiaEx6dHNjd2ozQjRWaS1aLTJqa0FuNjY3UUJnSXplYUJGb0ZJS2tuMmhiYkNPMXd2TVhyNnFWS2tfOFU0SHVySGJVNEdrd3p3?oc=5",
-          "source": "DNVR",
-          "published": "2026-08-14T15:40:34-06:00",
-          "summary": "Why the Denver Nuggets\u2019 Schedule is More Favorable in 2026-27 &nbsp;&nbsp; DNVR"
+          "title": "Denver Nuggets @ Toronto Raptors: Live game updates, stats, play-by-play - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NR2tYbG4zWkx5WGExSnBFOHcwQnMtdlZ2UmNWYTJ4Nkh6cl90Qk1oamxLUmxWbDlNVHJGRk5XbUMxRDV5WDNLMGVrLUNKSWtWR1BVeHRobl8xMmJnUjJ5NUl2Vk5idlM0THVGUUpqS0VCdzNRMVFlcjV1QQ?oc=5",
+          "source": "Yahoo Sports",
+          "published": "2026-11-29T12:05:48-07:00",
+          "summary": "Denver Nuggets @ Toronto Raptors: Live game updates, stats, play-by-play &nbsp;&nbsp; Yahoo Sports"
         },
         {
-          "title": "Could the Denver Nuggets Land Kevin Durant? - lindyssports.com",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaam5ZZ2J2d1pHeC15eW5GbnhvNVBtTllVNklNSEZ0TXo1ZnZEdTd4OGVJNG95blNxa1VwTXczZk45UmllTV9vTndHWkxwYlNXOUhYRzhmbkFtUm05Sm1UdHd3YngxUXozbkgwdkIyaUNsZmp6MUFLcGhvdw?oc=5",
-          "source": "lindyssports.com",
-          "published": "2026-08-15T07:27:29-06:00",
-          "summary": "Could the Denver Nuggets Land Kevin Durant? &nbsp;&nbsp; lindyssports.com"
+          "title": "Denver Nuggets @ Toronto Raptors Odds - FanDuel Sportsbook",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcFRCTmxkbUVCUmVqRk1vNE5ua0V6QnUtZzc2R2hzeWlEblllV2o4bTRxUE94M2hpWUdxT3JBdGNneThpbEFIT3pzdDBOSWhHYjRwbDQ0Vlp2V1FYZmlUM29NczJGLWw0bFlEOHdEQ1FOR04wX1JfRWZzTmU5OGh2M3ItOVE3RFVLYWhBYW51N2Y?oc=5",
+          "source": "FanDuel Sportsbook",
+          "published": "2026-11-29T10:37:43-07:00",
+          "summary": "Denver Nuggets @ Toronto Raptors Odds &nbsp;&nbsp; FanDuel Sportsbook"
         }
       ],
       "Rockies": [
         {
-          "title": "Colorado Rockies at San Francisco Giants Game Story, Scores/Highlights - 08/14/2026 - MLB.com",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wWnVHTG1fcEhLM2liMmxqZjVYU0lteXItY0ZvQnAxS0ttdXdOR29TUURfYm05eEFLYzdiWFh1LWp0MTZfR0p0dmlXN1lFcmlm0gFQQVVfeXFMTjBadUdMbV9wSEszaWIybGpmNVhTSW15ci1jRm9CcDFLS211d05Hb1NRRF9ibTl4QUtjN2JYWHUtanQxNl9HSnR2aVc3WUVyaWY?oc=5",
-          "source": "MLB.com",
-          "published": "2026-08-14T20:32:18-06:00",
-          "summary": "Colorado Rockies at San Francisco Giants Game Story, Scores/Highlights - 08/14/2026 &nbsp;&nbsp; MLB.com"
+          "title": "Left-hander Patrick Sandoval and Colorado Rockies finalize $42 million, 3-year contract - Your Valley",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVnlsUE9iSWZ5LUFSZi1vQ2tWLWtvRVBnM2ctMUNDejdBcjZqRnp6TGx2N0x3UHJ5bU1JWjFpeEdwdUpGMmVsNXd5Y3ptN3g0aXN1QlcwbFVKRDlGV2FyRERmQTc4RlAxNWV1ZkNSbGx0d0pPM0NuZDgxMjZjX1JzYV9TT3piVUI3ZlM0bjZrQlFHTVBtZUEwZDRPb2QxYmdvYVd1UEVTa2JrbmRBTHJfV0NLdW5mN3BkODNVVTR0ZUIxa0htSFE?oc=5",
+          "source": "Your Valley",
+          "published": "2026-11-29T15:05:10-07:00",
+          "summary": "Left-hander Patrick Sandoval and Colorado Rockies finalize $42 million, 3-year contract &nbsp;&nbsp; Your Valley"
         },
         {
-          "title": "Saturday Rockpile: Connor Norby could raise the bar at second base - Purple Row",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbkxXTGNHV1RPZDhMNXd5Sy05S05GVm41TzJkdXhiU3NMS3lWY2FLYzJaME9VdFNSQ0toblhuVXRZQy1RS0Z3MlNjdHQ2MFg5LURQTXlsbW4zM0tjeW9BX0VWWEJWeFpWaW96UzMwaFpIR0RkREZfRU5Sa1FsWjRSQWlaRzlUSmdaUVZjSXZ0VmlZLWsydGVOZ19WVHVKZU1BeUNmUQ?oc=5",
-          "source": "Purple Row",
-          "published": "2026-08-15T06:00:00-06:00",
-          "summary": "Saturday Rockpile: Connor Norby could raise the bar at second base &nbsp;&nbsp; Purple Row"
+          "title": "Rockies vs. Pirates (Aug 27, 2027) Pregame - ESPN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfU2s5NmdGcmp4WktZX3FobngwS05WZW1ISC1mbktpSzBDSWFHY3ZQeDlQTUZUNHZ0S29hUFhsTml4cjZaR2V2bF9LTlhPaW9tekUyTDhmYW9udjRhU3c?oc=5",
+          "source": "ESPN",
+          "published": "2026-11-29T09:11:03-07:00",
+          "summary": "Rockies vs. Pirates (Aug 27, 2027) Pregame &nbsp;&nbsp; ESPN"
         },
         {
-          "title": "Riding high, Rockies try to take down Logan Webb, Giants - Field Level Media",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUFiUF9CTzNfRUFNRnJMYVJUZjNPR0VjUW9iOEs3NjI4a1puekNPX0dFWkhnLXlfMUhXNzVieW5WaE02N1k5TGJZbl8wWWJIcmFick5WOXhNSU4wSlVsQnBycG5oMk9Gb0tDMi0xeGlzZWtqM0pYckxaZ3c4bURjSGtGWVpjM3NrT1RKc2tjdlc?oc=5",
-          "source": "Field Level Media",
-          "published": "2026-08-15T06:07:34-06:00",
-          "summary": "Riding high, Rockies try to take down Logan Webb, Giants &nbsp;&nbsp; Field Level Media"
+          "title": "Rockies Add David Peterson, Patrick Sandoval in Surprise Signings - Just Baseball",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ093MVdnMVRwWUw0YnFHbnFtOER0b0dMTFVXYVFvQWtDTjQzQVA2ZlJpX2NybkRCMlAxUnZNMHNzVjE0THZyTUVvVzdzM05qZ0NhYXU0a0sxUlFmZ3NzSS1nSko3My1TWExQSTZMbkxoUW5UTnRfMnBlRGV5anpvdHBPRUJILWo0Z0ZoVFNZdkRwd0xrQnd5TmtXaw?oc=5",
+          "source": "Just Baseball",
+          "published": "2026-11-29T08:40:31-07:00",
+          "summary": "Rockies Add David Peterson, Patrick Sandoval in Surprise Signings &nbsp;&nbsp; Just Baseball"
         }
       ]
     },
     "us_news": [
       {
-        "title": "Woman charged over vandalism of Washington's World War Two Memorial - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYjFaTHNGZGVubjNGRTN3Qzd5aFpYcHlfdjJqUmhncXdiNXkzZWlLdk40NHpXUkhaWUQtbHNNRk9JX0xmSFQtejVod0I0X1VRUlBURFc0NmtIclB5cnZvSEdKMlVzSjJ0ZHNtZDVYWEYzQW42UFhtSEpObWxJSHpseS1zYnpYNENtZ2ZfU1ZsU3JnbUc4MzhNblJ1d2dpWEl2VzZPQVRHdzdzQWxiWjlmS243aWV2b1kyZWNvTTNWT1B6dw?oc=5",
+        "title": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false' - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
         "source": "Reuters",
-        "published": "2026-08-14T15:33:52-06:00",
-        "summary": "Woman charged over vandalism of Washington's World War Two Memorial &nbsp;&nbsp; Reuters"
+        "published": "2026-11-28T16:27:00-07:00",
+        "summary": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false' &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "US wants Netanyahu to condemn settler siege in Palestinian village, officials say - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGowTHQxV1lGUC1MamNySDBPMHpVUWJFM0pMVUh1NGRJbEd4b2ZVenhuZ05zZVBwQ3k2UTdlSUotTjNzYTNlNWo5LUw4cXlHbHZqdVp6RzBQVHB6NWpyemwyVnU3VHJ1YXdublVtN053TVFTcGJoNkdabjR3cDc0ek5sNDh5Tl82YzAxZHhUQzFVT2k0bFR6Z1VJWkVNTTVaem1pZmZ4WUkyTGNIWkg3Q25CQm0ydVJVeEdr?oc=5",
-        "source": "Reuters",
-        "published": "2026-08-14T12:23:56-06:00",
-        "summary": "US wants Netanyahu to condemn settler siege in Palestinian village, officials say &nbsp;&nbsp; Reuters"
+        "title": "Washington beats No. 14 Oregon 33-27 in 2OT to leave Ducks out of Big Ten title game - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa3RVRmZXaXl4ZXduZEdFb3QyR19EZGhja0tYTWE0bTRkbmhrWlh6WW41MGpreHRlWjFhWWtuUl9WdmlMY21XeWpyUnVYRlBxamFUZEpiYjVwcFRwTFZQUzNQa1lISDFTMGdrQXYzaTFSel9RWUk2TWRoS0szb216VjNKcWwxck1VWFZn?oc=5",
+        "source": "AP News",
+        "published": "2026-11-28T23:02:00-07:00",
+        "summary": "Washington beats No. 14 Oregon 33-27 in 2OT to leave Ducks out of Big Ten title game &nbsp;&nbsp; AP News"
       },
       {
-        "title": "Hormuz traffic slows further after US threatens more economic pressure on Iran - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcUdkcXFHNHlWMzdKeGE0QzFWU2FRNTl4aHYxMk5VNEU1REROam1XMW5hQnVPMlVCOHV5Y1k5X2N6eEx1UlpJOExJVFlXQzU5bWE1LXE1ZndpQUtpeFpVb2FoWUhlODVPWUVxeTNwcjNXQXRzMFloclJMNFBqNDJiUmFjam1kODNyQ1BvYU90dmptbG1mLWd6enN6dDZRb2JiRFg2TGdNSzJaM1g1c2xPd0lqTFBSblp6RGFKWktyVkI3dEVRMmJqNDdfLUc?oc=5",
+        "title": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRjlkX0JTWGVEOG80WjBPTnBfR2paWDluRWFjcWtuYjI3dnFjQlpjRFZEeHM4enZJNEM0a0V6STVLMlpTdV9wUXRPWnlLT1RxYXBLd3VsRXFlU2dVVGR4Z1FXVWdueXdvZUtFbEEtWGlqbFVYdEtVZ0Q1WkUxbjhqUGlrYmVIbmR5b1dDVmtkUXB6M2lZZmtwRGhBZWplcDR0VzJCbDhRdWVQY2dpZ1kzMjM1c04yMllVQzFIRmIzQkFKaGlB?oc=5",
         "source": "Reuters",
-        "published": "2026-08-14T16:36:06-06:00",
-        "summary": "Hormuz traffic slows further after US threatens more economic pressure on Iran &nbsp;&nbsp; Reuters"
+        "published": "2026-11-29T01:21:50-07:00",
+        "summary": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "EXCLUSIVE: US to tell partners they must pick sides in AI race with China - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQm05M3ZscW8yb1Jfdkw2QUl4Y2RzOWVXWlQ5ZzNIX0JhcnJlb1VIaHlmeFhJM082VUpua05SY3lQcVotUi1xVFVKSURVRVNBX3djVzE5M3Z6RmxDTHo5WWNsSEs2MU5RS0JaVnNfdWZwZDAtaURZUW1rNTJoYlZJWUdXZ2lSelRMV2RTdVpIQVRnMW0zTWlNU3NKbGtLU3R6cjNUTkZmUQ?oc=5",
+        "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
         "source": "Reuters",
-        "published": "2026-08-14T15:53:39-06:00",
-        "summary": "EXCLUSIVE: US to tell partners they must pick sides in AI race with China &nbsp;&nbsp; Reuters"
+        "published": "2026-11-29T12:13:52-07:00",
+        "summary": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Son of former Mexican president says US revoked his visa - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa3Y1Vi1LUVJ3aWlaQVNWaEMtcUJ0YWowZ3dwSUVIZm05d2ZWbkk5OXUxU2Q0RkdodmR2a2xuamRwYXJWMjZWMVVpRV84YlhyVEg4Q0ZhOG1RY0xBSzVseXhzeTY4bkc3ZTRHMllZVDB2UU9EQm56TnpPck5WYmNNR1JkZnVCYkJwbUFZMkwtY0lPM2JIdERWa1VaLXRjYTh3OVNCN1lMOA?oc=5",
+        "title": "Kremlin says Europe hindering Ukraine peace prospects - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjRGR0tZREt5WndKaGFGNnF1U0EtVTIxdlRqQkZtN0xkeGZfSkRIeEhOdlpITmpydkFRN2UtWDJjdVZJTkVDRGxtaXF4bmE5MGJvOTd0ejE3VzUyWHBPZ1k0ejY4ZW5BVHU1bzl6bjNuQzQ5YXp4Qk5idm14YVNIcG5wVVE3MTlWYVhCb3I4ZlVUZ3N6dW5mZlpodw?oc=5",
         "source": "Reuters",
-        "published": "2026-08-14T10:43:55-06:00",
-        "summary": "Son of former Mexican president says US revoked his visa &nbsp;&nbsp; Reuters"
+        "published": "2026-11-29T14:07:48-07:00",
+        "summary": "Kremlin says Europe hindering Ukraine peace prospects &nbsp;&nbsp; Reuters"
       }
     ],
     "world_news": [
       {
-        "title": "US regulator approves bank charter for Trump-backed crypto company World Liberty Financial - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHAzWlJUdUZ3VndvNDNVbU1vRjMwalBSZUxCVHVwWFBaWnJuend3SXZVMDI3YjA0c2F6SWh2emFEM2lPRWtOWV85MmRRTlYxUWxBbkE4S0dha0toS2xnVXh5UmVNcGxzWWxOQzlrRGRGLW03UGxSa2ZLLUk5SjRlX041LWFWdEV0cDJwLUlKZGlVU1FEbWV5SFYwZ0w1bGVOeW9HWTRtV1pvbkZ6TDNNZ183eXFTTWVmZ0E?oc=5",
+        "title": "China responds to Taiwan local elections with new call for 'reunification' - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
         "source": "Reuters",
-        "published": "2026-08-14T16:06:05-06:00",
-        "summary": "US regulator approves bank charter for Trump-backed crypto company World Liberty Financial &nbsp;&nbsp; Reuters"
+        "published": "2026-11-28T18:15:00-07:00",
+        "summary": "China responds to Taiwan local elections with new call for 'reunification' &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Photos show the World\u2019s Ugliest Dog Contest in California - AP News",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcngtVnUtREVpMDVKR1RTZUlHRDcxRGM5enJDWHphQVdsUElnbHNUZkFCMF8xZkprREhEYkJ0emp5cEJoT2dFdkU2cmFQNnZEWjMtUVBLbEhVMWlYVmJUeW1wMDA0bWdjMXBfMndvYkFXN0FwS3BzbmhtOWFwN0QxU2d6dnpXcEhUS3U1UnN5Wi1ncUxqV2Fv?oc=5",
-        "source": "AP News",
-        "published": "2026-08-14T23:07:38-06:00",
-        "summary": "Photos show the World\u2019s Ugliest Dog Contest in California &nbsp;&nbsp; AP News"
+        "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+        "source": "Reuters",
+        "published": "2026-11-28T15:43:55-07:00",
+        "summary": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "World Bank says it disbursed $200 million to Colombia for quake response - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdXl1Z1pBR3pMcThvc3JRNVlNblVoZU9OVk15ZUp4VG4zUS1GM2FGRkZzZ1M0eUhaMXh6SWt4a3VBX0NvbjcycVJOcnVOeWxoOWJ2QWJERlBoN0ZSWERTVTloTFRTZzZhbl9SWlNVMTRYa0Z6eXlNNEhzUGtXdzRpV1h1dUZwTmFfaFpUQkladGlQTDNKZmNJR3YtRzJwRjYwaU05X3lhTm02OW9nR3BzNXEzVUIxZlFMRUtDNTNB?oc=5",
+        "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNME16dkZreHR1dElTbTRJMnBjRElPTVBpTTY1dkMwNlJQZi1LTi1qNzViVDFfU3gzYzZNQnFCTExFYmVMWllvRDV4dGE0UE5RUDlrbEVfMW03a3V6WVFsSGVkOF9PZUloTG9QLXBaM1phUHlrOHd5UHQ4c1FKSWU1MmlPZ0IwaC1KalQwek9oSm9YVFg2Mko0N19tYTM5YU5jT1ZR?oc=5",
         "source": "Reuters",
-        "published": "2026-08-14T08:47:35-06:00",
-        "summary": "World Bank says it disbursed $200 million to Colombia for quake response &nbsp;&nbsp; Reuters"
+        "published": "2026-11-28T16:13:46-07:00",
+        "summary": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "France's top court blocks social media ban for under-15s - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV254M2ZlOFJMWGs3OWlkUzVERktNOU8wei1RUzFBN0xyRkZQSkhIQ0ZlR21BWkV6c1VJNjFVZ2dfLWk2MHVtMDM5MDZtLXJlN19JYVhDSzd5NlFzZjhrUVVfWm9VTUdPbWVVOXRzaUY1RzdjUlhmWm5aczVLTlR6SGlQYjhKVk5PQ1Z0SkZ6enE5ekFGa0FnaThGS0ZfVEtsWUVDeWRVOFdRZ1AxSkpN?oc=5",
+        "title": "Violence erupts in Albania on second day of anti-government protests - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5",
         "source": "Reuters",
-        "published": "2026-08-14T10:58:29-06:00",
-        "summary": "France's top court blocks social media ban for under-15s &nbsp;&nbsp; Reuters"
+        "published": "2026-11-29T09:37:44-07:00",
+        "summary": "Violence erupts in Albania on second day of anti-government protests &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "UN urges support for Afghan women amid tightening Taliban curbs - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGtNUWJianY2OGdyTkhfX1hwSkRXelM5U0R4a0FuT2xxR0ZCbV9NeTFBVE5aclNySDlCQkdaYlBuSkg5WElUTHVVeHpwRE56ZnJENUdlQ20wb3VyWlZENkxsMnpGR2tkRzhDWEc5Qk5TX3M1WEM4VklWeFlmQjVjSzNDWjFSckVNVDBHREQ5UE16RkNCQWpyR3VRdHN1eXZhUWVsei1UWGhBYzRvakZLSlJVM3k?oc=5",
+        "title": "Bondi Beach attack hero receives Australia's highest bravery award - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
         "source": "Reuters",
-        "published": "2026-08-14T15:17:39-06:00",
-        "summary": "UN urges support for Afghan women amid tightening Taliban curbs &nbsp;&nbsp; Reuters"
+        "published": "2026-11-28T16:34:13-07:00",
+        "summary": "Bondi Beach attack hero receives Australia's highest bravery award &nbsp;&nbsp; Reuters"
       }
     ],
     "auto_industry": [
       {
-        "title": "How long will software-defined cars last? The auto industry doesn't know yet - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3NHNzU3V0ItX0FYelpHSmNMMzlWLWR6U0psWUVMVVRic09wRW9ITjd5NjJsdE5wcEE4cEEtaDV5aWZGMWVJNl9GN2RQU0dTTGJPQkhwY1c1QjBPbmFnWTRlaW9mUk13ZFhMRFNCeUg1ZHh6ZUdKNzloTktySFlSTtIBhgFBVV95cUxOeUhHZDBtMFBkd25wd0Fxc0JjTTFfMjB1REN0MkFCb2FYSU4xV2xoR3pDZ2tZWWhmSmotVjE1cDJQT3VzWmdfYW5sQnhtc1kyZi1IRDBpSGhuaG9NQmtLV3Q5cTBLYXd1czVMcTJ3Y1dnN3gzS1pNZU4yRWNLYUZxWUswLXBVZw?oc=5",
-        "source": "CNBC",
-        "published": "2026-08-15T06:00:01-06:00",
-        "summary": "How long will software-defined cars last? The auto industry doesn't know yet &nbsp;&nbsp; CNBC"
+        "title": "Who Owns Who? Every Major Car Brand And Its Parent Company - Motor1.com",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TaUtjUzFrSG03N19VMDIwM1pLTG5MV25NNXdtMUxfeGJod0V0cjNTMWtfeFNkeElmTWYwanRHWHhaRnhOSkdlX3BFS0x3dmZjbUFuRW90ZmwtUWxYR1VfY2tVQ19BaXJPaDNoUUljTndXdw?oc=5",
+        "source": "Motor1.com",
+        "published": "2026-11-29T11:50:30-07:00",
+        "summary": "Who Owns Who? Every Major Car Brand And Its Parent Company &nbsp;&nbsp; Motor1.com"
       },
       {
-        "title": "How This Forgotten FWD Oldsmobile Helped Revolutionize The Auto Industry - Yahoo Autos",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU2RxYTktVlhLekotWVBfQ3pzaDVoajRFOTRteDhNLXVqdDNLUDdGNHNncGJwdGtKbWozSXI2czZXdkJIbWx5OGdNSjhMMTBheWhsMElkLTM2UGVzamNyVTJtUHN3dGpuQjc2eXJXemNjVHE4MndmNGxqdHlGTnBiSGpuU2ExZG94VFBoaGdHYVBGREhta1VMRDZjWUdlZHBhOFRNcXU4V2paN1FIWjZqX3MwN2VrQQ?oc=5",
-        "source": "Yahoo Autos",
-        "published": "2026-08-15T04:45:00-06:00",
-        "summary": "How This Forgotten FWD Oldsmobile Helped Revolutionize The Auto Industry &nbsp;&nbsp; Yahoo Autos"
+        "title": "Why CATL remains the automotive industry\u2019s battery powerhouse - Automotive News",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0x0OUZlTXpmdWZJTG1mbldlOVU2QnhiVVdXVWd4MXA4TW9EQkQzclcwWlYwcDBHdnJWNlBjc2wycWJGSF9xb0ZfLTNRNlRfWEVEaGUtNmpxd3hxbGxtdnNXek8tQmxVRFZwOXZ1RkhjU0FJZnkxS0E0bVN0MnVidWZaWEc2bnZ6MEZidEN6NjRvQQ?oc=5",
+        "source": "Automotive News",
+        "published": "2026-11-29T04:00:00-07:00",
+        "summary": "Why CATL remains the automotive industry\u2019s battery powerhouse &nbsp;&nbsp; Automotive News"
       },
       {
-        "title": "Germany news: Car industry hemorrhaging jobs - dw.com",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTkMySHZod1F6eDk0WFFFZFZFMU5PaDR2eml0aUJrcFV0R0RMLWJkY3NFenZuNU1EZWtqZVFCR3czTkE4dXRBRzNQNDNJVUVYZV9PTVNwTHFUWExVczRRU1dlM0tVWHJrazlXcDl2eWQxNm9yQzFsVk9MZ3NGZXZSLUc2eGYzZw?oc=5",
-        "source": "dw.com",
-        "published": "2026-08-14T21:54:14-06:00",
-        "summary": "Germany news: Car industry hemorrhaging jobs &nbsp;&nbsp; dw.com"
+        "title": "Korea\u2019s auto industry faces its toughest reinvention yet - Korea JoongAng Daily",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMThnMmFKVE5KbEtSRkZwbWU0cHEwZUJtNDExMWEyN0xRT0JUMmwzMDQ5ZkdZR0xpc25EVlpveEpUb2FSUDdESW5ZblpNa0k4UnpIcmhMZFFqOVpLMTZWNUgtQjViZ3ZYMDhFREhjWWl0RE1OaGNZSTJYX2FZNXBOV18zbzRzN0dvOW5wQjB4cVpTeEo5dEt2NW5raWNTbTFEcnFnREtfTQ?oc=5",
+        "source": "Korea JoongAng Daily",
+        "published": "2026-11-29T08:05:15-07:00",
+        "summary": "Korea\u2019s auto industry faces its toughest reinvention yet &nbsp;&nbsp; Korea JoongAng Daily"
       },
       {
-        "title": "From assembly to production: Azerbaijan\u2019s auto industry gears up - Analysis by Khazar Akhundov - Caliber.Az",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWZPbXRYS2lFRmJhdW5NTjVia20wVTZydWFzWFlfNWlLN2w4SkZVaVk5b2k5YVZabVl2OFRfTHFGYjk4U3R2ZndmLTg5SDR5V0dHd29zWjhFb0NpcFI1TmdTYVpOOWg5OF9EU0k2S0FwOUlaNmZ3dDIxdkpEc2VvT2RDR3ZyZlctUFpfanVwMnJaYjNv?oc=5",
-        "source": "Caliber.Az",
-        "published": "2026-08-15T01:15:08-06:00",
-        "summary": "From assembly to production: Azerbaijan\u2019s auto industry gears up - Analysis by Khazar Akhundov &nbsp;&nbsp; Caliber.Az"
+        "title": "The Car Industry Has a Seat-Belt Problem It Can\u2019t Fix - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQXlWN3k3cjRDV1Vpb1VjNHlpbGp0MTVnV2VVSDVxSWZFOW5PblZSbkthNmhnaDJaV1h4TE1pOHhTNDJiMVlab0E5d3dLck1zb2tnYUhYcnFIR0pWeGxtYnpzZ2M5Nlc1RVlWQm1rYVg3dThEaVU0ZmRnOERDandQclVNYTN1UEZCakVkbUt1aXhPV05SZDV2eG5OSUV0NmM?oc=5",
+        "source": "WSJ",
+        "published": "2026-11-29T13:07:38-07:00",
+        "summary": "The Car Industry Has a Seat-Belt Problem It Can\u2019t Fix &nbsp;&nbsp; WSJ"
       },
       {
-        "title": "42,300 Jobs Are Lost In The German Auto Industry - AUTOJOSH",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xSnQxTTdMRnNpaHZQenljUzZjRzZzWTBBTXVFdkZkcWRMQ1FzdmFZbURsLUZZU3EyWHpvQ1lKYXBhX3QxWml2b3gwbkRhWmxVLUl1R2NFOVFmOTR5amhHWmRIZ2FVSGc4aDBoeUZacUt2RDQ1M2xLYg?oc=5",
-        "source": "AUTOJOSH",
-        "published": "2026-08-14T15:09:45-06:00",
-        "summary": "42,300 Jobs Are Lost In The German Auto Industry &nbsp;&nbsp; AUTOJOSH"
+        "title": "MURDOCK: Changing lanes on our Auto Pact partnerships - TownAndCountryToday.com",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb29pZTFQNWJsSEo4UEhqRnRlQXRVS0Z2LWdtb3l4Z2tyVDVmMU81VnBCeEd4VzZRTVNqaWsyYldyZVlrMTg1WXFEWlJyZV9YUkl2NXlqTnRjWUZGcWNjWlJpajhhY3p2SjZOMzNCLVJzTFNiSmY2UzlMTG9QN0JzdTMzXzNPaFJMRHQtdThtcnhRWndXRmg3V2Y4cVJGdWw2NERCSTExSnQ?oc=5",
+        "source": "TownAndCountryToday.com",
+        "published": "2026-11-29T12:00:00-07:00",
+        "summary": "MURDOCK: Changing lanes on our Auto Pact partnerships &nbsp;&nbsp; TownAndCountryToday.com"
       }
     ],
-    "auto_software": [
-      {
-        "title": "The Internet Changed Automotive Retail. Will AI Follow the Same Path? - Cox Automotive Inc.",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzZXMmE2VTVTaXpMdy1DV3BvYU1jaUlSS2F4WmExcktDR0c3d1pJU1g4WGF6TFZNNkVBNERhMmFPRXlpeW9Sd0RSZWJrYk1hN3FINnEtdHJ5dUJLZ1c4a05OS1NvQXdSNkFmd2ZzX0VNYjZITUNFZjNJQkxzb0xsR3Ata0ZHZ1R5Q3E5aldaaXQ5X3pzZTJ3S0FZN08xWVVqNkxtRV9Vdw?oc=5",
-        "source": "Cox Automotive Inc.",
-        "published": "2026-08-14T13:32:13-06:00",
-        "summary": "The Internet Changed Automotive Retail. Will AI Follow the Same Path? &nbsp;&nbsp; Cox Automotive Inc."
-      },
-      {
-        "title": "Tractable\u2019s LumaScanner Integrated Into Tekion Automotive Retail Cloud - TipRanks",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHVqVjZuOG5uMDZOOGVnMWViSXpCclpSbDdmTnEtdmVpWUROZFltTXk0a3BOQlRpenlmdnZSS056LVhwV2oxczIxUlFRRHY4dzJpV1YxVGJVbnEwZUFFZ2ZNNWZwbWVfc0xPenBHUDRXc092OEkxN0JqbFlFM1Brcms1T0pENkFuQVctS192X212OFFyYmQ3ZUpPdnUxUWxQeEJlRW54Y29aeHpmc3QzNnUtVVpPYi1o?oc=5",
-        "source": "TipRanks",
-        "published": "2026-08-14T18:26:28-06:00",
-        "summary": "Tractable\u2019s LumaScanner Integrated Into Tekion Automotive Retail Cloud &nbsp;&nbsp; TipRanks"
-      }
-    ]
+    "auto_software": []
   },
   "component_status": {
     "weather": {
@@ -330,9 +315,9 @@
     "auto_software": {
       "label": "Automotive SaaS / Dealer Software",
       "status": "ok",
-      "candidate_count": 7,
+      "candidate_count": 5,
       "target_count": 5,
-      "count": 2,
+      "count": 0,
       "queries": [
         "vAuto OR DealersLink OR \"Cox Automotive\" when:1d",
         "\"CDK Global\" OR Tekion OR DealerSocket OR Dealertrack when:1d",
@@ -350,7 +335,7 @@
     "us_news": 5,
     "world_news": 5,
     "auto_industry": 5,
-    "auto_software": 2,
+    "auto_software": 0,
     "sports": {
       "Broncos": 3,
       "Avalanche": 3,
@@ -359,51 +344,147 @@
     }
   },
   "deduplication": {
-    "duplicate_count": 12,
+    "duplicate_count": 14,
     "dropped": [
       {
         "section": "sports.Avalanche",
-        "title": "Video - Valeri Nichushkin Drops A Bombshell On The Avalanche: \u201cOne Of The Oldest Teams In The League\u201d - The Hockey News",
-        "source": "The Hockey News",
+        "title": "Nelson has hat trick, Avalanche stay hot against Sharks - NHL.com",
+        "source": "NHL.com",
         "duplicate_of": {
           "section": "sports.Avalanche",
-          "title": "Valeri Nichushkin Drops A Bombshell On The Avalanche: \u201cOne Of The Oldest Teams In The League\u201d - The Hockey News",
-          "source": "The Hockey News"
+          "title": "Nelson's Hat Trick Helps Avalanche Defeat Sharks 6-3, Extend Win Streak to Four Games - NHL.com",
+          "source": "NHL.com"
         },
-        "reason": "title",
-        "score": 1.0
+        "reason": "summary-overlap",
+        "score": 0.643
       },
       {
         "section": "sports.Nuggets",
-        "title": "One Big Reason Emerges Why Nuggets Might Not Re-Sign Peyton Watson - Sports Illustrated",
-        "source": "Sports Illustrated",
+        "title": "Denver Nuggets at Toronto Raptors: Game Preview and Best Bets - Mile High Sports",
+        "source": "Mile High Sports",
         "duplicate_of": {
           "section": "sports.Nuggets",
-          "title": "Nuggets' Latest Contract Offer to Peyton Watson Emerges - Sports Illustrated",
-          "source": "Sports Illustrated"
+          "title": "Denver Nuggets @ Toronto Raptors: Live game updates, stats, play-by-play - Yahoo Sports",
+          "source": "Yahoo Sports"
+        },
+        "reason": "summary-overlap",
+        "score": 0.643
+      },
+      {
+        "section": "sports.Nuggets",
+        "title": "Denver Nuggets at Toronto Raptors odds, picks and predictions - Hattiesburg American",
+        "source": "Hattiesburg American",
+        "duplicate_of": {
+          "section": "sports.Nuggets",
+          "title": "Denver Nuggets @ Toronto Raptors Odds - FanDuel Sportsbook",
+          "source": "FanDuel Sportsbook"
+        },
+        "reason": "summary-overlap",
+        "score": 0.9
+      },
+      {
+        "section": "sports.Nuggets",
+        "title": "Denver Nuggets vs Toronto Raptors Nov 29, 2026 Box Scores - NBA.com",
+        "source": "NBA.com",
+        "duplicate_of": {
+          "section": "sports.Nuggets",
+          "title": "Denver Nuggets vs Toronto Raptors Nov 29, 2026 Game Summary - NBA.com",
+          "source": "NBA.com"
+        },
+        "reason": "summary-overlap",
+        "score": 0.7
+      },
+      {
+        "section": "sports.Nuggets",
+        "title": "Denver Nuggets @ Detroit Pistons: Live game updates, stats, play-by-play - Yahoo Sports",
+        "source": "Yahoo Sports",
+        "duplicate_of": {
+          "section": "sports.Nuggets",
+          "title": "Denver Nuggets @ Toronto Raptors: Live game updates, stats, play-by-play - Yahoo Sports",
+          "source": "Yahoo Sports"
+        },
+        "reason": "summary-overlap",
+        "score": 0.643
+      },
+      {
+        "section": "sports.Nuggets",
+        "title": "Denver Nuggets vs Detroit Pistons Nov 30, 2026 Game Summary - NBA.com",
+        "source": "NBA.com",
+        "duplicate_of": {
+          "section": "sports.Nuggets",
+          "title": "Denver Nuggets vs Toronto Raptors Nov 29, 2026 Game Summary - NBA.com",
+          "source": "NBA.com"
         },
         "reason": "summary-overlap",
         "score": 0.6
       },
       {
         "section": "sports.Rockies",
-        "title": "Statcast Game Preview: Colorado Rockies at San Francisco Giants - 2026-08-15 - Baseball Savant",
-        "source": "Baseball Savant",
+        "title": "Left-hander Patrick Sandoval and Colorado Rockies finalize $42 million, 3-year contract - www.the-journal.com",
+        "source": "www.the-journal.com",
         "duplicate_of": {
           "section": "sports.Rockies",
-          "title": "Colorado Rockies at San Francisco Giants Game Story, Scores/Highlights - 08/14/2026 - MLB.com",
-          "source": "MLB.com"
+          "title": "Left-hander Patrick Sandoval and Colorado Rockies finalize $42 million, 3-year contract - Your Valley",
+          "source": "Your Valley"
+        },
+        "reason": "title",
+        "score": 1.0
+      },
+      {
+        "section": "sports.Rockies",
+        "title": "Rockies are at least trying to fix the pitching | The Starting Lineup - Denver Gazette",
+        "source": "Denver Gazette",
+        "duplicate_of": {
+          "section": "sports.Rockies",
+          "title": "Rockies are at least trying to fix the pitching | The Starting Lineup - Colorado Springs Gazette",
+          "source": "Colorado Springs Gazette"
+        },
+        "reason": "title",
+        "score": 1.0
+      },
+      {
+        "section": "world_news",
+        "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85 - Reuters",
+        "source": "Reuters",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85 - Reuters",
+          "source": "Reuters"
+        },
+        "reason": "url",
+        "score": 1.0
+      },
+      {
+        "section": "world_news",
+        "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+        "source": "Reuters",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+          "source": "Reuters"
+        },
+        "reason": "url",
+        "score": 1.0
+      },
+      {
+        "section": "world_news",
+        "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
+        "source": "Reuters",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "Israel\u2019s Netanyahu and Eisenkot met to discuss forming \u2018national unity government\u2019 - AP News",
+          "source": "AP News"
         },
         "reason": "summary-overlap",
-        "score": 0.655
+        "score": 0.562
       },
       {
         "section": "world_news",
-        "title": "Woman charged over vandalism of Washington's World War Two Memorial - Reuters",
+        "title": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
         "source": "Reuters",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Woman charged over vandalism of Washington's World War Two Memorial - Reuters",
+          "title": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
           "source": "Reuters"
         },
         "reason": "url",
@@ -411,23 +492,11 @@
       },
       {
         "section": "world_news",
-        "title": "Arrest announced in vandalism of World War II Memorial - AP News",
-        "source": "AP News",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Woman charged over vandalism of Washington's World War Two Memorial - Reuters",
-          "source": "Reuters"
-        },
-        "reason": "summary-overlap",
-        "score": 0.6
-      },
-      {
-        "section": "world_news",
-        "title": "EXCLUSIVE: US to tell partners they must pick sides in AI race with China - Reuters",
+        "title": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say - Reuters",
         "source": "Reuters",
         "duplicate_of": {
           "section": "us_news",
-          "title": "EXCLUSIVE: US to tell partners they must pick sides in AI race with China - Reuters",
+          "title": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say - Reuters",
           "source": "Reuters"
         },
         "reason": "url",
@@ -435,80 +504,20 @@
       },
       {
         "section": "world_news",
-        "title": "Canadian minister says Canada, US far apart on draft trade deal, source says - Reuters",
+        "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
         "source": "Reuters",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Canadian minister says Canada, US far apart on draft trade deal, source says - Reuters",
+          "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
           "source": "Reuters"
         },
         "reason": "url",
         "score": 1.0
-      },
-      {
-        "section": "world_news",
-        "title": "Where the water once flowed: Rivers and lakes dry up as droughts take toll - Reuters",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Where the water once flowed: Rivers and lakes dry up as droughts take toll - Reuters",
-          "source": "Reuters"
-        },
-        "reason": "url",
-        "score": 1.0
-      },
-      {
-        "section": "world_news",
-        "title": "Iran defiant on strait as Trump tells Americans to accept high gas prices - Reuters",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Iran defiant on strait as Trump tells Americans to accept high gas prices - Reuters",
-          "source": "Reuters"
-        },
-        "reason": "url",
-        "score": 1.0
-      },
-      {
-        "section": "world_news",
-        "title": "Hormuz traffic slows further after US threatens more economic pressure on Iran - Reuters",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Hormuz traffic slows further after US threatens more economic pressure on Iran - Reuters",
-          "source": "Reuters"
-        },
-        "reason": "url",
-        "score": 1.0
-      },
-      {
-        "section": "world_news",
-        "title": "US wants Netanyahu to condemn settler siege in Palestinian village, officials say - Reuters",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "US wants Netanyahu to condemn settler siege in Palestinian village, officials say - Reuters",
-          "source": "Reuters"
-        },
-        "reason": "url",
-        "score": 1.0
-      },
-      {
-        "section": "auto_industry",
-        "title": "Germany\u2019s Auto Industry Employment Falls to 2005 Low - UzDaily.uz",
-        "source": "UzDaily.uz",
-        "duplicate_of": {
-          "section": "auto_industry",
-          "title": "German auto industry employment falls to lowest level since 2005 - AZ\u018fRTAC",
-          "source": "AZ\u018fRTAC"
-        },
-        "reason": "summary-overlap",
-        "score": 0.643
       }
     ]
   },
   "curation": {
-    "trimmed_count": 69,
+    "trimmed_count": 67,
     "trimmed": [
       {
         "section": "sports.Broncos",
@@ -523,12 +532,12 @@
       {
         "section": "sports.Nuggets",
         "target_count": 3,
-        "trimmed_count": 8
+        "trimmed_count": 4
       },
       {
         "section": "sports.Rockies",
         "target_count": 3,
-        "trimmed_count": 8
+        "trimmed_count": 7
       },
       {
         "section": "us_news",
@@ -538,12 +547,12 @@
       {
         "section": "world_news",
         "target_count": 5,
-        "trimmed_count": 7
+        "trimmed_count": 9
       },
       {
         "section": "auto_industry",
         "target_count": 5,
-        "trimmed_count": 14
+        "trimmed_count": 15
       }
     ]
   },
@@ -576,7 +585,7 @@
       "items": [
         {
           "label": "DealersLink / auto retail SaaS",
-          "signal": "The Internet Changed Automotive Retail. Will AI Follow the Same Path? - Cox Automotive Inc.",
+          "signal": "Who Owns Who? Every Major Car Brand And Its Parent Company - Motor1.com",
           "application": "Translate vendor/product movement into a question: what dealer task is still manual, slow, or poorly measured, and can DealersLink make that workflow simpler?"
         },
         {
@@ -586,7 +595,7 @@
         },
         {
           "label": "Future AI business",
-          "signal": "Woman charged over vandalism of Washington's World War Two Memorial - Reuters",
+          "signal": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false' - Reuters",
           "application": "Favor narrow, paid workflow wedges: a recurring report, an agent that saves a team 30 minutes daily, or an integration that turns messy inbox/CRM data into decisions."
         },
         {
