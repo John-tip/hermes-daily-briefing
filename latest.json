@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-01T08:10:10.534249-07:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02T08:10:27.884901-07:00",
+  "date": "2026-12-02",
   "news_window_hours": 24,
   "weather": {
-    "headline": "Partly Sunny",
-    "detail": "Partly sunny. High near 57, with temperatures falling to around 51 in the afternoon. Southeast wind 1 to 5 mph.",
-    "tonight": "Partly Cloudy",
+    "headline": "Mostly Cloudy then Slight Chance Rain Showers",
+    "detail": "A slight chance of rain showers after 5pm. Mostly cloudy. High near 57, with temperatures falling to around 50 in the afternoon. Northwest wind 2 to 6 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
+    "tonight": "Rain And Snow Showers",
     "high": 56,
-    "low": 36,
+    "low": 34,
     "source": "https://api.weather.gov/gridpoints/BOU/63,62/forecast"
   },
   "calendar": [],
@@ -18,215 +18,222 @@
     "sports": {
       "Broncos": [
         {
-          "title": "Wife of Broncos coach Jamar Cain speaks on his sudden death, lasting impact on others - The Denver Post",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PVEtFV2tVajhJQWdydEU4TWhpSVdGZnVlVF9fTDBHWHdwQ3FBWHp3QXRHblBNZXVKR3ZrUmdITXNTQjI5VjdLcG9CSjJEbnFDNUJkM1Z0OWlkWmlQczJXX0pvaUt3SjBPaHZkUmljSnhfLVE1UnZR?oc=5",
-          "source": "The Denver Post",
-          "published": "2026-11-30T16:57:06-07:00",
-          "summary": "Wife of Broncos coach Jamar Cain speaks on his sudden death, lasting impact on others &nbsp;&nbsp; The Denver Post"
+          "title": "Should the Denver Broncos bring back Von Miller? - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUJKWjFSeEVXdXVZdHRRb2dGZjRzWl9FQm9rRnpmUTIxUlZ6SGtMOWZNY2Z4bHlRVGdCUWszQ3pPZE1ad2FoenpRdkViUmRPSXJxY0FsU0Qtb0xMbkdTTWlWdW54WmVBUVVhLU9LX1h4Zm9jQ3dTSF8zVDVTel9oYl9Ka2xzWk1lY2c?oc=5",
+          "source": "Yahoo Sports",
+          "published": "2026-12-02T06:30:46-07:00",
+          "summary": "Should the Denver Broncos bring back Von Miller? &nbsp;&nbsp; Yahoo Sports"
         },
         {
-          "title": "Statement from the Broncos on the passing of Defensive Line Coach Jamar Cain - Denver Broncos",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHA0blRtaDVBNklBVGNHZTMwYjVRR29NQ29GRjVLS0Vqd0pGSTU0MUpUQ2phZ0NVV2JvUGRORGlxcmpFdXk5b1RQUWprTS1yMUFQbHYxbk5CX0E0X3Q0Z21YTWxGZ3FiLXBSTzhPaWRkZlcyTU1MLWhyMTlHU0o0d1FpdzY4enUtRjlfWjJfTnBmVlQzUm1kekhXZVVsOHpjWVUzTHBfcXB3czdBQkpITg?oc=5",
-          "source": "Denver Broncos",
-          "published": "2026-11-30T12:25:13-07:00",
-          "summary": "Statement from the Broncos on the passing of Defensive Line Coach Jamar Cain &nbsp;&nbsp; Denver Broncos"
+          "title": "RTD is the real game changer for Broncos\u2013Dolphins Sunday - RTD-Denver",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkNJWXowaEcxLTBKeDdVelZPZXE2Skg5Wi1nV0NuMndnbThrUW1vMlkzT21BY1kweWZBYl8yWGM1ZlZKVS1PUHM5UkVfUWVPSlotcGRRcngyZVJlVzktSTRTZnM1QU1NUFY2YWU4MUVBM1I1dWF1emtEZy1BdW1uUUpnMG1vcmlNdWdMRlFRT1JLa1IzNFFBUnVTYzkzRzNKUFIyak53?oc=5",
+          "source": "RTD-Denver",
+          "published": "2026-12-02T05:00:00-07:00",
+          "summary": "RTD is the real game changer for Broncos\u2013Dolphins Sunday &nbsp;&nbsp; RTD-Denver"
         },
         {
-          "title": "Denver Broncos coach dies at 46: What we know about Jamar Cain\u2019s cause of death - Diario AS",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLWttM0h2VlhhU3NqT3hRWlFBUTlLdktnWG94SlFJTE4zU2JJbjdUVzNlLWxlVzJPeTFUVzdZNy1oY3FaZW1XeXJzQlUwb3hiOEhTNUJnNmQ5TGlxZTJDOW1yTDR1d1FUbkhYR3NSd2VwNXo2OE5OZzRicVpWYmdQbWp2MTktZkVvU0lQQXVIamlpNHZHdE1yS2E3MFJGTmFHMFVEbk13ZVZCOUt0MFJJ0gHDAUFVX3lxTFBIV000MjU4MlYtQlpwZ3lSN2Z1MzJadWxhaVJ3TVdvRHlnT1BvV0lNS1pLZ3MzYVdxdmd3cHhyWFRMejBDV0NnUjhqNGcyYlBoRGtIbkYxb1JVQUFVYjhhNGJGUUNJMkhnRnotdHM5MUtKNlRCdnA0ZDRudEFGVFlncDA5ZjVjUmxEX1dWSVM5R21uR2FYMnViTDYyZnpsSjVnM2ZsZVZpSXhfdkpPYUpjakNPbG54UjQ5SmduQ0ZLandvZw?oc=5",
-          "source": "Diario AS",
-          "published": "2026-12-01T04:17:12-07:00",
-          "summary": "Denver Broncos coach dies at 46: What we know about Jamar Cain\u2019s cause of death &nbsp;&nbsp; Diario AS"
+          "title": "The Broncos have a \u2018get right\u2019 game vs. Dolphins - Mile High Report",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWF3MkR0M1ViMmF5ZktMcDJHSGFWQzdLdzcyOExMSzRFaHY0SGJ5Umt6MGVLd0tfTnFQY2FkdEU1Tmc2QjBfcDg2ZDFUTHdTbmp2NEo3UWlQQUozM2FlaGpGa3F6aVVLRjBzc2lFME1uYkd3RXFWUnVkNnd2THBaY2YtRnhndDJGM0xtWlVGQlpNUTdtV1hyak5jdUdtbUJZ?oc=5",
+          "source": "Mile High Report",
+          "published": "2026-12-02T04:00:00-07:00",
+          "summary": "The Broncos have a \u2018get right\u2019 game vs. Dolphins &nbsp;&nbsp; Mile High Report"
         }
       ],
       "Avalanche": [
         {
-          "title": "Skating Up to Boston - NHL.com",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qS3VncWtPbFFGQ2Q3N1hKWE0xYVNRLW5Fak43WVU3SF9jc1dzd3BCUG5rbzBYVk1SZU5NaGFpcVJiWk9Ra3VSWHh5Y2RyMUJ5NmtIREVPdll4QUdXLUdTdm1OR2s2bFU?oc=5",
+          "title": "Avalanche Special Teams Stepping Up During Hot Stretch - NHL.com",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmpvc2kyemhGSXhNQ19rcXJVd3NIandydXlVYl9OY29LV0U4R2NLY3lnSXVtbUlGVkJmQWtTTDVWekRidmRGOWYzLUdBYTdSZ2hLcHVJTjJZZUpPc0Jyd3B3bkU1UlFNZ1hMNEtaN2VURVpkV0lMMlVMX2pjSXNOQ1JHMV9fU2VHWXZ1QkVMRkRyT1U?oc=5",
           "source": "NHL.com",
-          "published": "2026-12-01T05:09:52-07:00",
-          "summary": "Skating Up to Boston &nbsp;&nbsp; NHL.com"
+          "published": "2026-12-02T08:00:00-07:00",
+          "summary": "Avalanche Special Teams Stepping Up During Hot Stretch &nbsp;&nbsp; NHL.com"
         },
         {
-          "title": "Colorado Avalanche @ Detroit Red Wings: Live game updates, stats, play-by-play - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX0ZwU0hJYWRILXZROUJBQTduN1hyZVVJb3dHZkhaM0QzTnNHLUEwWFNTdkRnM2lVU0ZaN1dSUUlsemZtSkhoS3d5OGRYa1JlT0NQLWNfQk1TekZaRWRCM2NySzRiSnR3SlRHN093cW1UTkU3eG82QzlJYnpocXdRSlVqUQ?oc=5",
+          "title": "Landeskog's Three Points, Makar's Two Goals Lead Avalanche Past Bruins 6-3 For Fifth Consecutive Win - NHL.com",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHSjN2QzdkWlZ5RlVKUmxXYUMzTnVHRG9lS242cmg4Wk1xWmxNUlBYWUxWQ1JCczZsYUY1Wk0xUmkxVWFkVWJTbjd4S013MXhtenBWTU1UZ0FtRVFWQlJRQU9wNkY?oc=5",
+          "source": "NHL.com",
+          "published": "2026-12-02T03:52:17-07:00",
+          "summary": "Landeskog's Three Points, Makar's Two Goals Lead Avalanche Past Bruins 6-3 For Fifth Consecutive Win &nbsp;&nbsp; NHL.com"
+        },
+        {
+          "title": "Bednar Addresses Status of Two Injured Avalanche Forwards - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZl9TX0Mza0ZsbTlsUXpXZFF3QVFpMVFYOUptTWZteUViblN3U1ZxVG0tbWYxVDVWeVR5blViNldnYmIzX2hoQWpoaXJpZEM1Y0JQTDA1RURUSmxnam8wdVh2N1RzQ3lsM1FTUnFNc2FGOE84SHExdkxlZ3lrSDd3UGY0LUVTaEU2SDlZRlh5b3hPUQ?oc=5",
           "source": "Yahoo Sports",
-          "published": "2026-12-01T07:33:47-07:00",
-          "summary": "Colorado Avalanche @ Detroit Red Wings: Live game updates, stats, play-by-play &nbsp;&nbsp; Yahoo Sports"
-        },
-        {
-          "title": "NHL Game Preview: Colorado Avalanche at Boston Bruins with Line Combinations 12/01/2026 - Inside The Rink",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUxzYkZtRnNsVzBKX2J3Ykp1Ul9XSHJJTE9qc3pmMU9WZENETHJPaXZKcVFScXNsOThXaVZhMlIxX1I0czRnOXRaYm1KelVfVUlBdjlxdmZrLW13MzV6Y1hLbDlKQ2dSQTd2cWhpQ19BQ3ZLYkNoRVJ3ZmV1cGpVQzN4UmFLeUNYZkZfQmNGUVBKT1JidnRZcVVfbHl3YzdKVTh2Qjd5MTg2NjJ2bVJmeTYyRQ?oc=5",
-          "source": "Inside The Rink",
-          "published": "2026-12-01T07:59:27-07:00",
-          "summary": "NHL Game Preview: Colorado Avalanche at Boston Bruins with Line Combinations 12/01/2026 &nbsp;&nbsp; Inside The Rink"
+          "published": "2026-12-02T07:00:00-07:00",
+          "summary": "Bednar Addresses Status of Two Injured Avalanche Forwards &nbsp;&nbsp; Yahoo Sports"
         }
       ],
       "Nuggets": [
         {
-          "title": "Pistons 112-99 Nuggets (Nov 30, 2026) Game Recap - ESPN",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZR3RieWhCZlBuYXpWQk8tNTVVNlBsQ3lyWm9tZlVtNE1TRDgwaGJ6SEo0TlZuSG5aWEFLcnFmMHV0eEtRWkJsZHl2SGpOUVlPbzVwdlVBRVVwNjA?oc=5",
-          "source": "ESPN",
-          "published": "2026-11-30T19:46:00-07:00",
-          "summary": "Pistons 112-99 Nuggets (Nov 30, 2026) Game Recap &nbsp;&nbsp; ESPN"
+          "title": "Denver Nuggets vs Philadelphia 76ers Dec 2, 2026 Game Charts - NBA.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzdm1IMWhrZ2lVanBpY1o2cTAyX0w1N3YxYTR0TExOREVNRW5tbjFjWHc4cW1kMnRJX3ptckJVWnRwV0ktUVBuMktqa0Njd01WUzZ4Tm9yMGc2SFhWeWUxU24zVl95SHFuOEE?oc=5",
+          "source": "NBA.com",
+          "published": "2026-12-02T06:26:26-07:00",
+          "summary": "Denver Nuggets vs Philadelphia 76ers Dec 2, 2026 Game Charts &nbsp;&nbsp; NBA.com"
         },
         {
-          "title": "Nikola Jokic Calls Out Nuggets Teammates for Failing to Help Each Other Amid Uncertain Future in Denver - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXdUWk1hSV9vSU5vdkFZRG5nRlF4dFA0d3NvMU5PLWpkekRxcnJCdV93T21oa1d2cjRTa0llemVyektTUjJGR1hoNlFpa3NtR212MXBfdk1jOE1oRjFZTzNzU1lFazRYcU5LVzNaZU5WcVR4TFVpUHo1cTRhV2dFb1lZNmNLRWh4ZmRvcWg5ME5jQTQ?oc=5",
+          "title": "Denver Nuggets face Philadelphia 76ers on KTVD: Will LeBron, Embiid duck Jokic? - 9NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQemctdUpZRjRkRnZJQkk1NHdVSGFuMG1VenRUT3dUb2t6UnlJc0l0aFVuTldRS1VHRWNReXEtdEFFOWJhSHpfbVdLMy1QcVhvVEo0UEphbkszSlpfZWVPQzB2UGtkcGJaRkdyMkZDMzU0aXI3NWtlVW5MZlVOUzZjbHMtLTZtMTBvQ202ejQ0cmpQT3RvVUpuT2xaUTFpX25qVlZBaTBad0wzMmtGWEdkTXcyOTVsZ2dqSk1ZOEdOcGNyYzhsWTd2QW5JYnZLUm5SaGFkb3liLWNqSDJoMDYzWXRUdkNjeFBHdmg0YzdRNkI2d1NGcmFvVkRXdXZuR1VjbWc?oc=5",
+          "source": "9NEWS",
+          "published": "2026-12-02T06:50:00-07:00",
+          "summary": "Denver Nuggets face Philadelphia 76ers on KTVD: Will LeBron, Embiid duck Jokic? &nbsp;&nbsp; 9NEWS"
+        },
+        {
+          "title": "Denver Nuggets @ Philadelphia 76ers: Live game updates, stats, play-by-play - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUDRxM0dCdzNORlFjWGpOc0pYejRvckVLWl91LXpDQWhRUldHaWlScFowUTJzZXUzTFlaY0phcG1vVFVRb1F6bHFiTEVXQmdwa3k5R0duRHYzOVpWSmRVYjUtd29jcDVEY0xwdUtISFR2YWk1M3BuQ1ZpZERQTlU?oc=5",
           "source": "Yahoo Sports",
-          "published": "2026-12-01T05:05:00-07:00",
-          "summary": "Nikola Jokic Calls Out Nuggets Teammates for Failing to Help Each Other Amid Uncertain Future in Denver &nbsp;&nbsp; Yahoo Sports"
-        },
-        {
-          "title": "Why Nuggets chose to sit out Jamal Murray, other starters in loss to Pistons - The Denver Post",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSktoY2xHQnphaXZTQlpUaFl6QUF4TWlqTkJZejJxMDhuejZidDg5QWVYYms1WmE4dG1Nc25qdTN4d2JIZ2hGV1JhS2E2SjY5M0FHLXF1dW1zUk9jTV9Xd19BLWx6OXlkZWQ1SnJVN1BfRk92T1dLUmZrbFV5dWtPMnB0R3dfbHFvbFg2V1JaVjJMM0pGYkdSWXFCbHZTckhNRUNudVZGLUE?oc=5",
-          "source": "The Denver Post",
-          "published": "2026-11-30T16:25:02-07:00",
-          "summary": "Why Nuggets chose to sit out Jamal Murray, other starters in loss to Pistons &nbsp;&nbsp; The Denver Post"
+          "published": "2026-12-02T05:30:27-07:00",
+          "summary": "Denver Nuggets @ Philadelphia 76ers: Live game updates, stats, play-by-play &nbsp;&nbsp; Yahoo Sports"
         }
       ],
       "Rockies": [
         {
-          "title": "Scaling the Rocks: Building a rotation - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ19zUGlnTk5BZW9HWjZaczZqYk41Tnl5VHNOajBQOUpVUm4ycEdsdS0tRm5CWFBuMEREY0JrdTF2VTd6RDhrWHpVSGs4eVA3OElSU0hJSVRqX0JPc1V3dHFfMC1fYXktN0pUR0JLTEVjMWpUNUZFQnhlLUUtdVUzY2p6Qjd6bHgtUnViWA?oc=5",
-          "source": "Yahoo Sports",
-          "published": "2026-12-01T06:00:00-07:00",
-          "summary": "Scaling the Rocks: Building a rotation &nbsp;&nbsp; Yahoo Sports"
+          "title": "Wednesday Rockpile: The Rockies can\u2019t afford a prolonged lockout - Purple Row",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSG5TNk5XUW56X1J3WXdjcVdQb05TUXo5eC0zWGJMd2NxdFBueGdYVFZHay11SmlHbVBidzdsYl9IUi1PRHpXWnc0UTdWWDhxOWRUT1pCUjJmVUUtUHhSMDBaRVMzMTlrRDlVcG1NSTIxamZxODlXYmZWWlYzUWI5Y2pReVM0ZHNxR19jU1NXMThGWGJiUURhWC1TQnVVTmt0UEROUXFQckk2VDhCTWNZdjJlM0g?oc=5",
+          "source": "Purple Row",
+          "published": "2026-12-02T08:00:00-07:00",
+          "summary": "Wednesday Rockpile: The Rockies can\u2019t afford a prolonged lockout &nbsp;&nbsp; Purple Row"
         },
         {
-          "title": "David Peterson cites Rockies\u2019 vision, financial commitment as draw to be part of revamped rotation - The Denver Post",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVXhlVkxPT29PdWpHN2lCZHZTUGczQm1seklJY0MwUzRMTXd4cm5BWTVpM3NzT1I0YTVTa1FsRVVwZEk4ZnFUYjdIdE1DUGVaV0RISU5jSkdjMHZucFU5aFQ2NWVUdEszUUd4T0lYalpTUDBubEQzS2RudEF0S2JZOE5ldTZTT0c0RGc?oc=5",
-          "source": "The Denver Post",
-          "published": "2026-11-30T17:27:28-07:00",
-          "summary": "David Peterson cites Rockies\u2019 vision, financial commitment as draw to be part of revamped rotation &nbsp;&nbsp; The Denver Post"
+          "title": "Grading Rockies Offseason So Far With MLB Lockout Officially Underway - Sports Illustrated",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmxoVmhhb0dKaVVCZDRFX3BZWTQyN0VVa3k3YUM1T2dOWWFZdkhJQkgtcVlsMWd4VDFsWkFHdTlONEJKdUdZQ2NfUUJvRHE5ZThDWUNBRWtWSF9MVS1OZml0WEpOYmM2UzN6RUEyeUtpd05HRDlwX1JUQy14SktCUWlDaXRiZ0NKQkNRNUhlZFlpaEpOdHN6Y2pZZHZEMkMwVFE?oc=5",
+          "source": "Sports Illustrated",
+          "published": "2026-12-02T08:00:00-07:00",
+          "summary": "Grading Rockies Offseason So Far With MLB Lockout Officially Underway &nbsp;&nbsp; Sports Illustrated"
         },
         {
-          "title": "David Peterson on being a leader, Rockies fans, more - MLB.com",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNanQ3aEhZd0Q1Y0tCbWZLU1BjcThfQlhiSFhQYXY2cnhRazFuZndqQjFwYXgxd2RES2o4dlBZblRKN1c4TWJrM1ZsYW9WeFVoR2tDWThEbDlMQW5tb2prbmxaN0dkLW1hT2g1MEVVOXFkTVUxUmpGVlNMVS1GYm9QZjBhc25UYTlLR1dRSg?oc=5",
+          "title": "Colorado Rockies Acquire Infielder/Outfielder Rikuu Nishida from Chicago White Sox in exchange for Minor League Left-Handed Pitcher Garrett Brewer - MLB.com",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQY3VZMWdUcUVHdlcwb0xfMEM2aEtFdmRFM2ZQblh0eWhIMGFla1RwMUV1dTcwblFnTTJwajA1YlQ3UnVENUxrRDFDSWs4SmpoMWdwUVlvM0tXSDdJaFFxdHFaa08yV1NBVWYyS1BJalNCaVEycllyb2Fqb2U2dUt4WGVtYkpld1k1bzJ1bVVuX2hKSG9tYkFpTTJHYzE1cHhnOUxscDc3NXhmZm5UQjZibDB1eWZhZ0FoWjR6RDJ3NUlYRVdWQjBvckcxTU5jWUItd010T3h3OVVOLUJJZXdEcEJiUi1faDY5WGdoSjg3SzRFTkJuVUliT2U3TGtEZ0Jqb0JST0pXMU5qVnBF0gGYAkFVX3lxTE1oc2FWMEJJMUtaM1hZaDFqNnhfMFo2cE1zYlE1dEU0VVBoMlM0VXdaOV9GYloxUDVnejktVHRXNXZVM2VvLUhNZE1QTjdOSzdkZUJOTHM1ek5kaU82dlI4V2FUZUFSbVRJX2NUNWJZQU9vU0FiWmY4WHpRMG1EWGpuYmRXRUtYUGVRN0dmN0FiQTlWUjRuUng2azdwdVI4cm9sanpnalBjUTZySmdBMzFzOWJrWGktdWtJWFRyVHFPZlk1eS1TaDZ0MHZobFhOVXk2QkItbXgyQU5nM09LVVhBNUZmSmJ1ZEFEdzhqcS1vQUdJWVg1TlRWSzhiT3AxUHl0V21GNnR2ZWVHVW9yZzc1OHFFLUJ5UGE?oc=5",
           "source": "MLB.com",
-          "published": "2026-11-30T14:21:44-07:00",
-          "summary": "David Peterson on being a leader, Rockies fans, more &nbsp;&nbsp; MLB.com"
+          "published": "2026-12-01T17:03:08-07:00",
+          "summary": "Colorado Rockies Acquire Infielder/Outfielder Rikuu Nishida from Chicago White Sox in exchange for Minor League Left-Handed Pitcher Garrett Brewer &nbsp;&nbsp; MLB.com"
         }
       ]
     },
     "us_news": [
       {
-        "title": "Trump to end restrictions on cooperation with Azerbaijan, US official says - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1ZRYUhDSmJwUk1iNVhxR2xBVWt3eXpFUmNWN3ZERGR2YlJtVnhzVXRwZ3ZzTFFTTG1iclJLTkVldlhFdEF3M1JWZlZiQ2NLcS1LLWE2X3RyaTN2SUtBSlJKLWFsRzktSGlmRGhLUjBTS2g5QmRTZVRIWnhwTWxjNnNEdEZZU3V0X0xOWkxjYmNpZTJCdTlSYlRVUnlPeG9nZnI5TmFIbHhsT0ZiYWc?oc=5",
+        "title": "US House approves bill to force release of more Epstein files - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREhtR3BDTm14ejFWdXRob3dnMnZaaWZjNUtRQmJuUXExSjVUR2FaQ1hQazNKQzJjRVd5Qlh6WUZodnlVMDB5eFp0NHcyRHBmN0JZcXJZbTQ3LTJjaVEyX0l6Q1VNMEthMmxmVWFPM3ZVbFVUOTcyLWdobzFZMEdXTzdLclRSRUF6UUM0cmltXzBFSXdMX1M3UkdSczZUamVkTVhTZGJ3?oc=5",
         "source": "Reuters",
-        "published": "2026-11-30T15:36:42-07:00",
-        "summary": "Trump to end restrictions on cooperation with Azerbaijan, US official says &nbsp;&nbsp; Reuters"
+        "published": "2026-12-01T12:03:00-07:00",
+        "summary": "US House approves bill to force release of more Epstein files &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3dyTjdyTUNuSlZWNHJ2dkpzMGZYemU2MFFZSHlpVFE0aGNQX3VwV1UtcmFFOFZwVDFYcXFwR2QzbEU1aWhBMHBxUFNhdVV0UVNuTXQtQ3RmSmlpaUpjWFY2T05vQTFyQ2J6NGxVU0lSMmhuTGhpaDMyY0wxOVpjS29BVFAwSEswaERtRDU4SEdqaVlqTGptQkc2dnQ1QTlRNkl2NXZlcGJ0UXQ1amZLOUM1ajMxUzQtSkJXTzRZZjNBQUNhX24zYXZn?oc=5",
+        "title": "US Supreme Court to hear challenge to bans on assault rifles - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5",
         "source": "Reuters",
-        "published": "2026-11-30T13:44:12-07:00",
-        "summary": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported &nbsp;&nbsp; Reuters"
+        "published": "2026-12-02T04:13:49-07:00",
+        "summary": "US Supreme Court to hear challenge to bans on assault rifles &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "US Senate backs replacement for Alaska federal judge toppled by misconduct scandal - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWdhcW40OFlSTXBKZDR1RVUyYjVvZkRmak10cTRqYXJPTzNhcFpFRUlQN1hFZUdFQTBKeDd5ZGtaYW5aSzhyT3YycDRYZWhEVWFueHd1VXJQamNoLTZPNEpZUnhDTEwxRFlqN1pQajlQUlRVaEJLZ2lqb21lcnhoM0FoUXlxTm45SnZ4bnRnR2laSFhnRTVJY1BFNHFmOGloQVdjdmNjWW1aYU8wMFN4eFdLSjFfNmYtSFJVMXd5alIyWjZ4ekxhUXhfbw?oc=5",
+        "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmRnQ0JhdVVqellmdENWMVRFVTNETVpHNHN5QmQ5S2lUaGkzYkxmX2lRM0ZBa09DSWphV3gtdHAwbEZPVWtNYTNuNDZPQzVLMnUtX2IxWU83dkZubTFILTZEaENaYTBOT2h3LW1zMzVNT2xTQnkySHF0SWZ5LTU3Q1ljM1FzMVhEcWNZZENqaXRlN1F0Um5saTF3?oc=5",
         "source": "Reuters",
-        "published": "2026-11-30T17:55:00-07:00",
-        "summary": "US Senate backs replacement for Alaska federal judge toppled by misconduct scandal &nbsp;&nbsp; Reuters"
+        "published": "2026-12-01T09:17:00-07:00",
+        "summary": "Trump and Azerbaijan leader meet at White House to deepen ties &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Schumer faces verdict in US Senate Democratic leadership election - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
+        "title": "Trump says US is not looking for an agreement with Iran - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA?oc=5",
         "source": "Reuters",
-        "published": "2026-12-01T04:46:07-07:00",
-        "summary": "Schumer faces verdict in US Senate Democratic leadership election &nbsp;&nbsp; Reuters"
+        "published": "2026-12-01T11:52:48-07:00",
+        "summary": "Trump says US is not looking for an agreement with Iran &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "US Supreme Court wrestles with workplace discrimination claims under Title IX - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNEhneFZLazdTSE1ZLUMzSmR0eWtqaElWdlVPN1RtWm9aMnhBQUw3U1h1bmpFUGR1cFJGZUdwQjFmVVJ5SnEtdVZzWEdYXzZIQThSbDJvSzROa0FQeUNjV0VLVDB1YkNuTlY5WVRlVElwUG96ZW84aHBKODczNjZiWVZaaEZpVmFXTEt1SjNIX0NPa3FZck9qdjN6TUktNjUtcEtKQWNqSjdNRndvZGlaamZRYk96dGs?oc=5",
+        "title": "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5",
         "source": "Reuters",
-        "published": "2026-11-30T13:22:23-07:00",
-        "summary": "US Supreme Court wrestles with workplace discrimination claims under Title IX &nbsp;&nbsp; Reuters"
+        "published": "2026-12-01T14:52:23-07:00",
+        "summary": "Trump says Turkey agreed to get rid of Russian S-400 defenses &nbsp;&nbsp; Reuters"
       }
     ],
     "world_news": [
       {
-        "title": "World stocks kick off December with gains, dollar eases - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5",
+        "title": "Safran in talks to buy night vision firm Theon International - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWTNUOVhQVjR1U3ZkX2NjMVFmTENsd3QxcnJsMkRpMlNxeU9WSTN3N25uTUl1WXdMOUE5OS1BMDVkc3QzbTZrZ1puT2EwektHRFFXWnFEQUVpbDU2OFdLeWQ0c1o2QkJrQW1HU1N4d2gxUjQwWDU4aGpLMWlCX3ludVV1SDlCbEU3Y2s3aUdFSGdqWktoaTBSRExzS1hOWFNzeXNOZnFoVmU4V3ZpckVPMnpfZ2w4V0pBRVNxNXNxdG8yS0NQc0R6TUtZa2FNeXAwTEI4WXNxaw?oc=5",
         "source": "Reuters",
-        "published": "2026-12-01T06:37:57-07:00",
-        "summary": "World stocks kick off December with gains, dollar eases &nbsp;&nbsp; Reuters"
+        "published": "2026-12-02T04:22:38-07:00",
+        "summary": "Safran in talks to buy night vision firm Theon International &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5",
+        "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGxnWEMxZmQ0eGlxbEtDZTcyOTFDT0pBYzdhNnhUNDN6VVdXbWl2TEJuYVpVYjdFMFh3REwzN3U2bzVuYUlsazh4ZlVRaFNwLUpwN01ZQnhNOGZRV1lnd2JITzBPNTU3Vm1mWmxrMi12UzhzNzhzWjdUSW5weEFFMlozc2ExdERNS2pSUS1lSFpUNFlyR0ljeU5RUTRVOWpfRV8tdDJFQzZ4bHhhSG03bjFxZmdSRkVxUUxWOG9XSXMzNWlvbTlBQjVaSXZISDMydEE?oc=5",
         "source": "Reuters",
-        "published": "2026-11-30T16:16:42-07:00",
-        "summary": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion &nbsp;&nbsp; Reuters"
+        "published": "2026-12-01T18:45:00-07:00",
+        "summary": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Carney says World Aquatics should be 'ashamed' of pulling 2027 events from Canada - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS3ZCdk9tbEFDam5KMzE1cnN5VGNCbWlOSGsyYUJBUW5RdXgyOG1tX1lrSTYwNE40bmJtZnluMW1hMFZ6VVdxSHREMTJPZ1Z4b2ZsVF9SdlhDUVZxY0N0azVhaGdVMDRRNDE5R2xxbGFkTUt3VDM2WkJkblltRURNY1kwbE5tdHNwNVpVSW05VXhEODdTbVJZMVp4cWFMck92MFN6a0NnWExJS2Z5SDZIekhDZ24?oc=5",
-        "source": "Reuters",
-        "published": "2026-11-30T16:28:09-07:00",
-        "summary": "Carney says World Aquatics should be 'ashamed' of pulling 2027 events from Canada &nbsp;&nbsp; Reuters"
+        "title": "World remembers Warren Buffett after his death at 96 - AP News",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZG5qNndWNkRVQ3I3RmoxT25wc3dUWTA0Umg3RHlQWl9UbmxsRkp2cTc5RTZ5b3F6R3d6QmFqTy1fY1VJRVdYY2d3OW5lMEhlNmJfTTJsZ2ZSNnNlQk4wdGpwUmdLeDZBcUVMM0FCRXh3WUhIT2ltbnRnbW4wcl91T0FFT1J0Q2Z2SGo0NDF1UHFTZw?oc=5",
+        "source": "AP News",
+        "published": "2026-12-02T02:07:00-07:00",
+        "summary": "World remembers Warren Buffett after his death at 96 &nbsp;&nbsp; AP News"
       },
       {
-        "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+        "title": "England, Netherlands take commanding leads in Women's World Cup playoffs - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUG5ETkdjcGxlLTV4VUo2R3VIT1hNcUEtZmdHM2FrSFFKQ0hGWUI4QUpEZWQzd0dxcmEzdTRZTTAyS3IzVnhQdmNyTWFYZF9fME1PT0RpNFdPUjVwQ0x5S2YwOGo4U1FxajBjZ3hZRUhxWS1WdER3MUNkUDZVSDk3azVWZW1zU3pDTzJwM3VlWVRVekVhbXpyaEQ2eVpDODloc0hBMFVvR0hRV2dfbXBBbVVlLUpIamVq?oc=5",
         "source": "Reuters",
-        "published": "2026-11-30T14:57:04-07:00",
-        "summary": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say &nbsp;&nbsp; Reuters"
+        "published": "2026-12-01T12:35:00-07:00",
+        "summary": "England, Netherlands take commanding leads in Women's World Cup playoffs &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Australia imposes $1,000 onshore visa fee to curb migration, visa overstays - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnpKRldmVko2WGJrWHhhWVVqUlpiak5tV2puQUdqdDdBNEdMWkZRei1aekZlNmotT0xNQ1A1djdkLVR0TmxSdVpXbVdfTkdVRTJWaGJUc2ZON0VNel9GZTlOb1RrTUZ0dDhEMzc0YVZfanhqNC12RDd3ZF9sRlBLNUJxeUhmMzVnR1VQbWpkYkt2VVZIU3h0R3lDNk14QW5rNnFsMUZGaW9DTnZNeHlXSmlnQjVOQUFiY1hhWlVGWEt1Zw?oc=5",
+        "title": "Former IBM employee drops trade-secret lawsuit against company - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnNMMm5VUDR6SGFSX0NEb1UyNEEzSUQ2THZvTGw0WDNPemZsZ3NBRHhONnJ1QXJIQ1JkbWJMWlctcU5SaWlCWmJMUmhYT2M5UFEtcnR0RUItR3BQSUlCREFJT290YXZlTXYyMlRFZkdsellRYVZjakVkM1Z4OWgwTDQwNlVlMVZTTGttaDZUVnJyelI0amdCZmJERWFxcVFIQ0ZxWkJTMW4zYUlaclZlZzZEYS1OZw?oc=5",
         "source": "Reuters",
-        "published": "2026-11-30T19:09:00-07:00",
-        "summary": "Australia imposes $1,000 onshore visa fee to curb migration, visa overstays &nbsp;&nbsp; Reuters"
+        "published": "2026-12-01T12:57:00-07:00",
+        "summary": "Former IBM employee drops trade-secret lawsuit against company &nbsp;&nbsp; Reuters"
       }
     ],
     "auto_industry": [
       {
-        "title": "Ford will end car production in Germany as ailing auto industry suffers fresh blow - POLITICO.eu",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1dXRVNQX0plWGZtOFljUTBrWk05ZklsZjlwVEU4OE41T0lxYkVsYXBBYzBrMkVFbkdhRHJNdmVtcm5OTF9samdKNl9IbHIycnJjME8yVnNkcDhDd0NsZG5YLV9iS29UdzZydE50U0xQYVVBeEN5UzJWVFNmT3prenlWakYyNWVNV0VLdFV0a3dQTFVwWGIwNmRZeVJZU2pjXy1iUFNkRTJlOFRkRXB5NkZ3QjNoZw?oc=5",
-        "source": "POLITICO.eu",
-        "published": "2026-12-01T05:27:00-07:00",
-        "summary": "Ford will end car production in Germany as ailing auto industry suffers fresh blow &nbsp;&nbsp; POLITICO.eu"
+        "title": "Trump promised an auto industry 'renaissance.' Did he deliver? - USA Today",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHRXYzYxNXRqQTI4emQxQm5oYW1xUWxvaXNobThXaGFwY01PYmFzQ2xUZExxOUJpZnpXTmtoYUpYbGVEcFBfNi1mZGU2Z1BvSnNPeG5EY2ZhUWFDclpuaXhybTF5Si1QNlBkWXNJYy1ZeXZjd2ZoSnYxSG5LMGIzN0l1LVJGNExWRzY4Y0ZjZURSV1MxdEVIVGFnZnViOWVocUFEWkF5LXlsSlY3WGphWjNQQW1MRFduejlGdVl1Ujh4eVlh?oc=5",
+        "source": "USA Today",
+        "published": "2026-12-02T05:34:00-07:00",
+        "summary": "Trump promised an auto industry 'renaissance.' Did he deliver? &nbsp;&nbsp; USA Today"
       },
       {
-        "title": "How TransUnion Canada helps reduce exposure to fraud - Automotive News",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMTBMLWotd2d2al9zem9ZaUxLZzItTHF1d1VUVEtYRTZ5NjY4a0U2bkRqTlRiM29ydTJXTTFGWk1DajJYSWZ3U0x3UzZHMGs1QkdKM2VMZk1LOEgzSFNDXzVLU1kxbXJRLTFrdXVfbkxjSjF5Q0JpaUx6ZkpOSVpTbFpTQUNpLTR2Sk5KYld3MjVrTTM5bTJ3M2xzTnU4UEFWNWZXOC1LeDVHUmhUV2xJMlJn?oc=5",
-        "source": "Automotive News",
-        "published": "2026-12-01T07:14:00-07:00",
-        "summary": "How TransUnion Canada helps reduce exposure to fraud &nbsp;&nbsp; Automotive News"
+        "title": "'Unless Things Change, We Will Not Survive': Even Toyota Doesn't Feel Safe Right Now - InsideEVs",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iODNicHJmZ2xJbGJLNFJ0STMzcHFRSFZWWXJaWllkUG5BVk9fUG9BMzhMaVdCdVFQaVljNmJLWk1haDhzemEtSmRXanhLTFBxSndfLTcyNzlFejFCdnEtYmlOamhGOWNxcFdCV2dCV1g4OGtzdEg5eDMyRQ?oc=5",
+        "source": "InsideEVs",
+        "published": "2026-12-02T02:40:56-07:00",
+        "summary": "'Unless Things Change, We Will Not Survive': Even Toyota Doesn't Feel Safe Right Now &nbsp;&nbsp; InsideEVs"
       },
       {
-        "title": "Coming Dec. 16: Q4 2026 Cox Automotive Forecast and 2027 Outlook - Cox Automotive Inc.",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVF0QmVDQWVlcUZtSV9vdzZUYmI4T1lzc1M0Z1ZUUS1fWDZ1Ri15V1lvNUd5U0dEbW5ZVjZZWEFDVTJIVUtoOXZ0WjhlTjJpNElpdllPVHVxZ2pqWHpZb3E3Sjd0M2JZN3JLam80NjlnVHd5Wm4yZmVLcHp0MERMZUk5ZDA5dVNlNkNIMlBNWDlMbFpPLTBrWFlpMjlla3hO?oc=5",
-        "source": "Cox Automotive Inc.",
-        "published": "2026-12-01T06:45:41-07:00",
-        "summary": "Coming Dec. 16: Q4 2026 Cox Automotive Forecast and 2027 Outlook &nbsp;&nbsp; Cox Automotive Inc."
+        "title": "DW News. . Another blow to Germany's auto industry: US carmaker Ford will stop building cars at its Cologne plant in 2028, ending nearly a century of vehicle production in Germany. The closure is expected to affect around 2,300 jobs and comes just a few years after Ford invested $2 billion to turn the site into an electric vehicle hub. But demand for its EVs never took off as planned. #dwbusiness - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc0JtVVpSSmhtRW94TlFPLTNISnFQdzlMYlhwRlp3a2VHM2locURYYUtZc1NBdS1pbjRHU0NLa0dWdnlEUzA4OU9lNGk3QXBfWkQzcU41ZHpEdHgzYWFrbmRjTXNER2hsYkVWejVlM1lMaXFUSnpFbU5aVE5ic092b0l6M3JnY3hVb2dTOGJhM2lHdzdHUk1lTW5nS29pX3RPNjdXanMyVGFkeER5OUFxOGJxM0hMRU9qYUdqUUttbExodV9IRG1abWlLUm9abzFrZnhhVm1rRmdYb0FqQ1VTNA?oc=5",
+        "source": "Facebook",
+        "published": "2026-12-01T19:02:07-07:00",
+        "summary": "DW News. . Another blow to Germany's auto industry: US carmaker Ford will stop building cars at its Cologne plant in 2028, ending nearly a century of vehicle production in Germany. The closure is expected to affect around 2,300 jobs and comes just a few years after Ford invested $2 billion to turn the site into an electric vehicle hub. But demand for its EVs never took off as planned. #dwbusiness &nbsp;&nbsp; Facebook"
       },
       {
-        "title": "Ford to end auto production in Germany in mid-2028 - Le Monde.fr",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmgyb2w0ZG9LeE5yU3d0MkYwZlNfMlAzeC1FaXdKYWM0TnYtNGZYaHprUF9wbUotVHhTRTUyaVFaV0syM2xES0VtWWJSNDhWa2NLeFFCelJnU1J2WlJyS1dvVjZsZXNJdDYyR0UyZkZCck9VMkRycm55aE1FVXN4QU4zcld1NjZWS3NJNi1ZajFLOU5vYVc2bG5idC1IVDhOaktoUEQ5TE1YNS1jRmxuNDZaOE1VdllNRWZn?oc=5",
-        "source": "Le Monde.fr",
-        "published": "2026-12-01T08:00:11-07:00",
-        "summary": "Ford to end auto production in Germany in mid-2028 &nbsp;&nbsp; Le Monde.fr"
+        "title": "[Brokerage Focus] Guohai Securities: The automotive industry is undergoing a technological transformation; maintain \"Outperform\" rating - Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGJna0ZORWI4NlhQeDI2dWQ4X29CQ0sxSXVuZE1VNzVMTVQxMjNDWDFjSjAzMzRLM09tdFFQUXo1QmNqREdnV1BMZzFVX0hVVDQyRTZFRHIwNEVqMW9UOEdYZmh2NnZGc2FVV0VIQVFjNTd1bEZsajJwd1F0SlJpNUlvbzk5ZzdIOHdGaGYxZk1kZDJtRXZ1Q0NMZHZGcjZQNElrOTgtNXhNaW1fdzFsYU5mSGJvMkJH?oc=5",
+        "source": "Moomoo",
+        "published": "2026-12-02T02:21:07-07:00",
+        "summary": "[Brokerage Focus] Guohai Securities: The automotive industry is undergoing a technological transformation; maintain \"Outperform\" rating &nbsp;&nbsp; Moomoo"
       },
       {
-        "title": "Korea\u2019s car industry loses momentum as Hyundai, Kia face weaker earnings and slowing demand - Korea JoongAng Daily",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMVVaZ2ZlQUdHLXdseFpfVEFkUTR1XzVpVEJXWFN6eGJpcmxzYmh5bU41THhCZ0E0MHlSSVVaamhLbkNlMy16WFE5QXpUUlhmT1NBakhkdTJkMHVGS2daZVVVd2JfREs0b2ZseFpCTE1DMzhMc0JxS3MzdThDWkYtQnc3WHN4S2swcFM1cVN6V3FKeEsxbzR2d08xVUpuVUtBVWdCNjY3UV94cWFmWW9PN1piTzU1VjEwMHJFdVlPVHdDajhiVmNmbE10eHFVMWVNTVYxcDJaQzU4Zw?oc=5",
-        "source": "Korea JoongAng Daily",
-        "published": "2026-12-01T01:09:38-07:00",
-        "summary": "Korea\u2019s car industry loses momentum as Hyundai, Kia face weaker earnings and slowing demand &nbsp;&nbsp; Korea JoongAng Daily"
+        "title": "Renault joins calls to include T\u00fcrkiye as 'Made in Europe' debate intensifies | Daily Sabah - Daily Sabah",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSTh2bVpGa1o5R2ZOYU90Y0RINVdxRHl0VUUzQmxjeFZ0TDNTbS1yYTBKVXlHZE94SlU4dUt5TkdMemRCMUdwUmFUYW8tMDhGZVpqVHA0QXlGb0J3SVlDR2tJZ2ZWd2czdnRMTmoxSE1iejAyQ19KbUtjWkFEbGFvNkdaZ3BwSDQyT0oyeTJGWHEyOGR0T19FYlRnNkM1VzVsRVlGYkxhXzVIVDZWR2ZBSW9QM2Fjc2pSZW9pQlhXSnPSAcABQVVfeXFMT0k4dm1aRmtaOUdmTmFPdGNESDVXcUR5dFVFM0JsY3hWdEwzU20tcmEwSlV5R2RPeEpVOHVLeU5HTHpkQjFHcFJhVGFvLTA4RmVaalRwNEF5Rm9Cd0lZQ0drSWdmVndnM3Z0TE5qMUhNYnowMkNfSm1LY1pBRGxhbzZHWmdwcEg0Mk9KMnkyRlhxMjhkdE9fRWJUZzZDNVc1bEVZRmJMYV81SFQ2VkdmQUlvUDNhY3NqUmVvaUJYV0pz?oc=5",
+        "source": "Daily Sabah",
+        "published": "2026-12-02T05:54:00-07:00",
+        "summary": "Renault joins calls to include T\u00fcrkiye as 'Made in Europe' debate intensifies | Daily Sabah &nbsp;&nbsp; Daily Sabah"
       }
     ],
     "auto_software": [
       {
-        "title": "101 Drivers Offers SoCal Dealers and Repair Shops Vehicle Pickup and Return - The Des Moines Register",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa05lR0Ryck4xRmR1QUFNUU9Edk5EOGVfejZMM0ZRMVh0SkpvWW9ZSlNwUmFSMlJhNXhhQ1JzR3RXZnRQS1Mzb0J0UjhzZmxNdXNxdmNhdkU3dXRwMEtyeHdSM1h1V3BTUTNZdnQxMVhJQk5BQklqdktNUDFJaG5LV2F4ZE9HTGM0WnY2RDE2WERuT20ydllFZjFyMTdIWDl2dUpEQ0Y3aWY2alAweThuWGktYmZxMG93Z3dKTHNMQm82SDdJWW5mTlJDWkVIbkVMMlE4?oc=5",
-        "source": "The Des Moines Register",
-        "published": "2026-11-30T09:51:22-07:00",
-        "summary": "101 Drivers Offers SoCal Dealers and Repair Shops Vehicle Pickup and Return &nbsp;&nbsp; The Des Moines Register"
+        "title": "Britain's Open Tariff Door: Cox Automotive Forecasts Chinese Brands to Capture a Quarter of New-Car Market by 2027 - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFX3dHRHRyd0lRSThya085MHE1TWpTMmpwd3N3Z2ZMaHN6Q2xMYzJkak5fSFhHenJGc2FqLVk5U05BQmV1Y3ZJS0RSOUx0OVUtRWtkVjJLeVNYbm9UUXVZUjVNcnBLSGlmenJoNUowSUNvRVBCYmc?oc=5",
+        "source": "BigGo Finance",
+        "published": "2026-12-01T20:55:00-07:00",
+        "summary": "Britain's Open Tariff Door: Cox Automotive Forecasts Chinese Brands to Capture a Quarter of New-Car Market by 2027 &nbsp;&nbsp; BigGo Finance"
+      },
+      {
+        "title": "New data predicts Chinese car brands set to grab one in four UK new car sales in 2027 - Car Dealer Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMUtORXYwZUlfb1M2LURuR29wRXB4RE5mWHlsSUprXy11dkxocUsxaVlOeHU0X05aNjFQazVJenVqRnVjeHY5UmZHenU5ZExiUVZkWkFXZVpCcHJVX0JCTmVzRUNhak9mb0x4OVMwc216Y21YallUbHNFNjhkUTBsRFJkQlBGYnVZODZ6UXVzTTlOaUdTcnNCblRhMFBST1JxQzlPOVpmaTZvWm1YTTFoeVRRNUV3MUR4ZXotOFdWcVVqdXNyOU8yb0pR?oc=5",
+        "source": "Car Dealer Magazine",
+        "published": "2026-12-01T22:58:00-07:00",
+        "summary": "New data predicts Chinese car brands set to grab one in four UK new car sales in 2027 &nbsp;&nbsp; Car Dealer Magazine"
       }
     ]
   },
@@ -323,9 +330,9 @@
     "auto_software": {
       "label": "Automotive SaaS / Dealer Software",
       "status": "ok",
-      "candidate_count": 8,
+      "candidate_count": 12,
       "target_count": 5,
-      "count": 1,
+      "count": 2,
       "queries": [
         "vAuto OR DealersLink OR \"Cox Automotive\" when:1d",
         "\"CDK Global\" OR Tekion OR DealerSocket OR Dealertrack when:1d",
@@ -334,7 +341,7 @@
         "\"digital retailing\" dealership automotive when:1d",
         "\"inventory management\" dealership automotive software when:1d"
       ],
-      "relevance_filtered_count": 6
+      "relevance_filtered_count": 4
     }
   },
   "failures": [],
@@ -343,7 +350,7 @@
     "us_news": 5,
     "world_news": 5,
     "auto_industry": 5,
-    "auto_software": 1,
+    "auto_software": 2,
     "sports": {
       "Broncos": 3,
       "Avalanche": 3,
@@ -352,123 +359,75 @@
     }
   },
   "deduplication": {
-    "duplicate_count": 12,
+    "duplicate_count": 13,
     "dropped": [
       {
-        "section": "sports.Broncos",
-        "title": "Jamar Cain: Denver Broncos shocked after sudden passing of defensive line coach at age of 46 - Sky Sports",
-        "source": "Sky Sports",
-        "duplicate_of": {
-          "section": "sports.Broncos",
-          "title": "Statement from the Broncos on the passing of Defensive Line Coach Jamar Cain - Denver Broncos",
-          "source": "Denver Broncos"
-        },
-        "reason": "summary-overlap",
-        "score": 0.787
-      },
-      {
-        "section": "sports.Broncos",
-        "title": "Former LSU, current Denver Broncos Defensive Line coach Jamar Cain dies at the age of 46 - Yahoo Sports",
-        "source": "Yahoo Sports",
-        "duplicate_of": {
-          "section": "sports.Broncos",
-          "title": "Statement from the Broncos on the passing of Defensive Line Coach Jamar Cain - Denver Broncos",
-          "source": "Denver Broncos"
-        },
-        "reason": "summary-overlap",
-        "score": 0.675
-      },
-      {
-        "section": "sports.Broncos",
-        "title": "Jamar Cain, Broncos defensive line coach, dies at 46 - The Athletic - The New York Times",
-        "source": "The New York Times",
-        "duplicate_of": {
-          "section": "sports.Broncos",
-          "title": "Statement from the Broncos on the passing of Defensive Line Coach Jamar Cain - Denver Broncos",
-          "source": "Denver Broncos"
-        },
-        "reason": "summary-overlap",
-        "score": 0.675
-      },
-      {
-        "section": "sports.Broncos",
-        "title": "Denver Broncos announce death of defensive line coach, Jamar Cain, a Sacramento native - KCRA",
-        "source": "KCRA",
-        "duplicate_of": {
-          "section": "sports.Broncos",
-          "title": "Statement from the Broncos on the passing of Defensive Line Coach Jamar Cain - Denver Broncos",
-          "source": "Denver Broncos"
-        },
-        "reason": "summary-overlap",
-        "score": 0.675
-      },
-      {
-        "section": "sports.Broncos",
-        "title": "The Denver Broncos mourn the loss of defensive line Jamar Cain | 'The NFL Report' - NFL.com",
-        "source": "NFL.com",
-        "duplicate_of": {
-          "section": "sports.Broncos",
-          "title": "Statement from the Broncos on the passing of Defensive Line Coach Jamar Cain - Denver Broncos",
-          "source": "Denver Broncos"
-        },
-        "reason": "summary-overlap",
-        "score": 0.562
-      },
-      {
-        "section": "sports.Broncos",
-        "title": "Jamar Cain cause of death: Details revealed about passing of Denver Broncos assistant coach at age 46 - MARCA",
-        "source": "MARCA",
-        "duplicate_of": {
-          "section": "sports.Broncos",
-          "title": "Denver Broncos coach dies at 46: What we know about Jamar Cain\u2019s cause of death - Diario AS",
-          "source": "Diario AS"
-        },
-        "reason": "summary-overlap",
-        "score": 0.72
-      },
-      {
         "section": "sports.Avalanche",
-        "title": "Avalanche vs Bruins, Prediction, Odds & Best Bets Today - NHL, Dec. 1 - sports.betmgm.com",
-        "source": "sports.betmgm.com",
+        "title": "Makar, Landeskog propel Avalanche past Bruins for fifth straight win - NHL.com",
+        "source": "NHL.com",
         "duplicate_of": {
           "section": "sports.Avalanche",
-          "title": "Colorado Avalanche - Boston Bruins - Dec 1, 2026 - NHL.com",
+          "title": "Landeskog's Three Points, Makar's Two Goals Lead Avalanche Past Bruins 6-3 For Fifth Consecutive Win - NHL.com",
           "source": "NHL.com"
         },
         "reason": "summary-overlap",
-        "score": 0.514
+        "score": 0.7
       },
       {
-        "section": "world_news",
-        "title": "Board of Peace officials brief Trump and UN on Gaza developments - AP News",
-        "source": "AP News",
+        "section": "sports.Avalanche",
+        "title": "Bergeron Number Retired, Bruins Fall to Avalanche 6-3 - NHL.com",
+        "source": "NHL.com",
         "duplicate_of": {
-          "section": "us_news",
-          "title": "Trump, Board of Peace officials meet on Gaza plan, says source - Reuters",
-          "source": "Reuters"
+          "section": "sports.Avalanche",
+          "title": "Recap: Bruins fall to Avalanche, 6-3 - Yahoo Sports",
+          "source": "Yahoo Sports"
         },
         "reason": "summary-overlap",
         "score": 0.75
       },
       {
-        "section": "world_news",
-        "title": "Under sanctions from Washington, the International Criminal Court holds its annual meeting - AP News",
-        "source": "AP News",
+        "section": "us_news",
+        "title": "US House advances sweeping energy permitting bill - Reuters",
+        "source": "Reuters",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Under sanctions from Washington, the International Criminal Court holds its annual meeting - AP News",
-          "source": "AP News"
+          "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Reuters",
+          "source": "Reuters"
+        },
+        "reason": "summary-overlap",
+        "score": 0.6
+      },
+      {
+        "section": "us_news",
+        "title": "US House passes landmark energy permitting bill - Reuters",
+        "source": "Reuters",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Reuters",
+          "source": "Reuters"
+        },
+        "reason": "summary-overlap",
+        "score": 0.6
+      },
+      {
+        "section": "world_news",
+        "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
+        "source": "Reuters",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
+          "source": "Reuters"
         },
         "reason": "url",
         "score": 1.0
       },
       {
         "section": "world_news",
-        "title": "Nvidia's Huang says he did not believe Alice Huang was a Chinese intelligence operative - Reuters",
+        "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism' - Reuters",
         "source": "Reuters",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Nvidia's Huang says he did not believe Alice Huang was a Chinese intelligence operative - Reuters",
+          "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism' - Reuters",
           "source": "Reuters"
         },
         "reason": "url",
@@ -476,42 +435,102 @@
       },
       {
         "section": "auto_industry",
-        "title": "Ford to end auto production in Germany in fresh blow to sector - The Detroit News",
-        "source": "The Detroit News",
+        "title": "Ford to end car production in Germany after nearly a century - Reuters",
+        "source": "Reuters",
         "duplicate_of": {
           "section": "auto_industry",
-          "title": "Ford will end car production in Germany as ailing auto industry suffers fresh blow - POLITICO.eu",
-          "source": "POLITICO.eu"
+          "title": "DW News. . Another blow to Germany's auto industry: US carmaker Ford will stop building cars at its Cologne plant in 2028, ending nearly...",
+          "source": "Facebook"
         },
-        "reason": "summary-overlap",
-        "score": 0.787
+        "reason": "syndicated",
+        "score": 0.771
       },
       {
         "section": "auto_software",
-        "title": "Coming Dec. 16: Q4 2026 Cox Automotive Forecast and 2027 Outlook - Cox Automotive Inc.",
-        "source": "Cox Automotive Inc.",
+        "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - Reuters",
+        "source": "Reuters",
         "duplicate_of": {
           "section": "auto_industry",
-          "title": "Coming Dec. 16: Q4 2026 Cox Automotive Forecast and 2027 Outlook - Cox Automotive Inc.",
-          "source": "Cox Automotive Inc."
+          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
+          "source": "ET Auto"
         },
-        "reason": "url",
+        "reason": "title",
         "score": 1.0
+      },
+      {
+        "section": "auto_software",
+        "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - TradingView",
+        "source": "TradingView",
+        "duplicate_of": {
+          "section": "auto_industry",
+          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
+          "source": "ET Auto"
+        },
+        "reason": "title",
+        "score": 1.0
+      },
+      {
+        "section": "auto_software",
+        "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+        "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+        "duplicate_of": {
+          "section": "auto_industry",
+          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
+          "source": "ET Auto"
+        },
+        "reason": "title",
+        "score": 1.0
+      },
+      {
+        "section": "auto_software",
+        "title": "Chinese brands to take 25% of new car sales in 2027, says Cox Automotive - Motor Trade News",
+        "source": "Motor Trade News",
+        "duplicate_of": {
+          "section": "auto_industry",
+          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
+          "source": "ET Auto"
+        },
+        "reason": "summary-overlap",
+        "score": 0.8
+      },
+      {
+        "section": "auto_software",
+        "title": "Chinese brands could hit 25% UK market share in 2027 as RVs face key test, says Cox Automotive - Fleet World",
+        "source": "Fleet World",
+        "duplicate_of": {
+          "section": "auto_industry",
+          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
+          "source": "ET Auto"
+        },
+        "reason": "summary-overlap",
+        "score": 0.736
+      },
+      {
+        "section": "auto_software",
+        "title": "UK market share of Chinese car brands could reach 25% in 2027, Cox Automotive says - Traders Union",
+        "source": "Traders Union",
+        "duplicate_of": {
+          "section": "auto_industry",
+          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
+          "source": "ET Auto"
+        },
+        "reason": "near-title",
+        "score": 0.833
       }
     ]
   },
   "curation": {
-    "trimmed_count": 70,
+    "trimmed_count": 74,
     "trimmed": [
       {
         "section": "sports.Broncos",
         "target_count": 3,
-        "trimmed_count": 3
+        "trimmed_count": 9
       },
       {
         "section": "sports.Avalanche",
         "target_count": 3,
-        "trimmed_count": 8
+        "trimmed_count": 7
       },
       {
         "section": "sports.Nuggets",
@@ -526,12 +545,12 @@
       {
         "section": "us_news",
         "target_count": 5,
-        "trimmed_count": 15
+        "trimmed_count": 13
       },
       {
         "section": "world_news",
         "target_count": 5,
-        "trimmed_count": 12
+        "trimmed_count": 13
       },
       {
         "section": "auto_industry",
@@ -569,7 +588,7 @@
       "items": [
         {
           "label": "DealersLink / auto retail SaaS",
-          "signal": "101 Drivers Offers SoCal Dealers and Repair Shops Vehicle Pickup and Return - The Des Moines Register",
+          "signal": "Britain's Open Tariff Door: Cox Automotive Forecasts Chinese Brands to Capture a Quarter of New-Car Market by 2027 - BigGo Finance",
           "application": "Translate vendor/product movement into a question: what dealer task is still manual, slow, or poorly measured, and can DealersLink make that workflow simpler?"
         },
         {
@@ -579,7 +598,7 @@
         },
         {
           "label": "Future AI business",
-          "signal": "Trump to end restrictions on cooperation with Azerbaijan, US official says - Reuters",
+          "signal": "US House approves bill to force release of more Epstein files - Reuters",
           "application": "Favor narrow, paid workflow wedges: a recurring report, an agent that saves a team 30 minutes daily, or an integration that turns messy inbox/CRM data into decisions."
         },
         {
