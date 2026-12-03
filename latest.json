@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-02T08:10:27.884901-07:00",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03T08:10:25.785925-07:00",
+  "date": "2026-12-03",
   "news_window_hours": 24,
   "weather": {
-    "headline": "Mostly Cloudy then Slight Chance Rain Showers",
-    "detail": "A slight chance of rain showers after 5pm. Mostly cloudy. High near 57, with temperatures falling to around 50 in the afternoon. Northwest wind 2 to 6 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-    "tonight": "Rain And Snow Showers",
-    "high": 56,
+    "headline": "Rain And Snow then Rain And Snow Likely",
+    "detail": "Rain and snow before 11am, then rain and snow likely between 11am and 5pm. Mostly cloudy, with a high near 42. North northwest wind 5 to 14 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
+    "tonight": "Partly Cloudy",
+    "high": 42,
     "low": 34,
     "source": "https://api.weather.gov/gridpoints/BOU/63,62/forecast"
   },
@@ -18,222 +18,229 @@
     "sports": {
       "Broncos": [
         {
-          "title": "Should the Denver Broncos bring back Von Miller? - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUJKWjFSeEVXdXVZdHRRb2dGZjRzWl9FQm9rRnpmUTIxUlZ6SGtMOWZNY2Z4bHlRVGdCUWszQ3pPZE1ad2FoenpRdkViUmRPSXJxY0FsU0Qtb0xMbkdTTWlWdW54WmVBUVVhLU9LX1h4Zm9jQ3dTSF8zVDVTel9oYl9Ka2xzWk1lY2c?oc=5",
-          "source": "Yahoo Sports",
-          "published": "2026-12-02T06:30:46-07:00",
-          "summary": "Should the Denver Broncos bring back Von Miller? &nbsp;&nbsp; Yahoo Sports"
+          "title": "How to Watch, Stream & Listen: Miami Dolphins at Denver Broncos - Miami Dolphins",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlFlT0tqSlJNcnZwSGFpZGRsMWhJRlpKcTRkQUdGYlJrVmotZEtTOWxNVWJ2Ym9aUWlRWjcyMnhVR240YTVqQjFjbllPYTNfdTZrRV9nWVBGbkZ0Tm55U2RsMWVYSTA4blY0NVZvZ0tsSnk2d0tTODAzdk9SNng0eVY4cUZtS2ZpQmh1WUJhdnhXTGFaWWVveTJR?oc=5",
+          "source": "Miami Dolphins",
+          "published": "2026-12-03T08:04:04-07:00",
+          "summary": "How to Watch, Stream & Listen: Miami Dolphins at Denver Broncos &nbsp;&nbsp; Miami Dolphins"
         },
         {
-          "title": "RTD is the real game changer for Broncos\u2013Dolphins Sunday - RTD-Denver",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkNJWXowaEcxLTBKeDdVelZPZXE2Skg5Wi1nV0NuMndnbThrUW1vMlkzT21BY1kweWZBYl8yWGM1ZlZKVS1PUHM5UkVfUWVPSlotcGRRcngyZVJlVzktSTRTZnM1QU1NUFY2YWU4MUVBM1I1dWF1emtEZy1BdW1uUUpnMG1vcmlNdWdMRlFRT1JLa1IzNFFBUnVTYzkzRzNKUFIyak53?oc=5",
-          "source": "RTD-Denver",
-          "published": "2026-12-02T05:00:00-07:00",
-          "summary": "RTD is the real game changer for Broncos\u2013Dolphins Sunday &nbsp;&nbsp; RTD-Denver"
+          "title": "Broncos designate RB RJ Harvey for return from IR, waive RB J.K. Dobbins - Denver Broncos",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFh3dXVmSjM1b3lXdVU5TWppdWllbE82YjFmM1czSm9vV1prOV91cjJ1UW9SQ0JnUllkRFIyYjAzaF9waTUwZHprYmZWRzJ0SEtVYzUtVlZqS2RYNHZGRld4N3JvdzFTdWlqOENWNGpra21ZTU1ZNjBzSS00MVl3di1BVXkxdnUxWWxzb0NROVRvMmtxS040azhNa01NcVZMWmM5V1N5X1I?oc=5",
+          "source": "Denver Broncos",
+          "published": "2026-12-02T15:49:39-07:00",
+          "summary": "Broncos designate RB RJ Harvey for return from IR, waive RB J.K. Dobbins &nbsp;&nbsp; Denver Broncos"
         },
         {
-          "title": "The Broncos have a \u2018get right\u2019 game vs. Dolphins - Mile High Report",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWF3MkR0M1ViMmF5ZktMcDJHSGFWQzdLdzcyOExMSzRFaHY0SGJ5Umt6MGVLd0tfTnFQY2FkdEU1Tmc2QjBfcDg2ZDFUTHdTbmp2NEo3UWlQQUozM2FlaGpGa3F6aVVLRjBzc2lFME1uYkd3RXFWUnVkNnd2THBaY2YtRnhndDJGM0xtWlVGQlpNUTdtV1hyak5jdUdtbUJZ?oc=5",
-          "source": "Mile High Report",
-          "published": "2026-12-02T04:00:00-07:00",
-          "summary": "The Broncos have a \u2018get right\u2019 game vs. Dolphins &nbsp;&nbsp; Mile High Report"
+          "title": "Broncos vs Dolphins predictions, picks, odds for NFL Week 13 Sunday - azcentral.com and The Arizona Republic",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkNWRE5zWlRBZGNVTThsYm5GbGl0VXN0RmRoSFNLNGRYNThqa0p5YzNvWnFEc0FGYTJTUjZTV2hIb0NsaExacExzYW90NE9lbElyUHlJVHY5V2VILXVyeXNldFhjT2pDcjZqRnNnRlI4RUpEVTNTWXVid3J1eUJJdFpPSlBLaE1lOVFISkVYTDg1c3ZCU256Z1h2MzZTeDR4WVdyYW5mRTQ4SXQzX01tNFAxeWRJa0pqaEZvUVRET1hhVW5sc1VLOEln?oc=5",
+          "source": "azcentral.com and The Arizona Republic",
+          "published": "2026-12-03T05:29:00-07:00",
+          "summary": "Broncos vs Dolphins predictions, picks, odds for NFL Week 13 Sunday &nbsp;&nbsp; azcentral.com and The Arizona Republic"
         }
       ],
       "Avalanche": [
         {
-          "title": "Avalanche Special Teams Stepping Up During Hot Stretch - NHL.com",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmpvc2kyemhGSXhNQ19rcXJVd3NIandydXlVYl9OY29LV0U4R2NLY3lnSXVtbUlGVkJmQWtTTDVWekRidmRGOWYzLUdBYTdSZ2hLcHVJTjJZZUpPc0Jyd3B3bkU1UlFNZ1hMNEtaN2VURVpkV0lMMlVMX2pjSXNOQ1JHMV9fU2VHWXZ1QkVMRkRyT1U?oc=5",
+          "title": "Renewing an Old Rivalry With the Red Wings - NHL.com",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoeXhoOWRqeUZxZ2pCdXZKUzZIeDJzcVpJM0t2NGthQ3gzM0pPVFRybUM4eUc5WTVPQzctd2xOcVoxUVdScmhDSUtEbE5jcVQ3eldqd0l6Wjh3eFFGLVF6THlaZk05Vnc?oc=5",
           "source": "NHL.com",
-          "published": "2026-12-02T08:00:00-07:00",
-          "summary": "Avalanche Special Teams Stepping Up During Hot Stretch &nbsp;&nbsp; NHL.com"
+          "published": "2026-12-03T05:08:02-07:00",
+          "summary": "Renewing an Old Rivalry With the Red Wings &nbsp;&nbsp; NHL.com"
         },
         {
-          "title": "Landeskog's Three Points, Makar's Two Goals Lead Avalanche Past Bruins 6-3 For Fifth Consecutive Win - NHL.com",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHSjN2QzdkWlZ5RlVKUmxXYUMzTnVHRG9lS242cmg4Wk1xWmxNUlBYWUxWQ1JCczZsYUY1Wk0xUmkxVWFkVWJTbjd4S013MXhtenBWTU1UZ0FtRVFWQlJRQU9wNkY?oc=5",
-          "source": "NHL.com",
-          "published": "2026-12-02T03:52:17-07:00",
-          "summary": "Landeskog's Three Points, Makar's Two Goals Lead Avalanche Past Bruins 6-3 For Fifth Consecutive Win &nbsp;&nbsp; NHL.com"
+          "title": "Avalanche at Red Wings: Notes, Lines, Goalies, How to Watch - Detroit Hockey Now",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG5udUtULW5mYV9GNHFrQjYzSmYzcDl1MkJyOTY5QzNtRGdqYXdYUHBRSHJCcmhEd01wRGh4LU9Vb2V6YURoaDZ6YldlQnEyX0FqQUtaa3FTQXI1a1RsOTV0d05tekhwRG9DVy1GVVRubUJGdmlQNUNoSGFURl9oMHBLU1JFVzQ0OWpTYzRSSjJCVk1uUV9uVw?oc=5",
+          "source": "Detroit Hockey Now",
+          "published": "2026-12-03T05:35:17-07:00",
+          "summary": "Avalanche at Red Wings: Notes, Lines, Goalies, How to Watch &nbsp;&nbsp; Detroit Hockey Now"
         },
         {
-          "title": "Bednar Addresses Status of Two Injured Avalanche Forwards - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZl9TX0Mza0ZsbTlsUXpXZFF3QVFpMVFYOUptTWZteUViblN3U1ZxVG0tbWYxVDVWeVR5blViNldnYmIzX2hoQWpoaXJpZEM1Y0JQTDA1RURUSmxnam8wdVh2N1RzQ3lsM1FTUnFNc2FGOE84SHExdkxlZ3lrSDd3UGY0LUVTaEU2SDlZRlh5b3hPUQ?oc=5",
-          "source": "Yahoo Sports",
-          "published": "2026-12-02T07:00:00-07:00",
-          "summary": "Bednar Addresses Status of Two Injured Avalanche Forwards &nbsp;&nbsp; Yahoo Sports"
+          "title": "NHL Game Preview: Colorado Avalanche at Detroit Red Wings with Line Combinations 12/03/2026 - Inside The Rink",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0Fnd3FXa25FaEZzdUZSVFE4clFRZV92VF95blh2TzNKdWRpQ1VLNHFud2lHelo2bG9LeHlTeGJRSU9fM2RyaVozXzJydlVLc3RQZGQxTXhzbU9qSF9jM0dvVHNjSXlpeThtT3lHb056Ni1LbGFaZDRwMGJwVEZLSWZHeHhvRFViU0JMNy1KMmxHT1oyb3BXQnNCazhNM2txaGtvT3NidVpvYjJzSnZrM0ZNRnlrWUFO?oc=5",
+          "source": "Inside The Rink",
+          "published": "2026-12-03T07:02:36-07:00",
+          "summary": "NHL Game Preview: Colorado Avalanche at Detroit Red Wings with Line Combinations 12/03/2026 &nbsp;&nbsp; Inside The Rink"
         }
       ],
       "Nuggets": [
         {
-          "title": "Denver Nuggets vs Philadelphia 76ers Dec 2, 2026 Game Charts - NBA.com",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzdm1IMWhrZ2lVanBpY1o2cTAyX0w1N3YxYTR0TExOREVNRW5tbjFjWHc4cW1kMnRJX3ptckJVWnRwV0ktUVBuMktqa0Njd01WUzZ4Tm9yMGc2SFhWeWUxU24zVl95SHFuOEE?oc=5",
-          "source": "NBA.com",
-          "published": "2026-12-02T06:26:26-07:00",
-          "summary": "Denver Nuggets vs Philadelphia 76ers Dec 2, 2026 Game Charts &nbsp;&nbsp; NBA.com"
+          "title": "Sixers\u2019 deep reserves fuel improbable win over Denver Nuggets: \u2018They knew they had to step up\u2019 - Inquirer.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGE0TFBRb1laTnFKbjRUV0R3ZUkteDBhcXZBWXFfNU12ZUdnUDZHc1dtejVfUDFCWG1Hd055OUwwazctUkk4NWczdkVVWkx0VUt4WFc1d2M4aDlsTlBsUHF3bXgwSnRrd0hISU1YMTlERGpvNFA0Wi1yOXBsRHdmTlhhUGMxdVBoWG5XX0h1aEctaUltNEx1RQ?oc=5",
+          "source": "Inquirer.com",
+          "published": "2026-12-03T05:20:21-07:00",
+          "summary": "Sixers\u2019 deep reserves fuel improbable win over Denver Nuggets: \u2018They knew they had to step up\u2019 &nbsp;&nbsp; Inquirer.com"
         },
         {
-          "title": "Denver Nuggets face Philadelphia 76ers on KTVD: Will LeBron, Embiid duck Jokic? - 9NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQemctdUpZRjRkRnZJQkk1NHdVSGFuMG1VenRUT3dUb2t6UnlJc0l0aFVuTldRS1VHRWNReXEtdEFFOWJhSHpfbVdLMy1QcVhvVEo0UEphbkszSlpfZWVPQzB2UGtkcGJaRkdyMkZDMzU0aXI3NWtlVW5MZlVOUzZjbHMtLTZtMTBvQ202ejQ0cmpQT3RvVUpuT2xaUTFpX25qVlZBaTBad0wzMmtGWEdkTXcyOTVsZ2dqSk1ZOEdOcGNyYzhsWTd2QW5JYnZLUm5SaGFkb3liLWNqSDJoMDYzWXRUdkNjeFBHdmg0YzdRNkI2d1NGcmFvVkRXdXZuR1VjbWc?oc=5",
-          "source": "9NEWS",
-          "published": "2026-12-02T06:50:00-07:00",
-          "summary": "Denver Nuggets face Philadelphia 76ers on KTVD: Will LeBron, Embiid duck Jokic? &nbsp;&nbsp; 9NEWS"
+          "title": "76ers 119-103 Nuggets (Dec 2, 2026) Game Recap - ESPN",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4QlREalBiYlNodXd1eC1EeEdJZWFacjB5VGRHMWVFb0FJdFJHQTVhaXE0UHB4cXV5SFB5SkxZei1LUURoeHItRWNxcC1HMWZlWUtQcjkySFpLNFE?oc=5",
+          "source": "ESPN",
+          "published": "2026-12-02T19:45:20-07:00",
+          "summary": "76ers 119-103 Nuggets (Dec 2, 2026) Game Recap &nbsp;&nbsp; ESPN"
         },
         {
-          "title": "Denver Nuggets @ Philadelphia 76ers: Live game updates, stats, play-by-play - Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUDRxM0dCdzNORlFjWGpOc0pYejRvckVLWl91LXpDQWhRUldHaWlScFowUTJzZXUzTFlaY0phcG1vVFVRb1F6bHFiTEVXQmdwa3k5R0duRHYzOVpWSmRVYjUtd29jcDVEY0xwdUtISFR2YWk1M3BuQ1ZpZERQTlU?oc=5",
-          "source": "Yahoo Sports",
-          "published": "2026-12-02T05:30:27-07:00",
-          "summary": "Denver Nuggets @ Philadelphia 76ers: Live game updates, stats, play-by-play &nbsp;&nbsp; Yahoo Sports"
+          "title": "Why the Denver Nuggets Have to Consider Every Option - DNVR",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZW54ekdIUzFTcGlmX1l6V0JteUtvelRsREZaTG9JZmhTWGVvRW1MZHV6d3h5MkRqM3p6XzlHbElNWU5RdnpUVl9DSnVwd2NYTUpOUXB3azRwYWNGTVdJTDRzaDM0MENTRElCU3VhS0Vra1F5UTlnVVUzMC1yQQ?oc=5",
+          "source": "DNVR",
+          "published": "2026-12-03T00:54:57-07:00",
+          "summary": "Why the Denver Nuggets Have to Consider Every Option &nbsp;&nbsp; DNVR"
         }
       ],
       "Rockies": [
         {
-          "title": "Wednesday Rockpile: The Rockies can\u2019t afford a prolonged lockout - Purple Row",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSG5TNk5XUW56X1J3WXdjcVdQb05TUXo5eC0zWGJMd2NxdFBueGdYVFZHay11SmlHbVBidzdsYl9IUi1PRHpXWnc0UTdWWDhxOWRUT1pCUjJmVUUtUHhSMDBaRVMzMTlrRDlVcG1NSTIxamZxODlXYmZWWlYzUWI5Y2pReVM0ZHNxR19jU1NXMThGWGJiUURhWC1TQnVVTmt0UEROUXFQckk2VDhCTWNZdjJlM0g?oc=5",
+          "title": "Thursday Rockpile: The Rockies newfound starting depth allows them to triple-down on long relief - Purple Row",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb0c2SXBOaWNCRXdGZnBJdE5fZ1B5M2ZYdE9WTkI2OTR1U3VLUGJVQS1ickNjTzhTRl9PRk5QWkN5ZFVOaE9Dd19scHVwRFdQREdNTC1MODRMU21mcWtZbGc3b283bHc1eHgyRTE4VDVHUHhBemNfeVNkVzBMVEVLXzFvYUdwWGh2Skl5VERQNVBsUl9idlpKUHhGVGR2N18tYVQxRk9JbjdjLVlDMWh5R3dnZXZSaUNIOC0teVQ2SFVSU1BiVGVXcXZNaWROQ1Bkc2NLY0NVeWhmUEJaN1E?oc=5",
           "source": "Purple Row",
-          "published": "2026-12-02T08:00:00-07:00",
-          "summary": "Wednesday Rockpile: The Rockies can\u2019t afford a prolonged lockout &nbsp;&nbsp; Purple Row"
+          "published": "2026-12-03T08:00:00-07:00",
+          "summary": "Thursday Rockpile: The Rockies newfound starting depth allows them to triple-down on long relief &nbsp;&nbsp; Purple Row"
         },
         {
-          "title": "Grading Rockies Offseason So Far With MLB Lockout Officially Underway - Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmxoVmhhb0dKaVVCZDRFX3BZWTQyN0VVa3k3YUM1T2dOWWFZdkhJQkgtcVlsMWd4VDFsWkFHdTlONEJKdUdZQ2NfUUJvRHE5ZThDWUNBRWtWSF9MVS1OZml0WEpOYmM2UzN6RUEyeUtpd05HRDlwX1JUQy14SktCUWlDaXRiZ0NKQkNRNUhlZFlpaEpOdHN6Y2pZZHZEMkMwVFE?oc=5",
+          "title": "Scaling the Rocks: After spending some money, the Rockies settle in for a long winter - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUjVCRE5aek1pbTZFbDFWVWd0TVYzY2lkVUtGOEhPckpKaF9LcTUtc014ckZtdTVOS2toNmNYV2RjNGg3MEJ2Z3Z3M2tQcVhtOUtXa0pHWG8yZkZhTFJsQXNDV1dQYVBkT0tTbUZ2a1RIbGNPMEM2TWNKelhVVUdwMEtWbk1YVVlyZk1XRjhoSHk0ZlE?oc=5",
+          "source": "Yahoo Sports",
+          "published": "2026-12-03T06:00:00-07:00",
+          "summary": "Scaling the Rocks: After spending some money, the Rockies settle in for a long winter &nbsp;&nbsp; Yahoo Sports"
+        },
+        {
+          "title": "Projecting Rockies Opening Day Starting Rotation and Bullpen Right Now - Sports Illustrated",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbUxsVEdPUmxrdkZxWlh0YWRJU0JvLXN1U1RCcXJ4bUxrZl9EeFhsZkREY0F6MG45QlJPLVBTMURudkFXTFpYNlVCd2lBR3VhbjZUZER1bFdlN0hfSjd4Q0oxVlFST0tZaXRDUzJWNmVJWWtRZkFHNVBpZEtBZHAzNkdiQngwWTFSU2xySDcwMGpkWmRwQXB1Ukl5SlNaV3RRTDgzMVNzTzZFQQ?oc=5",
           "source": "Sports Illustrated",
-          "published": "2026-12-02T08:00:00-07:00",
-          "summary": "Grading Rockies Offseason So Far With MLB Lockout Officially Underway &nbsp;&nbsp; Sports Illustrated"
-        },
-        {
-          "title": "Colorado Rockies Acquire Infielder/Outfielder Rikuu Nishida from Chicago White Sox in exchange for Minor League Left-Handed Pitcher Garrett Brewer - MLB.com",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQY3VZMWdUcUVHdlcwb0xfMEM2aEtFdmRFM2ZQblh0eWhIMGFla1RwMUV1dTcwblFnTTJwajA1YlQ3UnVENUxrRDFDSWs4SmpoMWdwUVlvM0tXSDdJaFFxdHFaa08yV1NBVWYyS1BJalNCaVEycllyb2Fqb2U2dUt4WGVtYkpld1k1bzJ1bVVuX2hKSG9tYkFpTTJHYzE1cHhnOUxscDc3NXhmZm5UQjZibDB1eWZhZ0FoWjR6RDJ3NUlYRVdWQjBvckcxTU5jWUItd010T3h3OVVOLUJJZXdEcEJiUi1faDY5WGdoSjg3SzRFTkJuVUliT2U3TGtEZ0Jqb0JST0pXMU5qVnBF0gGYAkFVX3lxTE1oc2FWMEJJMUtaM1hZaDFqNnhfMFo2cE1zYlE1dEU0VVBoMlM0VXdaOV9GYloxUDVnejktVHRXNXZVM2VvLUhNZE1QTjdOSzdkZUJOTHM1ek5kaU82dlI4V2FUZUFSbVRJX2NUNWJZQU9vU0FiWmY4WHpRMG1EWGpuYmRXRUtYUGVRN0dmN0FiQTlWUjRuUng2azdwdVI4cm9sanpnalBjUTZySmdBMzFzOWJrWGktdWtJWFRyVHFPZlk1eS1TaDZ0MHZobFhOVXk2QkItbXgyQU5nM09LVVhBNUZmSmJ1ZEFEdzhqcS1vQUdJWVg1TlRWSzhiT3AxUHl0V21GNnR2ZWVHVW9yZzc1OHFFLUJ5UGE?oc=5",
-          "source": "MLB.com",
-          "published": "2026-12-01T17:03:08-07:00",
-          "summary": "Colorado Rockies Acquire Infielder/Outfielder Rikuu Nishida from Chicago White Sox in exchange for Minor League Left-Handed Pitcher Garrett Brewer &nbsp;&nbsp; MLB.com"
+          "published": "2026-12-03T08:00:00-07:00",
+          "summary": "Projecting Rockies Opening Day Starting Rotation and Bullpen Right Now &nbsp;&nbsp; Sports Illustrated"
         }
       ]
     },
     "us_news": [
       {
-        "title": "US House approves bill to force release of more Epstein files - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREhtR3BDTm14ejFWdXRob3dnMnZaaWZjNUtRQmJuUXExSjVUR2FaQ1hQazNKQzJjRVd5Qlh6WUZodnlVMDB5eFp0NHcyRHBmN0JZcXJZbTQ3LTJjaVEyX0l6Q1VNMEthMmxmVWFPM3ZVbFVUOTcyLWdobzFZMEdXTzdLclRSRUF6UUM0cmltXzBFSXdMX1M3UkdSczZUamVkTVhTZGJ3?oc=5",
+        "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenkxb3FYTU9Ddk1lVWdVWjhDVEpIRjhSb2drbmEwZEJOaUVUN2FSN09nbnhhYk13TGRBR0tzNl95bS0yS1JuZzVLYUh0NEFYZEZIUWZnS3JRNm1sN2JRb3BmbHFDSGc5WlFVZzhvSTFoV1dmMXFOR0xWM1A2aVFfZVUyTllqSzFWa01fbzRkeFF2UmxJdnd0VkJGS2hlekFEclNDdk9ucWVDbEcwTjdQbmlXZVFsa2phbXdRVy0tcG0?oc=5",
         "source": "Reuters",
-        "published": "2026-12-01T12:03:00-07:00",
-        "summary": "US House approves bill to force release of more Epstein files &nbsp;&nbsp; Reuters"
+        "published": "2026-12-02T16:13:16-07:00",
+        "summary": "Trump clears Syria to receive US military assistance in latest step towards normalising ties &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "US Supreme Court to hear challenge to bans on assault rifles - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5",
+        "title": "FTC and states sue to block Cintas' $5.5 billion acquisition of rival UniFirst - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWXJCNmdudDlvenFpVVo4dnJCU0tfTHpHOVB0OFNYUDJacEtuWFhMSExMWEc2SHd0T2pVZmhUcXZOU1pWWFlMSlZhbjhzSEdtQ1Rld240Q1VySHIyaDVkUGlKX1RGLVFqV1JFblNhdTJZRGxheEFkWEx0Zkk2WG1RVFNQRHpZUEV3SkktSnlPSTJNQ1FqWG0zYUctd0JzN2JxQVJpcQ?oc=5",
         "source": "Reuters",
-        "published": "2026-12-02T04:13:49-07:00",
-        "summary": "US Supreme Court to hear challenge to bans on assault rifles &nbsp;&nbsp; Reuters"
+        "published": "2026-12-02T15:00:00-07:00",
+        "summary": "FTC and states sue to block Cintas' $5.5 billion acquisition of rival UniFirst &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmRnQ0JhdVVqellmdENWMVRFVTNETVpHNHN5QmQ5S2lUaGkzYkxmX2lRM0ZBa09DSWphV3gtdHAwbEZPVWtNYTNuNDZPQzVLMnUtX2IxWU83dkZubTFILTZEaENaYTBOT2h3LW1zMzVNT2xTQnkySHF0SWZ5LTU3Q1ljM1FzMVhEcWNZZENqaXRlN1F0Um5saTF3?oc=5",
+        "title": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVY5ajNiS3RfdnhqSlk2NDJqX2VTcHpOS1lqTEw5UjV0dGRiRGpwenJ0TTdrdGcyLWo5Q1lTemlDVzlpQlJmZVMtN2ViSDRiNWJSMERVWGdGSkNGaHZ4NGVDT3FoeTQyMG96Q21jenFzdXJ3RUZWQTIyTWZfVFRSZ2NyWXlfSW1vZlFNM2dTQ3ZJaGV6QThwdnNYV2NQQ0VTTGRKQTdoZTR1dlMxejM0Wm1JYVJldw?oc=5",
         "source": "Reuters",
-        "published": "2026-12-01T09:17:00-07:00",
-        "summary": "Trump and Azerbaijan leader meet at White House to deepen ties &nbsp;&nbsp; Reuters"
+        "published": "2026-12-02T21:58:00-07:00",
+        "summary": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Trump says US is not looking for an agreement with Iran - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA?oc=5",
+        "title": "US House to vote next week on landmark Chinese car ban - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw?oc=5",
         "source": "Reuters",
-        "published": "2026-12-01T11:52:48-07:00",
-        "summary": "Trump says US is not looking for an agreement with Iran &nbsp;&nbsp; Reuters"
+        "published": "2026-12-02T09:02:00-07:00",
+        "summary": "US House to vote next week on landmark Chinese car ban &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5",
+        "title": "US appeals court rejects Trump bid to end disfavored grants amid states' challenge - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUVM0TDhzRmhVRVR5RGdkSWgzRnhmeVQ2aUE2SjFVcWJLU1hEcWpKM0o0d0RvZ25tSXpDZS0yMGJ4ZGN6aHk4bV9ZWVMwSkd4MzByLWRCa1VLMGt0VTZPYU8yV3RVdDdYNHRJMGV3ZGNGQk1KSHF1SFdPT1BlbzRSQWkzR2dtdk5KSWlselBIdmgtdFh6OC0tWG1HTHRUcmpUS3dWSktoTEMzZjNab2tpRWZKZ0M1c01sMHVyM1hrR0FQWGkyN2labkx3Yw?oc=5",
         "source": "Reuters",
-        "published": "2026-12-01T14:52:23-07:00",
-        "summary": "Trump says Turkey agreed to get rid of Russian S-400 defenses &nbsp;&nbsp; Reuters"
+        "published": "2026-12-02T14:50:10-07:00",
+        "summary": "US appeals court rejects Trump bid to end disfavored grants amid states' challenge &nbsp;&nbsp; Reuters"
       }
     ],
     "world_news": [
       {
+        "title": "World stocks are mostly higher as the Nvidia inquiry widens in the US - AP News",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
+        "source": "AP News",
+        "published": "2026-12-03T02:30:00-07:00",
+        "summary": "World stocks are mostly higher as the Nvidia inquiry widens in the US &nbsp;&nbsp; AP News"
+      },
+      {
+        "title": "Over a freeway near Los Angeles, animals can roam safely thanks to world's largest wildlife crossing - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcDVFNmJmMVI1ZXY3RUNmWWdKbUx1OWJISTB3Ym1OeFhCZUhjUXBkamEtM1VuM3VYcndIOVNqUkRzTE40T1A3akhybnpydF9FX3FCZG1zUGQ4bVpoZ0dQczZZcXE0dXg1c0Uta2xTWHl3M3lUZUM5MDQ1Zy1hQWFtWW4tUWRhRlQ4QWkwR1Q1eWc2dlR4d3BJRUNvZUdJWFk4cUx4NHBVZHlDbmpCdjFTRlpwc0t1MjJ2?oc=5",
+        "source": "AP News",
+        "published": "2026-12-02T18:22:00-07:00",
+        "summary": "Over a freeway near Los Angeles, animals can roam safely thanks to world's largest wildlife crossing &nbsp;&nbsp; AP News"
+      },
+      {
         "title": "Safran in talks to buy night vision firm Theon International - Reuters",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWTNUOVhQVjR1U3ZkX2NjMVFmTENsd3QxcnJsMkRpMlNxeU9WSTN3N25uTUl1WXdMOUE5OS1BMDVkc3QzbTZrZ1puT2EwektHRFFXWnFEQUVpbDU2OFdLeWQ0c1o2QkJrQW1HU1N4d2gxUjQwWDU4aGpLMWlCX3ludVV1SDlCbEU3Y2s3aUdFSGdqWktoaTBSRExzS1hOWFNzeXNOZnFoVmU4V3ZpckVPMnpfZ2w4V0pBRVNxNXNxdG8yS0NQc0R6TUtZa2FNeXAwTEI4WXNxaw?oc=5",
         "source": "Reuters",
-        "published": "2026-12-02T04:22:38-07:00",
+        "published": "2026-12-02T09:43:19-07:00",
         "summary": "Safran in talks to buy night vision firm Theon International &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGxnWEMxZmQ0eGlxbEtDZTcyOTFDT0pBYzdhNnhUNDN6VVdXbWl2TEJuYVpVYjdFMFh3REwzN3U2bzVuYUlsazh4ZlVRaFNwLUpwN01ZQnhNOGZRV1lnd2JITzBPNTU3Vm1mWmxrMi12UzhzNzhzWjdUSW5weEFFMlozc2ExdERNS2pSUS1lSFpUNFlyR0ljeU5RUTRVOWpfRV8tdDJFQzZ4bHhhSG03bjFxZmdSRkVxUUxWOG9XSXMzNWlvbTlBQjVaSXZISDMydEE?oc=5",
+        "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
         "source": "Reuters",
-        "published": "2026-12-01T18:45:00-07:00",
-        "summary": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally &nbsp;&nbsp; Reuters"
+        "published": "2026-12-02T22:28:00-07:00",
+        "summary": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears &nbsp;&nbsp; Reuters"
       },
       {
-        "title": "World remembers Warren Buffett after his death at 96 - AP News",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZG5qNndWNkRVQ3I3RmoxT25wc3dUWTA0Umg3RHlQWl9UbmxsRkp2cTc5RTZ5b3F6R3d6QmFqTy1fY1VJRVdYY2d3OW5lMEhlNmJfTTJsZ2ZSNnNlQk4wdGpwUmdLeDZBcUVMM0FCRXh3WUhIT2ltbnRnbW4wcl91T0FFT1J0Q2Z2SGo0NDF1UHFTZw?oc=5",
+        "title": "Vatican finds \u2018exploding\u2019 caseload of nuns and friars in religious orders abused by superiors - AP News",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1BZZHZ0M1Ayd3FyUkpoRmdLZ0RNanlscVozRHNUV0g2T09DR1FpZjRuZkV4aXdnaHRTQlBiRTRpMGR5RmxfMlpzZFI4Ym5DWS1SckhXRlBPRFB4NE5Pd2dEbzdkWG5pelNzM2tCbjdqbm5KUDlTb3dUTTc0UFFKdGV5TE9xVC1XVl9nNTk1eHdEWDBiMTlwLUV1REhhUQ?oc=5",
         "source": "AP News",
-        "published": "2026-12-02T02:07:00-07:00",
-        "summary": "World remembers Warren Buffett after his death at 96 &nbsp;&nbsp; AP News"
-      },
-      {
-        "title": "England, Netherlands take commanding leads in Women's World Cup playoffs - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUG5ETkdjcGxlLTV4VUo2R3VIT1hNcUEtZmdHM2FrSFFKQ0hGWUI4QUpEZWQzd0dxcmEzdTRZTTAyS3IzVnhQdmNyTWFYZF9fME1PT0RpNFdPUjVwQ0x5S2YwOGo4U1FxajBjZ3hZRUhxWS1WdER3MUNkUDZVSDk3azVWZW1zU3pDTzJwM3VlWVRVekVhbXpyaEQ2eVpDODloc0hBMFVvR0hRV2dfbXBBbVVlLUpIamVq?oc=5",
-        "source": "Reuters",
-        "published": "2026-12-01T12:35:00-07:00",
-        "summary": "England, Netherlands take commanding leads in Women's World Cup playoffs &nbsp;&nbsp; Reuters"
-      },
-      {
-        "title": "Former IBM employee drops trade-secret lawsuit against company - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnNMMm5VUDR6SGFSX0NEb1UyNEEzSUQ2THZvTGw0WDNPemZsZ3NBRHhONnJ1QXJIQ1JkbWJMWlctcU5SaWlCWmJMUmhYT2M5UFEtcnR0RUItR3BQSUlCREFJT290YXZlTXYyMlRFZkdsellRYVZjakVkM1Z4OWgwTDQwNlVlMVZTTGttaDZUVnJyelI0amdCZmJERWFxcVFIQ0ZxWkJTMW4zYUlaclZlZzZEYS1OZw?oc=5",
-        "source": "Reuters",
-        "published": "2026-12-01T12:57:00-07:00",
-        "summary": "Former IBM employee drops trade-secret lawsuit against company &nbsp;&nbsp; Reuters"
+        "published": "2026-12-03T07:53:00-07:00",
+        "summary": "Vatican finds \u2018exploding\u2019 caseload of nuns and friars in religious orders abused by superiors &nbsp;&nbsp; AP News"
       }
     ],
     "auto_industry": [
       {
+        "title": "2027 Look Ahead: U.S. Auto Industry\u2019s Collision Course - Forbes",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazE1T1R1ZHdoREs4cDhCaXRlUDVMc0xoS1BMYjB2OTlvZ2JlUjFLdm1EUlJLZlFUZDZiWU9jU0NQMlN3ODNfak00S3Q3aE8tbW14czYwenQ1N1JTYUdvaDVXTUs2R18xQmJLS3JENGRtdlV4X0tKQjVoSjNGbUlRX0w3M0x3OGJvX2Zpb1hTdk5BbzJlT1d3UUQ2QkJ1NDZuWUM4?oc=5",
+        "source": "Forbes",
+        "published": "2026-12-03T04:30:00-07:00",
+        "summary": "2027 Look Ahead: U.S. Auto Industry\u2019s Collision Course &nbsp;&nbsp; Forbes"
+      },
+      {
+        "title": "\u2018It\u2019s brutally important\u2019: Former head of Toyota Mexico talks trade, facing Chinese competition in auto industry - San Antonio Report",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRXFuLXU3dU1hQWF5b2tTYklOR083RFlRUFA0RUk0U1N4OFpRZTBOYXc4YjluWlpfQ29zX3pFVTJTenRITk1LWEQ4cjNTd2VEU3JiengxWlBUQldvaFlUZEw0S1pCN2FnUW56NkJtZnUyNUxsUFM1eTE1QjVYZWNzNzNwMkY3LWVFVWNUX00tNzVFb3F3LVJ6eExQLXRmSnpWblVvRkRZVTVLSURvQTEtTy1NbW5SMXJSQkF1UmYtRThGa1FjUS1aUU9wZ2xGWjFTcVln?oc=5",
+        "source": "San Antonio Report",
+        "published": "2026-12-03T04:00:00-07:00",
+        "summary": "\u2018It\u2019s brutally important\u2019: Former head of Toyota Mexico talks trade, facing Chinese competition in auto industry &nbsp;&nbsp; San Antonio Report"
+      },
+      {
         "title": "Trump promised an auto industry 'renaissance.' Did he deliver? - USA Today",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHRXYzYxNXRqQTI4emQxQm5oYW1xUWxvaXNobThXaGFwY01PYmFzQ2xUZExxOUJpZnpXTmtoYUpYbGVEcFBfNi1mZGU2Z1BvSnNPeG5EY2ZhUWFDclpuaXhybTF5Si1QNlBkWXNJYy1ZeXZjd2ZoSnYxSG5LMGIzN0l1LVJGNExWRzY4Y0ZjZURSV1MxdEVIVGFnZnViOWVocUFEWkF5LXlsSlY3WGphWjNQQW1MRFduejlGdVl1Ujh4eVlh?oc=5",
         "source": "USA Today",
-        "published": "2026-12-02T05:34:00-07:00",
+        "published": "2026-12-02T13:54:00-07:00",
         "summary": "Trump promised an auto industry 'renaissance.' Did he deliver? &nbsp;&nbsp; USA Today"
       },
       {
-        "title": "'Unless Things Change, We Will Not Survive': Even Toyota Doesn't Feel Safe Right Now - InsideEVs",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iODNicHJmZ2xJbGJLNFJ0STMzcHFRSFZWWXJaWllkUG5BVk9fUG9BMzhMaVdCdVFQaVljNmJLWk1haDhzemEtSmRXanhLTFBxSndfLTcyNzlFejFCdnEtYmlOamhGOWNxcFdCV2dCV1g4OGtzdEg5eDMyRQ?oc=5",
-        "source": "InsideEVs",
-        "published": "2026-12-02T02:40:56-07:00",
-        "summary": "'Unless Things Change, We Will Not Survive': Even Toyota Doesn't Feel Safe Right Now &nbsp;&nbsp; InsideEVs"
+        "title": "The Auto Industry Is Investing in AI. Why Are Car Buyers Still Frustrated? - Boston Consulting Group",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuX3lWdEhfMlYwME54Rll0ZGx4SnJab0pIWGR1QW1wMzBhMm9XMjZWMzBIOUtaVHpaNUc1SGRaLTBURzVMaHJvVmhTeENiWGtReVBXQktVcEJJS01jV2ktbDZiMm5aWmFpMGNJVkFWcURBSnhPd0kxMg?oc=5",
+        "source": "Boston Consulting Group",
+        "published": "2026-12-02T22:09:09-07:00",
+        "summary": "The Auto Industry Is Investing in AI. Why Are Car Buyers Still Frustrated? &nbsp;&nbsp; Boston Consulting Group"
       },
       {
-        "title": "DW News. . Another blow to Germany's auto industry: US carmaker Ford will stop building cars at its Cologne plant in 2028, ending nearly a century of vehicle production in Germany. The closure is expected to affect around 2,300 jobs and comes just a few years after Ford invested $2 billion to turn the site into an electric vehicle hub. But demand for its EVs never took off as planned. #dwbusiness - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc0JtVVpSSmhtRW94TlFPLTNISnFQdzlMYlhwRlp3a2VHM2locURYYUtZc1NBdS1pbjRHU0NLa0dWdnlEUzA4OU9lNGk3QXBfWkQzcU41ZHpEdHgzYWFrbmRjTXNER2hsYkVWejVlM1lMaXFUSnpFbU5aVE5ic092b0l6M3JnY3hVb2dTOGJhM2lHdzdHUk1lTW5nS29pX3RPNjdXanMyVGFkeER5OUFxOGJxM0hMRU9qYUdqUUttbExodV9IRG1abWlLUm9abzFrZnhhVm1rRmdYb0FqQ1VTNA?oc=5",
-        "source": "Facebook",
-        "published": "2026-12-01T19:02:07-07:00",
-        "summary": "DW News. . Another blow to Germany's auto industry: US carmaker Ford will stop building cars at its Cologne plant in 2028, ending nearly a century of vehicle production in Germany. The closure is expected to affect around 2,300 jobs and comes just a few years after Ford invested $2 billion to turn the site into an electric vehicle hub. But demand for its EVs never took off as planned. #dwbusiness &nbsp;&nbsp; Facebook"
-      },
-      {
-        "title": "[Brokerage Focus] Guohai Securities: The automotive industry is undergoing a technological transformation; maintain \"Outperform\" rating - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGJna0ZORWI4NlhQeDI2dWQ4X29CQ0sxSXVuZE1VNzVMTVQxMjNDWDFjSjAzMzRLM09tdFFQUXo1QmNqREdnV1BMZzFVX0hVVDQyRTZFRHIwNEVqMW9UOEdYZmh2NnZGc2FVV0VIQVFjNTd1bEZsajJwd1F0SlJpNUlvbzk5ZzdIOHdGaGYxZk1kZDJtRXZ1Q0NMZHZGcjZQNElrOTgtNXhNaW1fdzFsYU5mSGJvMkJH?oc=5",
-        "source": "Moomoo",
-        "published": "2026-12-02T02:21:07-07:00",
-        "summary": "[Brokerage Focus] Guohai Securities: The automotive industry is undergoing a technological transformation; maintain \"Outperform\" rating &nbsp;&nbsp; Moomoo"
-      },
-      {
-        "title": "Renault joins calls to include T\u00fcrkiye as 'Made in Europe' debate intensifies | Daily Sabah - Daily Sabah",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSTh2bVpGa1o5R2ZOYU90Y0RINVdxRHl0VUUzQmxjeFZ0TDNTbS1yYTBKVXlHZE94SlU4dUt5TkdMemRCMUdwUmFUYW8tMDhGZVpqVHA0QXlGb0J3SVlDR2tJZ2ZWd2czdnRMTmoxSE1iejAyQ19KbUtjWkFEbGFvNkdaZ3BwSDQyT0oyeTJGWHEyOGR0T19FYlRnNkM1VzVsRVlGYkxhXzVIVDZWR2ZBSW9QM2Fjc2pSZW9pQlhXSnPSAcABQVVfeXFMT0k4dm1aRmtaOUdmTmFPdGNESDVXcUR5dFVFM0JsY3hWdEwzU20tcmEwSlV5R2RPeEpVOHVLeU5HTHpkQjFHcFJhVGFvLTA4RmVaalRwNEF5Rm9Cd0lZQ0drSWdmVndnM3Z0TE5qMUhNYnowMkNfSm1LY1pBRGxhbzZHWmdwcEg0Mk9KMnkyRlhxMjhkdE9fRWJUZzZDNVc1bEVZRmJMYV81SFQ2VkdmQUlvUDNhY3NqUmVvaUJYV0pz?oc=5",
-        "source": "Daily Sabah",
-        "published": "2026-12-02T05:54:00-07:00",
-        "summary": "Renault joins calls to include T\u00fcrkiye as 'Made in Europe' debate intensifies | Daily Sabah &nbsp;&nbsp; Daily Sabah"
+        "title": "Dealers and automakers are embracing AI. Why are buyers still frustrated? - Automotive News",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjFFbkd1dWNEaW85THZVOU84VlNlVXNHZmVEVnhnbGx1Rjh0VVBhdVdhWGVKWXpvTGVhZUpqQm1fV2hmVUV6dlhDVThUb1BrNkZ1bVlxeDRkQTU4NjFfRnljYjNnMklveGRKVWlrU0tQX2ZyUXh4dmJ5Vm16NmtwQjJVRGhGTEZTYzVia2tLUWtjS2lzTXpfRGZzUE1PM21qNjNRWV9hMmVzbWQyNWpBOTVyREVLQUlxTWc?oc=5",
+        "source": "Automotive News",
+        "published": "2026-12-03T07:00:00-07:00",
+        "summary": "Dealers and automakers are embracing AI. Why are buyers still frustrated? &nbsp;&nbsp; Automotive News"
       }
     ],
     "auto_software": [
       {
-        "title": "Britain's Open Tariff Door: Cox Automotive Forecasts Chinese Brands to Capture a Quarter of New-Car Market by 2027 - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFX3dHRHRyd0lRSThya085MHE1TWpTMmpwd3N3Z2ZMaHN6Q2xMYzJkak5fSFhHenJGc2FqLVk5U05BQmV1Y3ZJS0RSOUx0OVUtRWtkVjJLeVNYbm9UUXVZUjVNcnBLSGlmenJoNUowSUNvRVBCYmc?oc=5",
-        "source": "BigGo Finance",
-        "published": "2026-12-01T20:55:00-07:00",
-        "summary": "Britain's Open Tariff Door: Cox Automotive Forecasts Chinese Brands to Capture a Quarter of New-Car Market by 2027 &nbsp;&nbsp; BigGo Finance"
+        "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Manufacturing",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZlYyRVlFTWFOckhnVFpyamJBc3FvNHQwOU0xdGM4dFBCOG1YZkxaVExWTmhyREJsZEEzenZxUU13eFVTeTJ3SHZBcjhjQ1dBYVVURVFTbVZyQXYwaDZza25fV0ZxcEFRQVN3NGV2cmlod1pRX2FrejEweXpnZnNsMkd5ejU5VnVpRl9OTjY0ekpWQmkteUJmUlZLb3hIRnlSU25HNWhES29iWE5aSDZrcG1BS0VIcDlOV1VkcFJHYzRJYkVYS09vZ1F4eS1IbE45YWgtWWc3RGlHMEVVbXJGZFZLV3RUQjFV0gHuAUFVX3lxTFBGQjdzX1dxMnZmVDdOa1B5YXBNR3NaU0pmWWRIQWNXX1RiOWpVS3l6c2ZpSGNFSFhvbkxHQU1SRXlqZ3FaaUNfQVA4cXBOQmx5NFV6bjVLaVBTY2ltVHZHMWdBR2J4OF9aUjUzdmo2bi1VWkY2S0RMVURrREw0U0V6emh6U2ZhOHhHTjZkcndoeXRwVGlhOVRWNFhvb1AzTG9pTE1RMmV0Rk9SOTVhOU1kX2dKYzdZSkc2b2dvSFVPZGI3aUFINjJCckhUZDNEeHh1ekk1R2JSWnEzM0l0dl8tQTdqRHJJZGxPNnlMeUE?oc=5",
+        "source": "ET Manufacturing",
+        "published": "2026-12-02T08:12:04-07:00",
+        "summary": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says &nbsp;&nbsp; ET Manufacturing"
       },
       {
-        "title": "New data predicts Chinese car brands set to grab one in four UK new car sales in 2027 - Car Dealer Magazine",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMUtORXYwZUlfb1M2LURuR29wRXB4RE5mWHlsSUprXy11dkxocUsxaVlOeHU0X05aNjFQazVJenVqRnVjeHY5UmZHenU5ZExiUVZkWkFXZVpCcHJVX0JCTmVzRUNhak9mb0x4OVMwc216Y21YallUbHNFNjhkUTBsRFJkQlBGYnVZODZ6UXVzTTlOaUdTcnNCblRhMFBST1JxQzlPOVpmaTZvWm1YTTFoeVRRNUV3MUR4ZXotOFdWcVVqdXNyOU8yb0pR?oc=5",
-        "source": "Car Dealer Magazine",
-        "published": "2026-12-01T22:58:00-07:00",
-        "summary": "New data predicts Chinese car brands set to grab one in four UK new car sales in 2027 &nbsp;&nbsp; Car Dealer Magazine"
+        "title": "Tekion Avoids Sanctions For CDK Auto Dealer Antitrust Claims - Law360",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVFWQld5MXlpaG5hYjRXMHVEV3ZlSjYxV2F2WW1MMkZLM1g1QzdqVXVWcWFEUTMyQzB4UXowQUFHMjBONjROdmtLaW9jcjlac2J0RHRxNDhZOUkzTXE5SEV5RjJXeTNLc3FVZmg3S2kyckhGc3JhQkFNYm9PMVpXakNIUHZUcHNTREpMU3JndmJEdFNqZndKdmV5TGoyZnZkdGfSAVZBVV95cUxQY3kwWjlnb0JmOUpaTVpmNjczbEF3cEtBZEI2Mmx3SVdrdHRONXhtODZkVFhuYkh2VmdBSjc3MTlfeDdOWHlmT3FTNjg1ZjVaVVg1YXp6dw?oc=5",
+        "source": "Law360",
+        "published": "2026-12-02T19:03:42-07:00",
+        "summary": "Tekion Avoids Sanctions For CDK Auto Dealer Antitrust Claims &nbsp;&nbsp; Law360"
+      },
+      {
+        "title": "The Impact of Unsustainable Car Payments - CDK Global",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nQlNBRzRlUFJKTFNCRDUwckFxNU9SOU5tcHNPd1J4a3JjbnZWMDdqekk5Ym5FVjJJRjh4aHI3OWRlZTBXSl8tNDBnTHpLS25Yc1VGRlBvaENJTElIa252WnNJY0MwY1JzN1lfT3doTEFoWXRpZWww?oc=5",
+        "source": "CDK Global",
+        "published": "2026-12-02T08:46:51-07:00",
+        "summary": "The Impact of Unsustainable Car Payments &nbsp;&nbsp; CDK Global"
       }
     ]
   },
@@ -330,9 +337,9 @@
     "auto_software": {
       "label": "Automotive SaaS / Dealer Software",
       "status": "ok",
-      "candidate_count": 12,
+      "candidate_count": 16,
       "target_count": 5,
-      "count": 2,
+      "count": 3,
       "queries": [
         "vAuto OR DealersLink OR \"Cox Automotive\" when:1d",
         "\"CDK Global\" OR Tekion OR DealerSocket OR Dealertrack when:1d",
@@ -341,7 +348,7 @@
         "\"digital retailing\" dealership automotive when:1d",
         "\"inventory management\" dealership automotive software when:1d"
       ],
-      "relevance_filtered_count": 4
+      "relevance_filtered_count": 12
     }
   },
   "failures": [],
@@ -350,7 +357,7 @@
     "us_news": 5,
     "world_news": 5,
     "auto_industry": 5,
-    "auto_software": 2,
+    "auto_software": 3,
     "sports": {
       "Broncos": 3,
       "Avalanche": 3,
@@ -359,63 +366,87 @@
     }
   },
   "deduplication": {
-    "duplicate_count": 13,
+    "duplicate_count": 11,
     "dropped": [
       {
-        "section": "sports.Avalanche",
-        "title": "Makar, Landeskog propel Avalanche past Bruins for fifth straight win - NHL.com",
-        "source": "NHL.com",
+        "section": "sports.Broncos",
+        "title": "How the Denver Broncos can defeat the Miami Dolphins - Mile High Report",
+        "source": "Mile High Report",
         "duplicate_of": {
-          "section": "sports.Avalanche",
-          "title": "Landeskog's Three Points, Makar's Two Goals Lead Avalanche Past Bruins 6-3 For Fifth Consecutive Win - NHL.com",
-          "source": "NHL.com"
+          "section": "sports.Broncos",
+          "title": "How to Watch, Stream & Listen: Miami Dolphins at Denver Broncos - Miami Dolphins",
+          "source": "Miami Dolphins"
         },
         "reason": "summary-overlap",
-        "score": 0.7
+        "score": 0.72
       },
       {
-        "section": "sports.Avalanche",
-        "title": "Bergeron Number Retired, Bruins Fall to Avalanche 6-3 - NHL.com",
-        "source": "NHL.com",
+        "section": "sports.Broncos",
+        "title": "Broncos Parting Ways with RB J.K. Dobbins After Suspension - Sports Illustrated",
+        "source": "Sports Illustrated",
         "duplicate_of": {
-          "section": "sports.Avalanche",
-          "title": "Recap: Bruins fall to Avalanche, 6-3 - Yahoo Sports",
-          "source": "Yahoo Sports"
+          "section": "sports.Broncos",
+          "title": "Twitter reacts to Broncos parting ways with RB J.K. Dobbins - Broncos Wire",
+          "source": "Broncos Wire"
         },
         "reason": "summary-overlap",
-        "score": 0.75
+        "score": 0.72
       },
       {
-        "section": "us_news",
-        "title": "US House advances sweeping energy permitting bill - Reuters",
-        "source": "Reuters",
+        "section": "sports.Broncos",
+        "title": "Denver Broncos vs. Miami Dolphins: How to watch, listen and live stream the Broncos' Week 13 game - Denver Broncos",
+        "source": "Denver Broncos",
         "duplicate_of": {
-          "section": "us_news",
-          "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Reuters",
-          "source": "Reuters"
+          "section": "sports.Broncos",
+          "title": "How to Watch, Stream & Listen: Miami Dolphins at Denver Broncos - Miami Dolphins",
+          "source": "Miami Dolphins"
+        },
+        "reason": "near-title",
+        "score": 0.9
+      },
+      {
+        "section": "sports.Nuggets",
+        "title": "76ers 119-103 Nuggets (3 Dec, 2026) Final Score - ESPN",
+        "source": "ESPN",
+        "duplicate_of": {
+          "section": "sports.Nuggets",
+          "title": "76ers 119-103 Nuggets (Dec 2, 2026) Game Recap - ESPN",
+          "source": "ESPN"
         },
         "reason": "summary-overlap",
         "score": 0.6
       },
       {
-        "section": "us_news",
-        "title": "US House passes landmark energy permitting bill - Reuters",
-        "source": "Reuters",
+        "section": "sports.Nuggets",
+        "title": "Denver Nuggets vs. Philadelphia 76ers: Game Highlights - ESPN",
+        "source": "ESPN",
         "duplicate_of": {
-          "section": "us_news",
-          "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Reuters",
-          "source": "Reuters"
+          "section": "sports.Nuggets",
+          "title": "Philadelphia 76ers vs. Denver Nuggets \u2011 Game Highlights 12/02/2026 - NBA.com",
+          "source": "NBA.com"
         },
-        "reason": "summary-overlap",
-        "score": 0.6
+        "reason": "near-title",
+        "score": 0.9
+      },
+      {
+        "section": "sports.Rockies",
+        "title": "Is the Colorado Rockies\u2019 aggressive offseason finally a sign of real change? | Shapiro and Piro - BVM Sports",
+        "source": "BVM Sports",
+        "duplicate_of": {
+          "section": "sports.Rockies",
+          "title": "Is the Colorado Rockies\u2019 aggressive offseason finally a sign of real change?|Shapiro and Piro - Denver Sports 104.3 The Fan",
+          "source": "Denver Sports 104.3 The Fan"
+        },
+        "reason": "title",
+        "score": 1.0
       },
       {
         "section": "world_news",
-        "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
+        "title": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports - Reuters",
         "source": "Reuters",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
+          "title": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports - Reuters",
           "source": "Reuters"
         },
         "reason": "url",
@@ -423,11 +454,11 @@
       },
       {
         "section": "world_news",
-        "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism' - Reuters",
+        "title": "US threatens to withhold funding from UN food agency over disputed appointment - Reuters",
         "source": "Reuters",
         "duplicate_of": {
           "section": "us_news",
-          "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism' - Reuters",
+          "title": "US threatens to withhold funding from UN food agency over disputed appointment - Reuters",
           "source": "Reuters"
         },
         "reason": "url",
@@ -435,117 +466,69 @@
       },
       {
         "section": "auto_industry",
-        "title": "Ford to end car production in Germany after nearly a century - Reuters",
-        "source": "Reuters",
+        "title": "Ticking Auto Industry Issue: Lack Of U.S. Tooling Suppliers - Forbes",
+        "source": "Forbes",
         "duplicate_of": {
           "section": "auto_industry",
-          "title": "DW News. . Another blow to Germany's auto industry: US carmaker Ford will stop building cars at its Cologne plant in 2028, ending nearly...",
-          "source": "Facebook"
-        },
-        "reason": "syndicated",
-        "score": 0.771
-      },
-      {
-        "section": "auto_software",
-        "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - Reuters",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "auto_industry",
-          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
-          "source": "ET Auto"
+          "title": "Ticking Auto Industry Issue: Lack Of U.S. Tooling Suppliers - Yahoo Finance Singapore",
+          "source": "Yahoo Finance Singapore"
         },
         "reason": "title",
         "score": 1.0
       },
       {
-        "section": "auto_software",
-        "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - TradingView",
-        "source": "TradingView",
+        "section": "auto_industry",
+        "title": "House set to vote next week on Chinese vehicle ban after bipartisan deal - Automotive News",
+        "source": "Automotive News",
         "duplicate_of": {
-          "section": "auto_industry",
-          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
-          "source": "ET Auto"
-        },
-        "reason": "title",
-        "score": 1.0
-      },
-      {
-        "section": "auto_software",
-        "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-        "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-        "duplicate_of": {
-          "section": "auto_industry",
-          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
-          "source": "ET Auto"
-        },
-        "reason": "title",
-        "score": 1.0
-      },
-      {
-        "section": "auto_software",
-        "title": "Chinese brands to take 25% of new car sales in 2027, says Cox Automotive - Motor Trade News",
-        "source": "Motor Trade News",
-        "duplicate_of": {
-          "section": "auto_industry",
-          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
-          "source": "ET Auto"
+          "section": "us_news",
+          "title": "US House to vote next week on landmark Chinese car ban - Reuters",
+          "source": "Reuters"
         },
         "reason": "summary-overlap",
-        "score": 0.8
+        "score": 0.675
       },
       {
         "section": "auto_software",
-        "title": "Chinese brands could hit 25% UK market share in 2027 as RVs face key test, says Cox Automotive - Fleet World",
-        "source": "Fleet World",
+        "title": "Tekion Avoids Sanctions For CDK Auto Dealer Antitrust Claims - Law360",
+        "source": "Law360",
         "duplicate_of": {
-          "section": "auto_industry",
-          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
-          "source": "ET Auto"
+          "section": "auto_software",
+          "title": "Tekion Avoids Sanctions For CDK Auto Dealer Antitrust Claims - Law360",
+          "source": "Law360"
         },
-        "reason": "summary-overlap",
-        "score": 0.736
-      },
-      {
-        "section": "auto_software",
-        "title": "UK market share of Chinese car brands could reach 25% in 2027, Cox Automotive says - Traders Union",
-        "source": "Traders Union",
-        "duplicate_of": {
-          "section": "auto_industry",
-          "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Auto",
-          "source": "ET Auto"
-        },
-        "reason": "near-title",
-        "score": 0.833
+        "reason": "title",
+        "score": 1.0
       }
     ]
   },
   "curation": {
-    "trimmed_count": 74,
+    "trimmed_count": 71,
     "trimmed": [
       {
         "section": "sports.Broncos",
         "target_count": 3,
-        "trimmed_count": 9
+        "trimmed_count": 6
       },
       {
         "section": "sports.Avalanche",
         "target_count": 3,
-        "trimmed_count": 7
+        "trimmed_count": 9
       },
       {
         "section": "sports.Nuggets",
         "target_count": 3,
-        "trimmed_count": 9
+        "trimmed_count": 7
       },
       {
         "section": "sports.Rockies",
         "target_count": 3,
-        "trimmed_count": 9
+        "trimmed_count": 8
       },
       {
         "section": "us_news",
         "target_count": 5,
-        "trimmed_count": 13
+        "trimmed_count": 15
       },
       {
         "section": "world_news",
@@ -555,7 +538,7 @@
       {
         "section": "auto_industry",
         "target_count": 5,
-        "trimmed_count": 14
+        "trimmed_count": 13
       }
     ]
   },
@@ -588,7 +571,7 @@
       "items": [
         {
           "label": "DealersLink / auto retail SaaS",
-          "signal": "Britain's Open Tariff Door: Cox Automotive Forecasts Chinese Brands to Capture a Quarter of New-Car Market by 2027 - BigGo Finance",
+          "signal": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says - ET Manufacturing",
           "application": "Translate vendor/product movement into a question: what dealer task is still manual, slow, or poorly measured, and can DealersLink make that workflow simpler?"
         },
         {
@@ -598,7 +581,7 @@
         },
         {
           "label": "Future AI business",
-          "signal": "US House approves bill to force release of more Epstein files - Reuters",
+          "signal": "Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters",
           "application": "Favor narrow, paid workflow wedges: a recurring report, an agent that saves a team 30 minutes daily, or an integration that turns messy inbox/CRM data into decisions."
         },
         {
