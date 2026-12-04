@@ -1321,11 +1321,6 @@
       ],
       "ai_agents_radar": [
         {
-          "headline": "TLDR AI: Qwen 4, Cognition at $78B, Anthropic honeytokens",
-          "url": "https://tldr.tech/ai/2026-12-04",
-          "takeaway": "A new model and a coding-agent valuation are the headlines. Neither changes today's setup. Keep the current split of models, and do not add a tool unless it removes a step you repeated this week."
-        },
-        {
           "headline": "Tech firms back a U.S. push to upgrade encryption",
           "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
           "takeaway": "Dealer groups will ask vendors how customer data is encrypted. Have a one-paragraph answer ready before a security questionnaire shows up in a deal."
