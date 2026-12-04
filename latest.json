@@ -1,6 +1,6 @@
 {
-  "status": "partial-success",
-  "generated_at": "2026-12-03T17:52:08.067636-07:00",
+  "status": "ok",
+  "generated_at": "2026-12-03T17:53:51.780664-07:00",
   "date": "2026-12-03",
   "news_window_hours": 24,
   "weather": {
@@ -22,7 +22,29 @@
   "tldr_crypto": null,
   "sections": {
     "sports": {
-      "Broncos": [],
+      "Broncos": [
+        {
+          "title": "How to Watch, Stream & Listen: Miami Dolphins at Denver Broncos - Miami Dolphins",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlFlT0tqSlJNcnZwSGFpZGRsMWhJRlpKcTRkQUdGYlJrVmotZEtTOWxNVWJ2Ym9aUWlRWjcyMnhVR240YTVqQjFjbllPYTNfdTZrRV9nWVBGbkZ0Tm55U2RsMWVYSTA4blY0NVZvZ0tsSnk2d0tTODAzdk9SNng0eVY4cUZtS2ZpQmh1WUJhdnhXTGFaWWVveTJR?oc=5",
+          "source": "Miami Dolphins",
+          "published": "2026-12-03T16:55:53-07:00",
+          "summary": "How to Watch, Stream & Listen: Miami Dolphins at Denver Broncos &nbsp;&nbsp; Miami Dolphins"
+        },
+        {
+          "title": "'He helped build such a strong bond between this team': Broncos reflect on Jamar Cain's lasting impact as they continue to mourn his loss - Denver Broncos",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZlR3MjVRWm9DUkNWeG1Cb2FkSnJjZUxGYXM0YlpvelZsaVY1eWVfYkJHTGRlX2NtWm1UWURzeDlSODZfNmFld1NTckwzUGVMS1FIYm9ZVjA5aDdMUWUxNFd3NzBidkFXLXpKenpSN2E2QzE2RUdZX0lRa1htU1NvSjB2dzJUMWZUc0pETkRhZnhvcTNtY1p5VUZsekoySEVHNjk4bnBYNjQ0SlhuMzhfeTVFMGxzMGZsR1NHRDI4NGdxMWFTcTFzOFEyTnVaMHBjZU1KcFdXNm1yTzRLWEd3dFgzal9lclliaU9KYWNMTHlnbDdxUm5HWldCa0Nadw?oc=5",
+          "source": "Denver Broncos",
+          "published": "2026-12-03T17:46:56-07:00",
+          "summary": "'He helped build such a strong bond between this team': Broncos reflect on Jamar Cain's lasting impact as they continue to mourn his loss &nbsp;&nbsp; Denver Broncos"
+        },
+        {
+          "title": "Broncos have extended cornerback Ja\u2019Quan McMillian on a four-year, $52 million contract - Mile High Report",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUUybWFVM05iRVBHSzUxb3AyY1hXRmw4aFdWOWZINzRNTWpzaWFSRF9vTEVmZ0tNMXI0NTZjUTQtc3VPOEhMOXRQTElFMFhQREVkWlZld0VqU0hEQ0MwVXBSR3VTNkltSmJkaXN4SFoxMk9iTndrSUQzWHJiMVhVZzNnZk5ISnFrRHUtNEgxV3llaldxcUFkVklFc1p2ZXd1blpXVVNDcFNDems?oc=5",
+          "source": "Mile High Report",
+          "published": "2026-12-03T12:16:04-07:00",
+          "summary": "Broncos have extended cornerback Ja\u2019Quan McMillian on a four-year, $52 million contract &nbsp;&nbsp; Mile High Report"
+        }
+      ],
       "Avalanche": [
         {
           "title": "Pregame - Bednar (Dec. 3) - NHL.com",
@@ -257,12 +279,13 @@
     },
     "sports.broncos": {
       "label": "Denver Sports / Broncos",
-      "status": "error",
-      "count": 0,
-      "error": {
-        "type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
+      "status": "ok",
+      "candidate_count": 12,
+      "target_count": 3,
+      "count": 3,
+      "queries": [
+        "\"Denver Broncos\" when:1d"
+      ]
     },
     "sports.avalanche": {
       "label": "Denver Sports / Avalanche",
@@ -341,18 +364,7 @@
       "relevance_filtered_count": 9
     }
   },
-  "failures": [
-    {
-      "component": "sports.broncos",
-      "label": "Denver Sports / Broncos",
-      "status": "error",
-      "count": 0,
-      "error": {
-        "type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
-    }
-  ],
+  "failures": [],
   "counts": {
     "calendar": 0,
     "us_news": 5,
@@ -360,15 +372,27 @@
     "auto_industry": 5,
     "auto_software": 4,
     "sports": {
-      "Broncos": 0,
+      "Broncos": 3,
       "Avalanche": 3,
       "Nuggets": 3,
       "Rockies": 3
     }
   },
   "deduplication": {
-    "duplicate_count": 5,
+    "duplicate_count": 6,
     "dropped": [
+      {
+        "section": "sports.Broncos",
+        "title": "Denver Broncos lock in CB Ja\u2019Quan McMillian on a four-year deal - Mile High Sports",
+        "source": "Mile High Sports",
+        "duplicate_of": {
+          "section": "sports.Broncos",
+          "title": "Broncos have extended cornerback Ja\u2019Quan McMillian on a four-year, $52 million contract - Mile High Report",
+          "source": "Mile High Report"
+        },
+        "reason": "summary-overlap",
+        "score": 0.562
+      },
       {
         "section": "sports.Avalanche",
         "title": "Colorado Avalanche @ Detroit Red Wings: Live game updates, stats, play-by-play - Yahoo Sports",
@@ -432,8 +456,13 @@
     ]
   },
   "curation": {
-    "trimmed_count": 68,
+    "trimmed_count": 76,
     "trimmed": [
+      {
+        "section": "sports.Broncos",
+        "target_count": 3,
+        "trimmed_count": 8
+      },
       {
         "section": "sports.Avalanche",
         "target_count": 3,
