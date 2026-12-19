@@ -3,4 +3,4 @@
 Public unlisted daily HTML briefing published by Hermes.
 
 - Latest: https://John-tip.github.io/hermes-daily-briefing/
-- Archive example: https://John-tip.github.io/hermes-daily-briefing/archive/2026-12-18.html
+- Archive example: https://John-tip.github.io/hermes-daily-briefing/archive/2026-12-19.html

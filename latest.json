@@ -1,7 +1,7 @@
 {
-  "status": "partial-success",
-  "generated_at": "2026-12-18T08:11:27.792446-07:00",
-  "date": "2026-12-18",
+  "status": "ok",
+  "generated_at": "2026-12-19T08:11:32.992525-07:00",
+  "date": "2026-12-19",
   "news_window_hours": 24,
   "component_status": {
     "weather": {
@@ -26,13 +26,14 @@
     },
     "sports.broncos": {
       "label": "Denver Sports / Broncos",
-      "status": "degraded",
+      "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 78,
-      "with_summary": 2,
+      "candidate_count": 79,
+      "with_summary": 1,
       "sources_used": [
-        "ESPN",
+        "AOL.com",
+        "Athlon Sports",
         "Just Blog Baby"
       ],
       "sources": [
@@ -41,19 +42,21 @@
           "url_host": "site.api.espn.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 2,
+          "candidate_count": 0,
           "dropped": {
-            "not-relevant": 4,
-            "outside-window": 19
+            "not-relevant": 3,
+            "outside-window": 22
           }
         },
         {
           "name": "Bing News",
           "url_host": "www.bing.com",
-          "status": "error",
-          "error": {
-            "type": "FetchError",
-            "message": "returned an HTML page instead of a feed"
+          "status": "ok",
+          "raw_count": 12,
+          "candidate_count": 1,
+          "dropped": {
+            "not-relevant": 1,
+            "outside-window": 10
           }
         },
         {
@@ -61,9 +64,9 @@
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 76,
+          "candidate_count": 78,
           "dropped": {
-            "not-relevant": 24
+            "not-relevant": 22
           }
         }
       ]
@@ -73,11 +76,12 @@
       "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 97,
-      "with_summary": 3,
+      "candidate_count": 62,
+      "with_summary": 2,
       "sources_used": [
-        "Bleacher Report",
-        "ESPN"
+        "CBS News",
+        "ESPN",
+        "Nugg Love"
       ],
       "sources": [
         {
@@ -85,10 +89,9 @@
           "url_host": "site.api.espn.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 6,
+          "candidate_count": 1,
           "dropped": {
-            "not-relevant": 3,
-            "outside-window": 16
+            "outside-window": 24
           }
         },
         {
@@ -96,9 +99,9 @@
           "url_host": "www.bing.com",
           "status": "ok",
           "raw_count": 12,
-          "candidate_count": 6,
+          "candidate_count": 1,
           "dropped": {
-            "outside-window": 6
+            "outside-window": 11
           }
         },
         {
@@ -106,9 +109,9 @@
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 85,
+          "candidate_count": 60,
           "dropped": {
-            "not-relevant": 15
+            "not-relevant": 40
           }
         }
       ]
@@ -118,11 +121,11 @@
       "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 31,
-      "with_summary": 3,
+      "candidate_count": 36,
+      "with_summary": 2,
       "sources_used": [
-        "Bleacher Nation",
-        "ESPN"
+        "ESPN",
+        "FloHockey"
       ],
       "sources": [
         {
@@ -132,8 +135,8 @@
           "raw_count": 25,
           "candidate_count": 2,
           "dropped": {
-            "not-relevant": 4,
-            "outside-window": 19
+            "not-relevant": 2,
+            "outside-window": 21
           }
         },
         {
@@ -141,10 +144,9 @@
           "url_host": "www.bing.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 2,
+          "candidate_count": 0,
           "dropped": {
-            "outside-window": 7,
-            "not-relevant": 1
+            "outside-window": 10
           }
         },
         {
@@ -152,9 +154,9 @@
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 27,
+          "candidate_count": 34,
           "dropped": {
-            "not-relevant": 73
+            "not-relevant": 66
           }
         }
       ]
@@ -164,12 +166,12 @@
       "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 7,
-      "with_summary": 1,
+      "candidate_count": 4,
+      "with_summary": 0,
       "sources_used": [
+        "FantasyPros",
         "Purple Row",
-        "SB Nation",
-        "firstcoastnews.com"
+        "Yahoo Sports"
       ],
       "sources": [
         {
@@ -186,8 +188,8 @@
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 10,
-          "candidate_count": 1,
+          "raw_count": 9,
+          "candidate_count": 0,
           "dropped": {
             "outside-window": 9
           }
@@ -196,10 +198,10 @@
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 35,
-          "candidate_count": 6,
+          "raw_count": 39,
+          "candidate_count": 4,
           "dropped": {
-            "not-relevant": 29
+            "not-relevant": 35
           }
         }
       ]
@@ -209,11 +211,10 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 162,
+      "candidate_count": 158,
       "with_summary": 5,
       "sources_used": [
         "ABC News",
-        "CBS News",
         "NPR",
         "PBS NewsHour"
       ],
@@ -223,38 +224,10 @@
           "url_host": "www.cbsnews.com",
           "status": "ok",
           "raw_count": 30,
-          "candidate_count": 17,
-          "dropped": {
-            "not-relevant": 11,
-            "outside-window": 2
-          }
-        },
-        {
-          "name": "NPR",
-          "url_host": "feeds.npr.org",
-          "status": "ok",
-          "raw_count": 10,
-          "candidate_count": 10,
-          "dropped": {}
-        },
-        {
-          "name": "ABC News",
-          "url_host": "abcnews.go.com",
-          "status": "ok",
-          "raw_count": 25,
           "candidate_count": 24,
           "dropped": {
+            "not-relevant": 5,
             "outside-window": 1
-          }
-        },
-        {
-          "name": "PBS NewsHour",
-          "url_host": "www.pbs.org",
-          "status": "ok",
-          "raw_count": 20,
-          "candidate_count": 5,
-          "dropped": {
-            "outside-window": 15
           }
         },
         {
@@ -263,17 +236,48 @@
           "status": "ok",
           "raw_count": 10,
           "candidate_count": 7,
-          "dropped": {}
+          "dropped": {
+            "outside-window": 3
+          }
+        },
+        {
+          "name": "ABC News",
+          "url_host": "abcnews.go.com",
+          "status": "ok",
+          "raw_count": 25,
+          "candidate_count": 13,
+          "dropped": {
+            "outside-window": 12
+          }
+        },
+        {
+          "name": "PBS NewsHour",
+          "url_host": "www.pbs.org",
+          "status": "ok",
+          "raw_count": 20,
+          "candidate_count": 10,
+          "dropped": {
+            "not-relevant": 1,
+            "outside-window": 9
+          }
+        },
+        {
+          "name": "NPR",
+          "url_host": "feeds.npr.org",
+          "status": "ok",
+          "raw_count": 10,
+          "candidate_count": 4,
+          "dropped": {
+            "outside-window": 2
+          }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 99,
-          "dropped": {
-            "not-relevant": 1
-          }
+          "candidate_count": 100,
+          "dropped": {}
         }
       ]
     },
@@ -282,24 +286,23 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 84,
+      "candidate_count": 79,
       "with_summary": 5,
       "sources_used": [
+        "Al Jazeera",
         "BBC News",
-        "CBS News",
-        "PBS NewsHour",
-        "WSJ"
+        "CBS News"
       ],
       "sources": [
         {
           "name": "BBC News",
           "url_host": "feeds.bbci.co.uk",
           "status": "ok",
-          "raw_count": 21,
-          "candidate_count": 15,
+          "raw_count": 25,
+          "candidate_count": 16,
           "dropped": {
-            "outside-window": 3,
-            "not-relevant": 3
+            "not-relevant": 4,
+            "outside-window": 5
           }
         },
         {
@@ -307,10 +310,10 @@
           "url_host": "feeds.content.dowjones.io",
           "status": "ok",
           "raw_count": 72,
-          "candidate_count": 16,
+          "candidate_count": 8,
           "dropped": {
-            "outside-window": 53,
-            "not-relevant": 2
+            "not-relevant": 2,
+            "outside-window": 62
           }
         },
         {
@@ -318,9 +321,9 @@
           "url_host": "www.aljazeera.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 14,
+          "candidate_count": 17,
           "dropped": {
-            "not-relevant": 11
+            "not-relevant": 8
           }
         },
         {
@@ -328,10 +331,10 @@
           "url_host": "rss.dw.com",
           "status": "ok",
           "raw_count": 12,
-          "candidate_count": 6,
+          "candidate_count": 3,
           "dropped": {
             "not-relevant": 1,
-            "outside-window": 5
+            "outside-window": 8
           }
         },
         {
@@ -339,10 +342,10 @@
           "url_host": "www.theguardian.com",
           "status": "ok",
           "raw_count": 45,
-          "candidate_count": 24,
+          "candidate_count": 22,
           "dropped": {
-            "outside-window": 13,
-            "not-relevant": 8
+            "outside-window": 18,
+            "not-relevant": 5
           }
         },
         {
@@ -350,9 +353,10 @@
           "url_host": "www.pbs.org",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 6,
+          "candidate_count": 7,
           "dropped": {
-            "outside-window": 14
+            "not-relevant": 2,
+            "outside-window": 11
           }
         },
         {
@@ -360,10 +364,10 @@
           "url_host": "www.cbsnews.com",
           "status": "ok",
           "raw_count": 30,
-          "candidate_count": 3,
+          "candidate_count": 6,
           "dropped": {
-            "not-relevant": 3,
-            "outside-window": 24
+            "not-relevant": 2,
+            "outside-window": 22
           }
         }
       ]
@@ -371,16 +375,14 @@
     "auto_software": {
       "label": "Automotive SaaS / Dealer Software",
       "status": "ok",
-      "count": 5,
+      "count": 3,
       "target_count": 5,
-      "candidate_count": 9,
-      "with_summary": 2,
+      "candidate_count": 3,
+      "with_summary": 0,
       "sources_used": [
-        "Boating Industry",
-        "CBT News",
-        "Dealership Guy",
-        "IT Business Net",
-        "Yahoo Finance"
+        "CDK Global",
+        "GM Authority",
+        "KBTX News 3"
       ],
       "sources": [
         {
@@ -388,9 +390,10 @@
           "url_host": "www.cbtnews.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 1,
+          "candidate_count": 0,
           "dropped": {
-            "not-relevant": 9
+            "not-relevant": 3,
+            "outside-window": 7
           }
         },
         {
@@ -408,11 +411,10 @@
           "url_host": "news.dealershipguy.com",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 1,
+          "candidate_count": 0,
           "dropped": {
-            "roundup": 1,
-            "not-relevant": 4,
-            "outside-window": 14
+            "not-relevant": 2,
+            "outside-window": 18
           }
         },
         {
@@ -422,8 +424,8 @@
           "raw_count": 100,
           "candidate_count": 0,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 99
+            "not-relevant": 2,
+            "outside-window": 98
           }
         },
         {
@@ -433,7 +435,8 @@
           "raw_count": 10,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 10
+            "not-relevant": 2,
+            "outside-window": 8
           }
         },
         {
@@ -460,30 +463,30 @@
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 1,
+          "raw_count": 7,
+          "candidate_count": 1,
+          "dropped": {
+            "not-relevant": 6
+          }
+        },
+        {
+          "name": "Google News",
+          "url_host": "news.google.com",
+          "status": "ok",
+          "raw_count": 16,
+          "candidate_count": 1,
+          "dropped": {
+            "not-relevant": 14
+          }
+        },
+        {
+          "name": "Google News",
+          "url_host": "news.google.com",
+          "status": "ok",
+          "raw_count": 2,
           "candidate_count": 0,
           "dropped": {
-            "not-relevant": 1
-          }
-        },
-        {
-          "name": "Google News",
-          "url_host": "news.google.com",
-          "status": "ok",
-          "raw_count": 22,
-          "candidate_count": 4,
-          "dropped": {
-            "not-relevant": 18
-          }
-        },
-        {
-          "name": "Google News",
-          "url_host": "news.google.com",
-          "status": "ok",
-          "raw_count": 10,
-          "candidate_count": 2,
-          "dropped": {
-            "not-relevant": 7
+            "not-relevant": 2
           }
         },
         {
@@ -500,10 +503,10 @@
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 12,
+          "raw_count": 11,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 12
+            "outside-window": 11
           }
         },
         {
@@ -520,10 +523,10 @@
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 10,
+          "raw_count": 11,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 10
+            "outside-window": 11
           }
         }
       ]
@@ -533,12 +536,13 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 35,
-      "with_summary": 5,
+      "candidate_count": 15,
+      "with_summary": 4,
       "sources_used": [
         "CBT News",
-        "CNBC",
-        "Dealership Guy"
+        "Dealership Guy",
+        "GM Authority",
+        "WardsAuto"
       ],
       "sources": [
         {
@@ -546,9 +550,10 @@
           "url_host": "www.wardsauto.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 1,
+          "candidate_count": 2,
           "dropped": {
-            "outside-window": 9
+            "not-relevant": 1,
+            "outside-window": 7
           }
         },
         {
@@ -556,9 +561,9 @@
           "url_host": "www.cbtnews.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 8,
+          "candidate_count": 3,
           "dropped": {
-            "not-relevant": 2
+            "outside-window": 7
           }
         },
         {
@@ -576,11 +581,9 @@
           "url_host": "news.dealershipguy.com",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 4,
+          "candidate_count": 2,
           "dropped": {
-            "roundup": 1,
-            "not-relevant": 1,
-            "outside-window": 14
+            "outside-window": 18
           }
         },
         {
@@ -588,10 +591,9 @@
           "url_host": "www.cnbc.com",
           "status": "ok",
           "raw_count": 30,
-          "candidate_count": 4,
+          "candidate_count": 0,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 25
+            "outside-window": 30
           }
         },
         {
@@ -599,10 +601,9 @@
           "url_host": "www.automotiveworld.com",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 1,
+          "candidate_count": 0,
           "dropped": {
-            "not-relevant": 16,
-            "outside-window": 3
+            "outside-window": 20
           }
         },
         {
@@ -610,36 +611,36 @@
           "url_host": "www.just-auto.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 1,
+          "candidate_count": 0,
           "dropped": {
-            "not-relevant": 9
+            "outside-window": 10
           }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 60,
-          "candidate_count": 16,
+          "raw_count": 47,
+          "candidate_count": 8,
           "dropped": {
-            "not-relevant": 44
+            "not-relevant": 39
           }
         },
         {
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 11,
+          "raw_count": 10,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 11
+            "outside-window": 10
           }
         }
       ]
     },
     "tldr": {
       "label": "TLDR AI",
-      "status": "ok",
+      "status": "empty",
       "source": "composio-gmail"
     },
     "tldr_crypto": {
@@ -647,125 +648,87 @@
       "status": "empty",
       "source": "composio-gmail"
     },
-    "calendar": "ok: 3 events"
+    "calendar": "ok: 0 events"
   },
-  "failures": [
-    {
-      "component": "source:www.bing.com",
-      "label": "Bing News",
-      "status": "error",
-      "error": {
-        "type": "FetchError",
-        "message": "returned an HTML page instead of a feed"
-      },
-      "sections": [
-        "sports.broncos"
-      ],
-      "handled": "other sources used"
-    }
-  ],
+  "failures": [],
   "counts": {
     "us_news": 5,
     "world_news": 5,
     "auto_industry": 5,
-    "auto_software": 5,
+    "auto_software": 3,
     "sports": {
       "Broncos": 3,
       "Nuggets": 3,
       "Avalanche": 3,
       "Rockies": 3
     },
-    "calendar": 3,
+    "calendar": 0,
     "with_summary": {
       "us_news": 5,
       "world_news": 5,
-      "auto_industry": 5,
-      "auto_software": 2
+      "auto_industry": 4,
+      "auto_software": 0
     },
     "open_loops": 0
   },
   "deduplication": {
-    "duplicate_count": 27,
+    "duplicate_count": 15,
     "dropped": [
       {
-        "section": "sports.Nuggets",
-        "title": "Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn",
-        "source": "ESPN",
+        "section": "sports.Broncos",
+        "title": "Broncos vs. Raiders: 5 more things to know about Las Vegas’ squad",
+        "source": "Broncos Wire",
         "duplicate_of": {
-          "section": "sports.Nuggets",
-          "title": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
-          "source": "ESPN"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "sports.Avalanche",
-        "title": "Will Jackson Blake Score a Goal vs. the Colorado Avalanche on December 18?",
-        "source": "Bleacher Nation",
-        "duplicate_of": {
-          "section": "sports.Avalanche",
-          "title": "Will Andrei Svechnikov Score a Goal vs. the Colorado Avalanche on December 18?",
-          "source": "Bleacher Nation"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "sports.Rockies",
-        "title": "Scaling the Rocks: For better or worse, celebrating Colorado Rockies history",
-        "source": "Yahoo Sports",
-        "duplicate_of": {
-          "section": "sports.Rockies",
-          "title": "Scaling the Rocks: For better or worse, celebrating Colorado Rockies history",
-          "source": "SB Nation"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "sports.Rockies",
-        "title": "Can TJ Rumfield Become One Of The Best First Basemen In Colorado Rockies History?",
-        "source": "weareiowa.com",
-        "duplicate_of": {
-          "section": "sports.Rockies",
-          "title": "Can TJ Rumfield Become One Of The Best First Basemen In Colorado Rockies History?",
-          "source": "firstcoastnews.com"
+          "section": "sports.Broncos",
+          "title": "3 things that should scare the Denver Broncos about the Las Vegas Raiders in week 15",
+          "source": "Athlon Sports"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
         "section": "us_news",
-        "title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
+        "title": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
         "source": "CBS News",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
-          "source": "ABC News"
+          "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+          "source": "PBS NewsHour"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
         "section": "us_news",
-        "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+        "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
+        "source": "AP News",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+          "source": "PBS NewsHour"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "us_news",
+        "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+        "source": "Reuters",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+          "source": "PBS NewsHour"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "us_news",
+        "title": "U.S. designates neo-Nazi \"Maniac Murder Cult\" a terrorist group",
         "source": "CBS News",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-          "source": "NPR"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "US military says strike killed three in Caribbean",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
+          "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
           "source": "ABC News"
         },
         "reason": "same-story-cluster",
@@ -773,59 +736,11 @@
       },
       {
         "section": "us_news",
-        "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-          "source": "NPR"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "Congress overrode Trump’s veto of Epstein transparency bill. Now what?",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-          "source": "NPR"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
-          "source": "CBS News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "US Senate on track to override Trump veto of Epstein bill",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-          "source": "NPR"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
+        "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
         "source": "AP News",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
+          "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
           "source": "ABC News"
         },
         "reason": "same-story-cluster",
@@ -833,24 +748,72 @@
       },
       {
         "section": "us_news",
-        "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-        "source": "AP News",
+        "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization",
+        "source": "Reuters",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
-          "source": "CBS News"
+          "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
+          "source": "ABC News"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
         "section": "us_news",
-        "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+        "title": "Rubio determines Somali refugees without permanent residence can be deported",
         "source": "AP News",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-          "source": "NPR"
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "source": "ABC News"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "us_news",
+        "title": "Rubio says Somalis without permanent residence can be deported",
+        "source": "CBS News",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "source": "ABC News"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "world_news",
+        "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+        "source": "PBS NewsHour",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "source": "ABC News"
+        },
+        "reason": "near-title",
+        "score": 1.0
+      },
+      {
+        "section": "world_news",
+        "title": "Rubio says Somalis without permanent residence can be deported",
+        "source": "CBS News",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "source": "ABC News"
+        },
+        "reason": "near-title-stemmed",
+        "score": 0.875
+      },
+      {
+        "section": "world_news",
+        "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+        "source": "PBS NewsHour",
+        "duplicate_of": {
+          "section": "world_news",
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "source": "Al Jazeera"
         },
         "reason": "same-story-cluster",
         "score": null
@@ -869,152 +832,32 @@
       },
       {
         "section": "world_news",
-        "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-        "source": "Al Jazeera",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "source": "BBC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+        "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
         "source": "The Guardian",
         "duplicate_of": {
           "section": "world_news",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "source": "BBC News"
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "source": "Al Jazeera"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
         "section": "world_news",
-        "title": "What Sara Duterte's ouster means for Philippine politics",
-        "source": "DW",
+        "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+        "source": "The Guardian",
         "duplicate_of": {
           "section": "world_news",
-          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-          "source": "PBS NewsHour"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-        "source": "BBC News",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "14 migrants, including 6 children, dead in shipwreck off Italian island",
+          "title": "\"Dune\" screening cancellations in China linked to Dalai Lama comments",
           "source": "CBS News"
         },
         "reason": "same-story-cluster",
         "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-        "source": "PBS NewsHour",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-          "source": "WSJ"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-        "source": "BBC News",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-          "source": "PBS NewsHour"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-        "source": "Al Jazeera",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "source": "BBC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-        "source": "Al Jazeera",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-          "source": "WSJ"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "auto_software",
-        "title": "AvidXchange Announces New Integration with Cox Automotive’s Dealertrack, Benefiting Dealer Customers",
-        "source": "StreetInsider",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "AvidXchange Announces New Integration with Cox Automotive’s Dealertrack, Benefiting Dealer Customers",
-          "source": "IT Business Net"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "auto_software",
-        "title": "AvidXchange Announces New Integration with Cox Automotive’s Dealertrack, Benefiting Dealer Customers",
-        "source": "GlobeNewswire",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "AvidXchange Announces New Integration with Cox Automotive’s Dealertrack, Benefiting Dealer Customers",
-          "source": "IT Business Net"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "auto_software",
-        "title": "Half of dealers now use AI as non-users grow more skeptical, CDK's Leigh Ann Conver says",
-        "source": "Car Dealership Guy News",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "Half of dealers now use AI as non-users grow more skeptical, CDK's Leigh Ann Conver says",
-          "source": "Dealership Guy"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "auto_industry",
-        "title": "How AI, affordability and CPO are reshaping automotive retail",
-        "source": "CBT News",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "How AI, affordability and CPO are reshaping automotive retail",
-          "source": "CBT News"
-        },
-        "reason": "url",
-        "score": 1.0
       }
     ]
   },
   "curation": {
-    "trimmed_count": 444,
+    "trimmed_count": 391,
     "trimmed": [
       {
         "section": "sports.Broncos",
@@ -1025,44 +868,38 @@
       {
         "section": "sports.Nuggets",
         "target_count": 3,
-        "trimmed_count": 93,
-        "source_capped": 2
+        "trimmed_count": 59,
+        "source_capped": 0
       },
       {
         "section": "sports.Avalanche",
         "target_count": 3,
-        "trimmed_count": 27,
+        "trimmed_count": 33,
         "source_capped": 0
       },
       {
         "section": "sports.Rockies",
         "target_count": 3,
-        "trimmed_count": 2,
+        "trimmed_count": 1,
         "source_capped": 0
       },
       {
         "section": "us_news",
         "target_count": 5,
-        "trimmed_count": 147,
+        "trimmed_count": 145,
         "source_capped": 0
       },
       {
         "section": "world_news",
         "target_count": 5,
-        "trimmed_count": 70,
-        "source_capped": 0
-      },
-      {
-        "section": "auto_software",
-        "target_count": 5,
-        "trimmed_count": 1,
+        "trimmed_count": 68,
         "source_capped": 0
       },
       {
         "section": "auto_industry",
         "target_count": 5,
-        "trimmed_count": 29,
-        "source_capped": 2
+        "trimmed_count": 10,
+        "source_capped": 0
       }
     ],
     "source_cap": 2,
@@ -1072,297 +909,277 @@
     "sports": {
       "Broncos": [
         {
-          "title": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "link": "http://www.espn.com/nfl/preview?gameId=401873137",
-          "source": "ESPN",
-          "published": "2026-12-17T16:44:44-07:00",
-          "summary": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for..."
+          "title": "3 things that should scare the Denver Broncos about the Las Vegas Raiders in week 15",
+          "link": "https://www.msn.com/en-us/sports/football/3-things-that-should-scare-the-denver-broncos-about-the-las-vegas-raiders-in-week-15/ar-AA2jVM7e",
+          "source": "Athlon Sports",
+          "published": "2026-12-18T23:00:00-07:00",
+          "summary": "Bo Nix has thrown five interceptions in five games, and the Raiders bring 19 takeaways, a healthy Brock Bowers and Tre Tucker's speed to Sunday's rematch."
         },
         {
-          "title": "Why stopping Ashton Jeanty will be key for the Broncos",
-          "link": "https://www.espn.com/video/clip/_/id/50813378/why-stopping-ashton-jeanty-key-broncos",
-          "source": "ESPN",
-          "published": "2026-12-17T17:23:37-07:00",
-          "summary": "Jeff Legwold explains why Ashton Jeanty will be high on the Broncos' scouting report in Week 15."
-        },
-        {
-          "title": "5 matchups that the Raiders must win to pull off Week 15 upset over Broncos",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3U5MzZ0cWhwX2VZUUFibS1mRWxuWDcxQ0QzZTVrNlNmNE9HVTFKMTFOSXpFcGRtQjRVUTYzc0wzcXJBQWRHcDV1S2Y4VTJhWmtGNFZ3eEYzV0RWQkhrc2tGTEFwaTlzYU9VV0loemxfdHJraVgwWjNyVVhrZDJRZzdZMWk0RkpLc3ZIOHZ0RUZ2WkZ5bnRuX1FWUmJ0TkNmRmc?oc=5",
+          "title": "Across the Bow: Previewing Raiders-Broncos as Las Vegas looks to earn split",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLUNIdG9reEZwQ3h6V3NscnFDaHNOb2pBTlVTemVVNTN1TDB3eExpWVkxY2F3aElSME4teTNEdmF0X0JSTDZRTmIyWEVibkF3TTg3bVBubDBIMWE4NlVMOUVBZXB2SUtXMWc4dEo1WWlheE5GeU15bnFDN2ZUQUpmUGR0dGxzTXRMM1hXWUdSdjJINlA5NFZ0UnlMbHJOd2Ew?oc=5",
           "source": "Just Blog Baby",
-          "published": "2026-12-18T08:00:03-07:00",
+          "published": "2026-12-19T08:00:00-07:00",
+          "summary": ""
+        },
+        {
+          "title": "Predicting the Broncos' 4 remaining games and final record",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRHA1elNiVlNaOXk5TUU3NG1fMk5mZmtWYnFhbXpIQnh3QTdpWTIzZVFFOVozTlpZTF9vQzZ3eEEyZVo1X2labHBmbmJSWEdkQzJrQWZ0ajJTVWd5WjF3LWhaendLbDc3bzNDeDFZSkZHemFZVl8yZEg5WThPajNqZDlZOEI4WEU?oc=5",
+          "source": "AOL.com",
+          "published": "2026-12-19T07:01:18-07:00",
           "summary": ""
         }
       ],
       "Nuggets": [
         {
-          "title": "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-          "link": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+          "title": "Doncic leads Los Angeles against Denver after 42-point showing",
+          "link": "http://www.espn.com/nba/preview?gameId=401910148",
           "source": "ESPN",
-          "published": "2026-12-18T05:51:41-07:00",
-          "summary": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline."
+          "published": "2026-12-19T00:19:39-07:00",
+          "summary": "Los Angeles Lakers (21-6, second in the Western Conference) vs. Denver Nuggets (14-11, eighth in the Western Conference)"
         },
         {
-          "title": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
-          "link": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
-          "source": "ESPN",
-          "published": "2026-12-18T04:51:30-07:00",
-          "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night."
+          "title": "Denver Nuggets' Marvin Bagley III, NBA Players Association donate $40,000 to Denver residents",
+          "link": "https://www.msn.com/en-us/sports/basketball/denver-nuggets-marvin-bagley-iii-nba-players-association-donate-40-000-to-denver-residents/vi-AA2jUox8",
+          "source": "CBS News",
+          "published": "2026-12-18T14:25:00-07:00",
+          "summary": "Denver Nuggets forward Marvin Bagley III and the NBA Players Association teamed up to donate $40,000 in rental assistance for Montbello residents."
         },
         {
-          "title": "Aaron Gordon praised by Nuggets HC after Clippers trade, '1 of the best' players in Denver history",
-          "link": "https://www.msn.com/en-us/sports/basketball/aaron-gordon-praised-by-nuggets-hc-after-clippers-trade-1-of-the-best-players-in-denver-history/ar-AA2jROCl",
-          "source": "Bleacher Report",
-          "published": "2026-12-17T21:49:17-07:00",
-          "summary": "Denver Nuggets head coach David Adelman praised Aaron Gordon in the aftermath of the trade that sent the veteran forward to the Los Angeles Clippers."
+          "title": "Nikola Jokic's frustration drove Nuggets' decision to trade Aaron Gordon",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZW40eXlhTGhnMW5qVlBiVHRGLW8xYzNRMHZTbC1hYUJ1QXlJSUtIYkRFVjhPUU9FOXJmeE5FaHJKdGFtWFRYcWgzY3NTY1Ywa2dTcndNNzlQOTQxeG93TGZ0MV9laV9iOGJZOVJLcDVoRG9aXzNDTGVwTzhtMmUzUUdKanV2c0ZQc1FCLXBNdm5rdw?oc=5",
+          "source": "Nugg Love",
+          "published": "2026-12-19T08:00:00-07:00",
+          "summary": ""
         }
       ],
       "Avalanche": [
         {
-          "title": "Colorado takes on Carolina after Roy's hat trick",
-          "link": "http://www.espn.com/nhl/preview?gameId=401892959",
+          "title": "Gostisbehere scores goal late in OT lifts Hurricanes over Avs 4-3",
+          "link": "http://www.espn.com/nhl/recap?gameId=401892959",
           "source": "ESPN",
-          "published": "2026-12-18T02:10:45-07:00",
-          "summary": "Carolina Hurricanes (26-5-3, in the Metropolitan Division) vs. Colorado Avalanche (21-9-4, in the Central Division)"
+          "published": "2026-12-18T22:25:32-07:00",
+          "summary": "— Shayne Gostisbehere scored on a one-timer late in overtime, and the Carolina Hurricanes beat the Colorado Avalanche 4-3 on Friday night."
         },
         {
-          "title": "Will Andrei Svechnikov Score a Goal vs. the Colorado Avalanche on December 18?",
-          "link": "https://www.bleachernation.com/picks/2026/12/18/will-andrei-svechnikov-score-a-goal-vs-the-colorado-avalanche-on-december-18/",
-          "source": "Bleacher Nation",
-          "published": "2026-12-17T21:00:00-07:00",
-          "summary": "Will Andrei Svechnikov score for the Carolina Hurricanes against the Colorado Avalanche on Friday? Stats and trends are available here, to help you make the ..."
+          "title": "Seattle visits Colorado after Eberle's 2-goal game",
+          "link": "http://www.espn.com/nhl/preview?gameId=401892977",
+          "source": "ESPN",
+          "published": "2026-12-19T02:11:35-07:00",
+          "summary": "Seattle Kraken (15-13-6, in the Pacific Division) vs. Colorado Avalanche (21-9-5, in the Central Division)"
         },
         {
-          "title": "Avalanche's Nathan MacKinnon eyes Winter Classic return, if not sooner",
-          "link": "https://www.espn.com/nhl/story/_/id/50792131/avalanc-nathan-mackinnon-eyes-return-winter-classic",
-          "source": "ESPN",
-          "published": "2026-12-18T04:10:49-07:00",
-          "summary": "Avalanche star Nathan MacKinnon, who was given a 12-week timeline to return from a lower-body injury, may be back for the Winter Classic on Dec. 31 -- if not sooner."
+          "title": "Colorado Avalanche Prospect Shawn Carrier Goal (13) - 2026 Newfoundland Regiment vs Halifax Mooseheads - Dec 18",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaHNSaXJjbWdMY0JHSDhMZ0hQNUpFMk80dFNDRERxdFhwRDB2Mkd5RGxXeEJSVjlyaHhVemxlTzhnRDA0N3hvU1RnTlpmZkYxa1BFRUl6ZlcxcDRXZ2tLM1ZGSnpCaHBneUlaZ19YbnhJVXlwbGw5RXBhZExZRVJHRFRYd05JT1VzN3ZUbmpYNWJMb0JjNUhvdHhYbm8wRU9RWThKZlpQb3hKVVZTbFY1ZVE0UEVoMnFBWnNObjlmSzRVTHFwZmN0OVh6TVJtQmxVZjBBc05Kb1RuQWlJYXc?oc=5",
+          "source": "FloHockey",
+          "published": "2026-12-19T07:38:04-07:00",
+          "summary": ""
         }
       ],
       "Rockies": [
         {
-          "title": "Scaling the Rocks: For better or worse, celebrating Colorado Rockies history",
-          "link": "https://www.msn.com/en-us/news/other/scaling-the-rocks-for-better-or-worse-celebrating-colorado-rockies-history/ar-AA2jRR3I",
-          "source": "SB Nation",
-          "published": "2026-12-17T22:00:00-07:00",
-          "summary": "Colorado Rockies news and links for Friday, December 18, 2026 ..."
-        },
-        {
-          "title": "Can TJ Rumfield Become One Of The Best First Basemen In Colorado Rockies History?",
-          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRmhYaUxfWFY5S3ZGTDlQa3g0YVotWm9RczVTX3dVaWFKRDFzY2UtT05OQ2xXUVNCSjFxR1U1azRNU3Y2TUllS2JSNi10UTROa1Y2TlN3WllacjU0WWpBNUFMSFNqcWdiVGpQbGsyUnRFWmplY2V5TnNocmxDd1NObFlJN2dmUm9NUlBsZnVIU3pjNkZoOHpGSndrMGR5dW11SHRqLXRLUFdWUGVKSTNrTExSOWwyc01STjRHT3NMQmwtV0N0NkllY3JUZnFULTZEQlNqenVndDlRSm1KbXFaYzlLemlRRVlIVVRNUVdtT0diY3I4MkhwOWFKN2h5elB2NnY4bDI2U0NmZmNtMm5IUGh5ZTdCaE1tM2FuYXB4b29VQlRJ?oc=5",
-          "source": "firstcoastnews.com",
-          "published": "2026-12-17T10:12:00-07:00",
+          "title": "Purple Row After Dark: How would you design the Colorado Rockies holiday card?",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZi02ckdRYUZNeEhsZ0Z3TVZKR25FaWw5MzZJRml3WGlfM2FPSXVQTk8yYkpFZUtGcGNSV0pOS3RyeXVRZ3hOVm1LSks0emRtbFZfZWlIZWpnTjBLTlFoRWJPVGVBMTdFMkxXS1dLbGE5dVFIVEdxMWFtcnhsd0k2MEJPdnVsRlV4TE0tUzhQOXpYUktnTlppTXFLWXh2Ukl5UG10TGlNLVJQcF9KaHRWeWNGYnFRUWtkUEs5ZXdUYl9YV1Q3RG13LXdsZ195cUxZV1JGTTVB?oc=5",
+          "source": "Purple Row",
+          "published": "2026-12-18T20:00:00-07:00",
           "summary": ""
         },
         {
-          "title": "Friday Rockpile: Rockies Peterson dedicated to following Flood’s legacy in MLBPA’s fight against salary cap",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTU9RUU1sSkJPRWduWnlhNkw1ZldiZmE4ejVqZmpoNEhqTm1mS1dRWVpCRHNyeXFYdUllTTVXOGc1Zzh0UjdnQkRTajRQcWxPYjl6ZHZYUmR0RFFTeWZIN3NtZlRqek9ma0k4OWtSdFprVzhIemFIMHpzM0VCNGctem15bXliVUM2V3ZYU3pDaGJnbUhSZXBUQmQzbGVackV0Q09XZnFXT2ZRT1JLQmdCSnpBYnc3X2hWajJ4Z0pSbGdfU1ZOOFYxd0hQVG5RRUVsbUxnZHhCNl9OMUJNQ2pUcw?oc=5",
-          "source": "Purple Row",
-          "published": "2026-12-18T08:00:00-07:00",
+          "title": "Rockies Underrated Outfielder Named Trade Target for Blue Jays After MLB Lockout",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRUdORnNtOU9oWmlrd0FXVHMxeHRtdEV6djM1Z1lpRzVGM3Z4SG5sd1ZFdkkzWU5ZT2dFTzlBRVlqdkFpTFJ3R0h4ZmZybGJTZGxnYUFLa0lFZGM2bjI1WWFaSW5qMnJsOGNZTEp4OTU4enF4bFBHNDVSVDdwOUJDeHB2M2JvdUZYUEUtek9lTzE3RzFJZHRMSmx3?oc=5",
+          "source": "Yahoo Sports",
+          "published": "2026-12-18T15:00:03-07:00",
+          "summary": ""
+        },
+        {
+          "title": "Charlie Weber Fantasy Baseball Rankings - Colorado Rockies",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rUjN2OVg1Z0lqcVNaOEJSQkw2UU5Xei1SU2FaTS1nUURDWWJybURtQW9qRm1weTA0dy1rdExEVGZfamlyNUxOMENFRDN4WGlkV21RQU5GbkxkS3dmdUFacmxtVTNqZ1Y2eGc?oc=5",
+          "source": "FantasyPros",
+          "published": "2026-12-18T13:59:10-07:00",
           "summary": ""
         }
       ]
     },
     "us_news": [
       {
-        "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-        "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-        "source": "NPR",
-        "published": "2026-12-18T05:24:39-07:00",
-        "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson."
+        "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+        "link": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+        "source": "PBS NewsHour",
+        "published": "2026-12-18T17:13:48-07:00",
+        "summary": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges, including allegations that he used military secrets for personal gain."
       },
       {
-        "title": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
-        "link": "https://abcnews.com/US/wireStory/latest-us-military-strike-boat-accused-smuggling-drugs-139027286",
+        "title": "Rubio determines Somali refugees without permanent residence can be deported",
+        "link": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
         "source": "ABC News",
-        "published": "2026-12-18T00:20:24-07:00",
-        "summary": "The U.S. military says it killed three people Thursday in a lethal strike on a small boat in the Caribbean Sea, the latest attack in the Trump administration’s ongoing campaign against alleged drug traffickers in Latin America…"
+        "published": "2026-12-18T18:05:46-07:00",
+        "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported…"
       },
       {
-        "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
-        "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-        "source": "CBS News",
-        "published": "2026-12-17T18:41:29-07:00",
-        "summary": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators."
+        "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
+        "link": "https://abcnews.com/US/wireStory/us-hits-online-extremist-group-maniac-murder-cult-139045565",
+        "source": "ABC News",
+        "published": "2026-12-18T13:30:36-07:00",
+        "summary": "President Donald Trump’s administration has designated an extremist group called the Maniac Murder Cult as a foreign terrorist organization…"
       },
       {
-        "title": "Richard Glossip sentenced in Oklahoma to time served and probation in 1997 motel killing",
-        "link": "https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing",
+        "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+        "link": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
         "source": "PBS NewsHour",
-        "published": "2026-12-17T16:39:53-07:00",
-        "summary": "A judge on Thursday sentenced former Oklahoma death row prisoner Richard Glossip to time served and probation over a 1997 motel killing that put him on the brink of execution three times."
+        "published": "2026-12-18T17:07:39-07:00",
+        "summary": "Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season for veering into sexually explicit topics, offering dangerous suggestions and potentially harming children's development during conversations."
       },
       {
-        "title": "Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai",
-        "link": "https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai",
-        "source": "PBS NewsHour",
-        "published": "2026-12-17T15:41:26-07:00",
-        "summary": "A 15-year-old girl who was arrested after the New York City subway beating that killed Chinese cook Liang Jiecai was released by a judge Thursday and will be allowed to live with her mother in Connecticut while she awaits trial."
+        "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+        "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+        "source": "NPR",
+        "published": "2026-12-18T16:47:40-07:00",
+        "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
       }
     ],
     "world_news": [
       {
+        "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+        "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-19T01:55:02-07:00",
+        "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs."
+      },
+      {
         "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
         "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-18T07:44:23-07:00",
+        "published": "2026-12-18T22:13:33-07:00",
         "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
       },
       {
-        "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-        "link": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
-        "source": "PBS NewsHour",
-        "published": "2026-12-17T10:32:13-07:00",
-        "summary": "The verdict dealt a crushing blow to Duterte's presidential ambitions. She has been regarded as a front-runner to replace President Ferdinand Marcos Jr., her running mate in the 2022 election before their alliance fell apart."
-      },
-      {
-        "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-        "link": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews",
-        "source": "WSJ",
-        "published": "2026-12-17T11:08:00-07:00",
-        "summary": "The planned legislation would be one of the biggest shake-ups of British democracy in centuries."
-      },
-      {
-        "title": "14 migrants, including 6 children, dead in shipwreck off Italian island",
-        "link": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+        "title": "\"Dune\" screening cancellations in China linked to Dalai Lama comments",
+        "link": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/",
         "source": "CBS News",
-        "published": "2026-12-18T05:05:11-07:00",
-        "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe."
+        "published": "2026-12-19T05:24:57-07:00",
+        "summary": "The cancellations of the highly anticipated film were linked to a costume designer saying the Dalai Lama was an inspiration for a robe which appears on screen."
       },
       {
-        "title": "What Is the House of Lords and What Does It Do?",
-        "link": "https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c?mod=rss_worldnews",
-        "source": "WSJ",
-        "published": "2026-12-18T05:52:00-07:00",
-        "summary": "The British government plans to abolish the second chamber where nobility, bishops and men and women of note have scrutinized legislation for centuries."
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published": "2026-12-19T08:05:05-07:00",
+        "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine."
+      },
+      {
+        "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+        "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-19T07:30:00-07:00",
+        "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game."
       }
     ],
     "auto_software": [
       {
-        "title": "AvidXchange Announces New Integration with Cox Automotive’s Dealertrack, Benefiting Dealer Customers",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTUpwVDBPNy1FeEVwOVJDRmpFNFJlLURxR3ZwR2djN2tzMFBvT0EtRGtUWk1RaHFiVkpfQ04xZUwxR1I3LWtncVVMLThwckpjeWJWMmJvVElpTFpKXzNjVTlxZHZRSnEzLS1LRF9kdkhaNUZnVVdIZVVETS1DLUtnWTFYcUVvV2R0TjFQNVNPS1pNcEVHaUJWV2NTd3l4M29oYjdMR0JieE1aaTN6RzBtRENnMm5adDNBUk5yWGlULUtGejlnZm01eHBXcWxCdw?oc=5",
-        "source": "IT Business Net",
-        "published": "2026-12-18T00:01:10-07:00",
+        "title": "Reynolds and Reynolds employees donate 100 bikes to the Salvation Army",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2dIdl9mT1c5Y1V6NG1UZnI3RkZHNWxYbVpRUWVNTVJKTGx1UF80ZnJMYm9VLXd4RTR0OXhFbjVzb2ZLRW9JazRWdG53LTdvT2M2N2lLT3FQMkUxRVA2d1N4MEs2R3VRNk9PNjFHTlVjV3UxSlE3UWhYSm1BMEp1QWNDYnNwbmw2SEhPa3UxLXhjOXpNZW9Z0gGrAUFVX3lxTFBQZ0huNTEyNkVidW96WmRNYldJYUMxZWxPM3FEaWJUcVJLQkJoM1d3OEk1akdlTjRMSVY1dmExcENJM0ZXVTNEM3dkdmktcWpRWnpZY0tsbDk2RE13Zk1tTzNHb1Rya2dzNkFzLVNhNC1uZDUya2FySDkwN3MzWTAxTkZfZm1feXlndTd4NWZJN2FmWXowV1BSN0JLZnI2Yk1JOVhHOU5QQTV5bw?oc=5",
+        "source": "KBTX News 3",
+        "published": "2026-12-18T16:30:00-07:00",
         "summary": ""
       },
       {
-        "title": "Half of dealers now use AI as non-users grow more skeptical, CDK's Leigh Ann Conver says",
-        "link": "https://news.dealershipguy.com/p/half-of-dealers-now-use-ai-as-non-users-grow-more-skeptical-cdk-s-leigh-ann-conver-says",
-        "source": "Dealership Guy",
-        "published": "2026-12-17T13:00:00-07:00",
-        "summary": "AI use among dealers rose to 49% from 39% last year."
-      },
-      {
-        "title": "How AI, affordability and CPO are reshaping automotive retail",
-        "link": "https://www.cbtnews.com/ai-affordability-and-cpo/",
-        "source": "CBT News",
-        "published": "2026-12-17T12:44:54-07:00",
-        "summary": "With ongoing affordability challenges and shifting expectations, dealerships have to find creative ways to get buyers into vehicles. Cameron Johnson,"
-      },
-      {
-        "title": "Lightspeed DMS Acquires Winboats",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnRxQUs2STZhVHJmdlpLblphNkZHT0VyMjNfNlkybXR1Vms2M2RLV0VySUgyZENwSWFsWmVjczM1d0FMSS1WUTRQa2k0enkwdzNBWFZDOFZSQjMtWkdOaWo0V1l3TWdUTHhvanB5bmdYeVVhMjBUOXNmSEJjT01DSXZyYw?oc=5",
-        "source": "Boating Industry",
-        "published": "2026-12-18T08:07:26-07:00",
+        "title": "Boucher Automotive Transforms Service Operations With the CDK Fixed Operations Suite",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlM5SkY5ZEIwazg4b2FRTHIxbFBtNC1haUVweXo2cjd3X0s3ZU1KRXMzcFh0bGk1enBMZFlNMGJoM0xPaVZ3Q1htcFRvLUZVc3NrMkVwT0FBWmdvWGxRWFVQZVFCU3AxUGZCMmFUTXBsQnRfNjFEMS1KTDdVV1hxT2ZjOVRnVjFaUWpaLU1ob29sbmowQmc?oc=5",
+        "source": "CDK Global",
+        "published": "2026-12-18T08:56:18-07:00",
         "summary": ""
       },
       {
-        "title": "Remora Launches Industry's First Browser-Based WebMCP for Car Dealer Websites, Partners with nekuda on Agentic Analytics",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTllyOGx6NllNZFVRWEFqYWtPcVNEZU1MUzZoRkdjWDZRcEVZa1JUSnFFeG1RTFZnTmVVTlBqTk0tTDM1bEZfLVAxdEFONGdJNno5Zl9qRVhfZC01T2Z1YmVKTFoycUppTzVUemN4NFFPNGYyQ3dTUWE3SXNiQjJVTU1aNWlHWHp2OXdPWUM0ZG41YVpXaVdTM2VZMWlzNXFGd2NtWkNn?oc=5",
-        "source": "Yahoo Finance",
-        "published": "2026-12-17T13:00:00-07:00",
+        "title": "Chevy Dealers To Fix Corvette Telematics Module Issue Caused By OTA Software Update",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdThuVjJ2X0tMakE2dWhFY1pmU3c5VmVwclZwZmNuNWxBZURTX3N2N2Z1ejV5V2ZiOElsdndYbk5QenBjbEVXR2huekxNZzhzaGJQUEFqeG52VFNhbEhNNlFEek8xZDVJMWphZENTTFZzby1uNXBRX3FDREhxeHA0WUhETGNSV29pVVhBaVdCU0tra0lManMySjJBbVZ4cEpzZGR2NE1VLVNaZVRSTUJGMmhyWjE1MDNrZERVaE5B?oc=5",
+        "source": "GM Authority",
+        "published": "2026-12-19T03:34:06-07:00",
         "summary": ""
       }
     ],
     "auto_industry": [
       {
-        "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-        "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-        "source": "CNBC",
-        "published": "2026-12-17T11:51:58-07:00",
-        "summary": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026."
-      },
-      {
-        "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
-        "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
-        "source": "CNBC",
-        "published": "2026-12-17T11:10:00-07:00",
-        "summary": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker."
-      },
-      {
-        "title": "Deke Damson acquires Honda and Hyundai dealerships in Jasper, Alabama",
-        "link": "https://www.cbtnews.com/deke-damson-acquires-honda-and-hyundai-dealerships-in-jasper-alabama/",
-        "source": "CBT News",
-        "published": "2026-12-18T07:14:18-07:00",
-        "summary": "Deke Damson acquired Honda of Jasper and Hyundai of Jasper in Jasper, Alabama, from Tal Vickers of Springhill Automotive Group…"
-      },
-      {
-        "title": "Wholesale used-vehicle prices rise 0.5% in mid-December, Manheim reports",
-        "link": "https://www.cbtnews.com/used-vehicle-prices-mid-dec2026/",
-        "source": "CBT News",
-        "published": "2026-12-18T04:56:27-07:00",
-        "summary": "On the Dash: Wholesale used-vehicle prices climbed 0.5% from November, reaching 208.1 on the Manheim index. Compact cars gained 6.8%"
-      },
-      {
-        "title": "UPDATED: Hyundai taps Genesis COO Tedros Mengiste as North America CEO; Randy Parker moves to global sales",
-        "link": "https://news.dealershipguy.com/p/hyundai-taps-genesis-coo-tedros-mengiste-as-north-america-ceo-randy-parker-moves-to-global-sales",
+        "title": "Unpaid workers wait as closed Shelby Honda, Kia plans sale + Gee Automotive buys 2 Oregon dealerships",
+        "link": "https://news.dealershipguy.com/p/the-weekly-89c8864d1038d6a8",
         "source": "Dealership Guy",
-        "published": "2026-12-17T11:33:03-07:00",
-        "summary": "Hyundai Motor America COO will exit, the company told CDG News."
+        "published": "2026-12-19T04:15:00-07:00",
+        "summary": "Plus, Lithia Motors will pay $4.2 million in Oregon settlement…"
+      },
+      {
+        "title": "Weekly roundup: Edmunds sees 16M new sales in 2027, Dealer sentiment drops, NIADA warns of more FTC enforcement",
+        "link": "https://www.cbtnews.com/weekly-roundup-edmunds-sees-16m-new-sales-in-2027-dealer-sentiment-drops-niada-warns-of-more-ftc-enforcement/",
+        "source": "CBT News",
+        "published": "2026-12-19T03:01:07-07:00",
+        "summary": "ICYMI: Edmunds expects new-vehicle sales to hold near 16 million in 2027. Dealer sentiment fell to its lowest level since…"
+      },
+      {
+        "title": "Hyundai Motor North America CEO appointed head of global sales",
+        "link": "https://www.wardsauto.com/news/hyundai-motor-north-america-ceo-appointed-head-of-global-sales/886247/",
+        "source": "WardsAuto",
+        "published": "2026-12-18T09:02:00-07:00",
+        "summary": "Under current president and CEO Randy Parker, the automaker achieved multiple quarters of record breaking sales in the U.S. over the past two years."
+      },
+      {
+        "title": "Audi confirms US-built off-road SUV",
+        "link": "https://www.wardsauto.com/news/audi-confirms-us-built-off-road-suv/886224/",
+        "source": "WardsAuto",
+        "published": "2026-12-18T08:40:00-07:00",
+        "summary": "New model will use Scout Motors’ body-on-frame platform and be manufactured in South Carolina beginning around 2030."
+      },
+      {
+        "title": "GM Not The Only Automaker Dealing With Engine Failure Recalls",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0JjZ1E5ZlpiSi04YjdxYnRvZEh0aG05QjdwZ3IwRWRfZERMV3VUNnIwM0pYaENIQjc2VmZQS1YyMzhQVm9IN0NhaTJERXpmM2plYkdJa0l3U1FXNU0xTHZXNW1kOEZIMDVlZ1ZobnY5cU1QR3l1TlRjV29xelZvRWprdklTU2xzUEFyVlNiY0kwUG9ucXFfU1UwTlFxY1Bl?oc=5",
+        "source": "GM Authority",
+        "published": "2026-12-19T00:09:05-07:00",
+        "summary": ""
       }
     ]
   },
-  "tldr": {
-    "subject": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
-    "url": "https://tldr.tech/ai/2026-12-18",
-    "date": "2026-12-18T15:08:56Z",
-    "message_id": "1a289b2f74f0050e",
-    "source": "composio"
-  },
+  "tldr": null,
   "tldr_crypto": null,
   "weather": {
-    "headline": "Sunny",
-    "detail": "Sunny. High near 51, with temperatures falling to around 46 in the afternoon. South southwest wind 5 to 8 mph.",
+    "headline": "Mostly Cloudy",
+    "detail": "Mostly cloudy. High near 61, with temperatures falling to around 54 in the afternoon. Southwest wind 7 to 15 mph, with gusts as high as 24 mph.",
     "today_name": "Today",
-    "high": 51,
+    "high": 61,
     "low": 33,
     "tonight": "Mostly Cloudy",
-    "tonight_detail": "Mostly cloudy. Low around 33, with temperatures rising to around 36 overnight. Southwest wind 6 to 10 mph, with gusts as high as 17 mph.",
+    "tonight_detail": "Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. South southwest wind 8 to 12 mph, with gusts as high as 17 mph.",
     "tomorrow": {
-      "name": "Saturday",
-      "short": "Partly Sunny",
+      "name": "Sunday",
+      "short": "Mostly Cloudy",
       "temp": 61,
-      "detail": "Partly sunny. High near 61, with temperatures falling to around 54 in the afternoon. Southwest wind 6 to 12 mph, with gusts as high as 18 mph."
+      "detail": "Mostly cloudy. High near 61, with temperatures falling to around 54 in the afternoon. South southwest wind around 12 mph, with gusts as high as 17 mph."
     },
     "hourly": [
       {
         "time": "9 AM",
-        "temp": 30,
-        "short": "Sunny",
+        "temp": 46,
+        "short": "Partly Sunny",
         "precip": 0
       },
       {
         "time": "12 PM",
-        "temp": 47,
-        "short": "Sunny",
+        "temp": 57,
+        "short": "Mostly Cloudy",
         "precip": 0
       },
       {
         "time": "3 PM",
-        "temp": 51,
-        "short": "Sunny",
+        "temp": 59,
+        "short": "Mostly Cloudy",
         "precip": 0
       },
       {
         "time": "6 PM",
-        "temp": 44,
-        "short": "Mostly Clear",
+        "temp": 48,
+        "short": "Mostly Cloudy",
         "precip": 0
       },
       {
         "time": "9 PM",
-        "temp": 39,
-        "short": "Partly Cloudy",
+        "temp": 42,
+        "short": "Mostly Cloudy",
         "precip": 0
       }
     ],
@@ -1408,19 +1225,19 @@
       "team": "Avalanche",
       "name": "Colorado Avalanche",
       "league": "NHL",
-      "record": "21-9-4",
+      "record": "21-9-5",
       "last_game": {
-        "result": "W",
-        "score": "5–3",
-        "opponent": "vs New York Islanders",
-        "date": "2026-12-16",
-        "text": "W 5–3 vs New York Islanders (Wed Dec 16)"
+        "result": "L",
+        "score": "3–4",
+        "opponent": "vs Carolina Hurricanes",
+        "date": "2026-12-18",
+        "text": "L 3–4 vs Carolina Hurricanes (Fri Dec 18)"
       },
       "next_game": {
-        "opponent": "vs Carolina Hurricanes",
-        "when": "2026-12-18T19:00:00-07:00",
+        "opponent": "vs Seattle Kraken",
+        "when": "2026-12-20T18:00:00-07:00",
         "live": false,
-        "text": "vs Carolina Hurricanes, Fri Dec 18, 7 PM MT"
+        "text": "vs Seattle Kraken, Sun Dec 20, 6 PM MT"
       },
       "in_season": true
     },
@@ -1443,44 +1260,42 @@
     "status": "ok",
     "errors": [],
     "data": {
-      "date": "2026-12-18",
-      "top_line": "Denver is sunny, high 51F and low 33F, then mostly cloudy tonight. The auto items that change a sales conversation are a flat 2027 volume forecast and a split in dealer AI use — turn one of them into a next step for a specific store.",
+      "date": "2026-12-19",
+      "top_line": "Saturday is mostly cloudy, high 61F and low 33F, and both calendars are clear. The sales-relevant auto items are a drop in dealer sentiment and stores changing hands.",
       "accountability": {
-        "focus": "After the 9:00 AM DealersLink Conversation and before the 3:00 PM national meeting, send one follow-up that names the person, the ask, and the date of the next touch.",
-        "notes": [
-          "No open loops. Decide keep vs return on the Mac Studio closed yesterday, 2026-12-17."
-        ]
+        "focus": "Before noon, write one Monday follow-up that names the store and ends with a single dated ask.",
+        "notes": []
       },
       "ai_fluency_drill": {
-        "concept": "Put the done-check in the prompt",
-        "why_it_matters": "An agent stops when the reply looks finished to it, which is usually a paragraph short of what a sales task needs. A done-check is the sentence that says what must be true before it stops: the fields, the length, and what it must not add. Without that sentence, the next turn is you asking for the thing you already needed.",
-        "practical_example": "Paste the notes from a dealer call and add one line: Done means three lines — the store, the one objection, and the next touch with a date — and no product claim that is not in the notes. If a line is missing, leave it blank and say so.",
-        "tiny_try": "On the next agent task today, type one sentence that starts with \"Done means\" before you send the rest of the prompt."
+        "concept": "One-ask close",
+        "why_it_matters": "A follow-up that ends with a menu of options gives the dealer nothing to answer. One dated next step is a yes or a no. An agent will pad the ending with a 'let me know what works' unless the prompt says the last line may contain only one ask.",
+        "practical_example": "Paste the notes from a DealersLink conversation and add this line: the last sentence is one question with a day and a time, and it does not offer a demo, a call, and an email as alternatives. If the notes have no proposed time, leave the time blank and say so.",
+        "tiny_try": "Take one stalled follow-up already in your drafts. Rewrite only the last sentence into a single dated ask, then read it once before you send anything."
       },
       "business_opportunity_lens": [
         {
-          "label": "Dealer AI split",
-          "signal": "Dealership Guy, on CDK's Leigh Ann Conver: dealer AI use rose to 49% from 39% last year, and non-users are growing more skeptical.",
-          "source_url": "https://news.dealershipguy.com/p/half-of-dealers-now-use-ai-as-non-users-grow-more-skeptical-cdk-s-leigh-ann-conver-says",
-          "application": "The stores still out are not a waiting list. On a DealersLink call, ask what they tried and why they stopped before you pitch another AI feature."
+          "label": "Softer mood, more FTC",
+          "signal": "CBT News weekly: Edmunds sees 16M new sales in 2027, dealer sentiment drops, and NIADA warns of more FTC enforcement.",
+          "source_url": "https://www.cbtnews.com/weekly-roundup-edmunds-sees-16m-new-sales-in-2027-dealer-sentiment-drops-niada-warns-of-more-ftc-enforcement/",
+          "application": "Softer sentiment plus a compliance warning is a process conversation. On Monday, ask one store what they are doing about aged inventory and advertising claims before you open a feature demo."
         },
         {
-          "label": "Flat 2027 volume",
-          "signal": "CNBC: Cox Automotive forecasts 16.2 million U.S. new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026, and GM and Ford lose U.S. share.",
-          "source_url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-          "application": "A year that barely grows is a share conversation. Ask which brand is taking the store's deals before you talk about the market coming back."
+          "label": "Stores changing hands",
+          "signal": "Dealership Guy weekly: unpaid workers at a closed Shelby Honda, a Kia store planning a sale, and Gee Automotive buying 2 Oregon dealerships.",
+          "source_url": "https://news.dealershipguy.com/p/the-weekly-89c8864d1038d6a8",
+          "application": "Closures, planned sales, and group buys are the rooftop-change pattern. Oregon is outside the book, so use the pattern as a check for GM and ownership changes, not as a call list."
         }
       ],
       "ai_agents_radar": [
         {
-          "headline": "Remora launches a browser-based WebMCP for dealer websites",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTllyOGx6NllNZFVRWEFqYWtPcVNEZU1MUzZoRkdjWDZRcEVZa1JUSnFFeG1RTFZnTmVVTlBqTk0tTDM1bEZfLVAxdEFONGdJNno5Zl9qRVhfZC01T2Z1YmVKTFoycUppTzVUemN4NFFPNGYyQ3dTUWE3SXNiQjJVTU1aNWlHWHp2OXdPWUM0ZG41YVpXaVdTM2VZMWlzNXFGd2NtWkNn?oc=5",
-          "takeaway": "Remora launched a browser-based WebMCP for car dealer websites and partnered with nekuda on agentic analytics. If a store asks whether an agent can work on their site, this is a named vendor, not a concept."
+          "headline": "Retailers pull AI chatbot toys after unsafe tests",
+          "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+          "takeaway": "Major retailers pulled AI chatbot toys after consumer tests produced sex talk and dangerous advice. A customer-facing drafter needs a refusal check before it ships, including anything that talks to a dealer or a shopper."
         }
       ],
       "process_improvement_radar": [
-        "Manheim's mid-December wholesale index is 208.1, up 0.5% from November, and compact cars gained 6.8%. Before you answer a used-price objection, ask which segment the aged units are in.",
-        "Hyundai named Genesis COO Tedros Mengiste North America CEO, and Randy Parker moves to global sales. For a Hyundai or Genesis store on the book, that is a reason to confirm who the factory contact is now."
+        "Saturday's output is one written artifact for Monday, not a cleared inbox. Stop once that note exists.",
+        "Read the last line of that note out loud. If it offers more than one next step, cut it to a single day and time."
       ]
     }
   },
@@ -1493,37 +1308,6 @@
       "google": "ok"
     },
     "notes": [],
-    "events": [
-      {
-        "start": "2026-12-18T09:00:00-07:00",
-        "end": "2026-12-18T09:30:00-07:00",
-        "all_day": false,
-        "time": "9:00–9:30 AM",
-        "title": "DealersLink Conversation",
-        "location": "",
-        "tag": "Work",
-        "source": "outlook"
-      },
-      {
-        "start": "2026-12-18T15:00:00-07:00",
-        "end": "2026-12-18T15:30:00-07:00",
-        "all_day": false,
-        "time": "3:00–3:30 PM",
-        "title": "Dealerslink National Meeting",
-        "location": "",
-        "tag": "Work",
-        "source": "outlook"
-      },
-      {
-        "start": "2026-12-18T19:30:00-07:00",
-        "end": "2026-12-18T20:30:00-07:00",
-        "all_day": false,
-        "time": "7:30–8:30 PM",
-        "title": "Easton Corbin concert",
-        "location": "",
-        "tag": "Personal",
-        "source": "google"
-      }
-    ]
+    "events": []
   }
 }
