@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-20T08:10:58.071119-07:00",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-21T08:11:14.826619-07:00",
+  "date": "2026-12-21",
   "news_window_hours": 24,
   "component_status": {
     "weather": {
@@ -29,12 +29,12 @@
       "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 67,
-      "with_summary": 1,
+      "candidate_count": 86,
+      "with_summary": 3,
       "sources_used": [
         "ESPN",
-        "Las Vegas Review-Journal",
-        "MARCA"
+        "Mile High Report",
+        "Yahoo Sports"
       ],
       "sources": [
         {
@@ -42,10 +42,10 @@
           "url_host": "site.api.espn.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 1,
+          "candidate_count": 2,
           "dropped": {
-            "not-relevant": 3,
-            "outside-window": 21
+            "not-relevant": 10,
+            "outside-window": 13
           }
         },
         {
@@ -53,10 +53,9 @@
           "url_host": "www.bing.com",
           "status": "ok",
           "raw_count": 12,
-          "candidate_count": 0,
+          "candidate_count": 2,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 11
+            "outside-window": 10
           }
         },
         {
@@ -64,9 +63,9 @@
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 66,
+          "candidate_count": 82,
           "dropped": {
-            "not-relevant": 34
+            "not-relevant": 18
           }
         }
       ]
@@ -76,11 +75,11 @@
       "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 85,
+      "candidate_count": 65,
       "with_summary": 3,
       "sources_used": [
         "ESPN",
-        "The Denver Post"
+        "Heavy"
       ],
       "sources": [
         {
@@ -88,28 +87,29 @@
           "url_host": "site.api.espn.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 3,
+          "candidate_count": 2,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 21
+            "outside-window": 23
           }
         },
         {
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 2,
+          "raw_count": 12,
           "candidate_count": 2,
-          "dropped": {}
+          "dropped": {
+            "outside-window": 10
+          }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 80,
+          "candidate_count": 61,
           "dropped": {
-            "not-relevant": 20
+            "not-relevant": 39
           }
         }
       ]
@@ -119,11 +119,11 @@
       "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 15,
-      "with_summary": 0,
+      "candidate_count": 62,
+      "with_summary": 3,
       "sources_used": [
-        "Inside The Rink",
-        "Sports Illustrated"
+        "9news.com",
+        "ESPN"
       ],
       "sources": [
         {
@@ -131,10 +131,10 @@
           "url_host": "site.api.espn.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 0,
+          "candidate_count": 2,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 24
+            "not-relevant": 3,
+            "outside-window": 20
           }
         },
         {
@@ -142,20 +142,19 @@
           "url_host": "www.bing.com",
           "status": "ok",
           "raw_count": 11,
-          "candidate_count": 0,
+          "candidate_count": 2,
           "dropped": {
-            "outside-window": 10,
-            "not-relevant": 1
+            "outside-window": 9
           }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 83,
-          "candidate_count": 15,
+          "raw_count": 100,
+          "candidate_count": 58,
           "dropped": {
-            "not-relevant": 68
+            "not-relevant": 42
           }
         }
       ]
@@ -166,11 +165,11 @@
       "count": 3,
       "target_count": 3,
       "candidate_count": 4,
-      "with_summary": 1,
+      "with_summary": 0,
       "sources_used": [
-        "CBS Sports",
-        "Heavy.com",
-        "Purple Row"
+        "ABC7 Chicago",
+        "The Daily Scrum News",
+        "The Watchers - Watching the world evolve and transform"
       ],
       "sources": [
         {
@@ -187,20 +186,20 @@
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 10,
+          "raw_count": 9,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 10
+            "outside-window": 9
           }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 45,
+          "raw_count": 46,
           "candidate_count": 4,
           "dropped": {
-            "not-relevant": 41
+            "not-relevant": 42
           }
         }
       ]
@@ -210,12 +209,13 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 135,
-      "with_summary": 5,
+      "candidate_count": 132,
+      "with_summary": 3,
       "sources_used": [
-        "ABC News",
+        "AP News",
+        "CBS News",
         "NPR",
-        "PBS NewsHour"
+        "Reuters"
       ],
       "sources": [
         {
@@ -223,10 +223,10 @@
           "url_host": "www.cbsnews.com",
           "status": "ok",
           "raw_count": 30,
-          "candidate_count": 12,
+          "candidate_count": 13,
           "dropped": {
-            "not-relevant": 6,
-            "outside-window": 12
+            "not-relevant": 11,
+            "outside-window": 6
           }
         },
         {
@@ -234,9 +234,9 @@
           "url_host": "feeds.npr.org",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 5,
+          "candidate_count": 8,
           "dropped": {
-            "outside-window": 5
+            "outside-window": 2
           }
         },
         {
@@ -244,9 +244,9 @@
           "url_host": "abcnews.go.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 9,
+          "candidate_count": 8,
           "dropped": {
-            "outside-window": 16
+            "outside-window": 17
           }
         },
         {
@@ -254,9 +254,9 @@
           "url_host": "www.pbs.org",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 4,
+          "candidate_count": 1,
           "dropped": {
-            "outside-window": 16
+            "outside-window": 19
           }
         },
         {
@@ -264,19 +264,17 @@
           "url_host": "feeds.npr.org",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 6,
-          "dropped": {
-            "outside-window": 1
-          }
+          "candidate_count": 4,
+          "dropped": {}
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 99,
+          "candidate_count": 98,
           "dropped": {
-            "not-relevant": 1
+            "not-relevant": 2
           }
         }
       ]
@@ -286,24 +284,24 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 75,
+      "candidate_count": 98,
       "with_summary": 5,
       "sources_used": [
         "BBC News",
         "CBS News",
-        "DW",
-        "WSJ"
+        "PBS NewsHour",
+        "The Guardian"
       ],
       "sources": [
         {
           "name": "BBC News",
           "url_host": "feeds.bbci.co.uk",
           "status": "ok",
-          "raw_count": 22,
-          "candidate_count": 13,
+          "raw_count": 32,
+          "candidate_count": 19,
           "dropped": {
-            "not-relevant": 3,
-            "outside-window": 6
+            "not-relevant": 8,
+            "outside-window": 5
           }
         },
         {
@@ -311,10 +309,9 @@
           "url_host": "feeds.content.dowjones.io",
           "status": "ok",
           "raw_count": 72,
-          "candidate_count": 5,
+          "candidate_count": 11,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 65
+            "outside-window": 61
           }
         },
         {
@@ -322,19 +319,19 @@
           "url_host": "www.aljazeera.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 17,
+          "candidate_count": 22,
           "dropped": {
-            "not-relevant": 8
+            "not-relevant": 3
           }
         },
         {
           "name": "DW",
           "url_host": "rss.dw.com",
           "status": "ok",
-          "raw_count": 11,
+          "raw_count": 12,
           "candidate_count": 4,
           "dropped": {
-            "outside-window": 7
+            "outside-window": 8
           }
         },
         {
@@ -342,10 +339,10 @@
           "url_host": "www.theguardian.com",
           "status": "ok",
           "raw_count": 45,
-          "candidate_count": 25,
+          "candidate_count": 26,
           "dropped": {
-            "outside-window": 18,
-            "not-relevant": 2
+            "outside-window": 14,
+            "not-relevant": 5
           }
         },
         {
@@ -353,9 +350,9 @@
           "url_host": "www.pbs.org",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 3,
+          "candidate_count": 7,
           "dropped": {
-            "outside-window": 17
+            "outside-window": 13
           }
         },
         {
@@ -363,10 +360,10 @@
           "url_host": "www.cbsnews.com",
           "status": "ok",
           "raw_count": 30,
-          "candidate_count": 8,
+          "candidate_count": 9,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 21
+            "not-relevant": 4,
+            "outside-window": 17
           }
         }
       ]
@@ -374,13 +371,12 @@
     "auto_software": {
       "label": "Automotive SaaS / Dealer Software",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "target_count": 5,
-      "candidate_count": 2,
+      "candidate_count": 1,
       "with_summary": 0,
       "sources_used": [
-        "GM Authority",
-        "https://hrtoday.in/"
+        "The Times of India"
       ],
       "sources": [
         {
@@ -390,7 +386,8 @@
           "raw_count": 10,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 10
+            "not-relevant": 5,
+            "outside-window": 5
           }
         },
         {
@@ -410,8 +407,9 @@
           "raw_count": 20,
           "candidate_count": 0,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 19
+            "roundup": 1,
+            "not-relevant": 3,
+            "outside-window": 16
           }
         },
         {
@@ -441,38 +439,7 @@
           "raw_count": 20,
           "candidate_count": 0,
           "dropped": {
-            "not-relevant": 14,
-            "outside-window": 6
-          }
-        },
-        {
-          "name": "Google News",
-          "url_host": "news.google.com",
-          "status": "ok",
-          "raw_count": 6,
-          "candidate_count": 0,
-          "dropped": {
-            "not-relevant": 6
-          }
-        },
-        {
-          "name": "Google News",
-          "url_host": "news.google.com",
-          "status": "ok",
-          "raw_count": 3,
-          "candidate_count": 1,
-          "dropped": {
-            "not-relevant": 2
-          }
-        },
-        {
-          "name": "Google News",
-          "url_host": "news.google.com",
-          "status": "ok",
-          "raw_count": 16,
-          "candidate_count": 1,
-          "dropped": {
-            "not-relevant": 15
+            "not-relevant": 20
           }
         },
         {
@@ -483,6 +450,36 @@
           "candidate_count": 0,
           "dropped": {
             "not-relevant": 5
+          }
+        },
+        {
+          "name": "Google News",
+          "url_host": "news.google.com",
+          "status": "ok",
+          "raw_count": 5,
+          "candidate_count": 0,
+          "dropped": {
+            "not-relevant": 5
+          }
+        },
+        {
+          "name": "Google News",
+          "url_host": "news.google.com",
+          "status": "ok",
+          "raw_count": 19,
+          "candidate_count": 1,
+          "dropped": {
+            "not-relevant": 18
+          }
+        },
+        {
+          "name": "Google News",
+          "url_host": "news.google.com",
+          "status": "ok",
+          "raw_count": 10,
+          "candidate_count": 0,
+          "dropped": {
+            "not-relevant": 10
           }
         },
         {
@@ -519,10 +516,10 @@
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 11,
+          "raw_count": 10,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 11
+            "outside-window": 10
           }
         }
       ]
@@ -532,13 +529,13 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 13,
-      "with_summary": 0,
+      "candidate_count": 22,
+      "with_summary": 4,
       "sources_used": [
-        "24/7 Wall St.",
+        "CBT News",
         "Dealership Guy",
-        "Motor1.com",
-        "New Age BD"
+        "Yahoo Finance",
+        "just-auto"
       ],
       "sources": [
         {
@@ -546,9 +543,10 @@
           "url_host": "www.wardsauto.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 0,
+          "candidate_count": 1,
           "dropped": {
-            "outside-window": 10
+            "not-relevant": 1,
+            "outside-window": 8
           }
         },
         {
@@ -556,9 +554,10 @@
           "url_host": "www.cbtnews.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 0,
+          "candidate_count": 4,
           "dropped": {
-            "outside-window": 10
+            "not-relevant": 1,
+            "outside-window": 5
           }
         },
         {
@@ -576,9 +575,10 @@
           "url_host": "news.dealershipguy.com",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 1,
+          "candidate_count": 3,
           "dropped": {
-            "outside-window": 19
+            "roundup": 1,
+            "outside-window": 16
           }
         },
         {
@@ -596,9 +596,10 @@
           "url_host": "www.automotiveworld.com",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 0,
+          "candidate_count": 2,
           "dropped": {
-            "outside-window": 20
+            "not-relevant": 16,
+            "outside-window": 2
           }
         },
         {
@@ -606,124 +607,114 @@
           "url_host": "www.just-auto.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 0,
+          "candidate_count": 2,
           "dropped": {
-            "outside-window": 10
+            "not-relevant": 7,
+            "outside-window": 1
           }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 54,
-          "candidate_count": 12,
+          "raw_count": 44,
+          "candidate_count": 9,
           "dropped": {
-            "not-relevant": 42
+            "not-relevant": 35
           }
         },
         {
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 9,
-          "candidate_count": 0,
+          "raw_count": 12,
+          "candidate_count": 1,
           "dropped": {
-            "outside-window": 9
+            "outside-window": 10,
+            "not-relevant": 1
           }
         }
       ]
     },
     "tldr": {
       "label": "TLDR AI",
-      "status": "empty",
+      "status": "ok",
       "source": "composio-gmail"
     },
     "tldr_crypto": {
       "label": "TLDR Crypto",
-      "status": "empty",
+      "status": "ok",
       "source": "composio-gmail"
     },
-    "calendar": "ok: 0 events"
+    "calendar": "ok: 1 events"
   },
   "failures": [],
   "counts": {
     "us_news": 5,
     "world_news": 5,
     "auto_industry": 5,
-    "auto_software": 2,
+    "auto_software": 1,
     "sports": {
       "Broncos": 3,
       "Nuggets": 3,
       "Avalanche": 3,
       "Rockies": 3
     },
-    "calendar": 0,
+    "calendar": 1,
     "with_summary": {
-      "us_news": 5,
+      "us_news": 3,
       "world_news": 5,
-      "auto_industry": 0,
+      "auto_industry": 4,
       "auto_software": 0
     },
     "open_loops": 0
   },
   "deduplication": {
-    "duplicate_count": 10,
+    "duplicate_count": 7,
     "dropped": [
       {
-        "section": "sports.Broncos",
-        "title": "Denver Broncos vs Las Vegas Raiders Preview & Start Time - December 20, 2026 - SI",
-        "source": "Sports Illustrated",
-        "duplicate_of": {
-          "section": "sports.Broncos",
-          "title": "Denver Broncos vs Las Vegas Raiders: Where to watch the game and what time is Fernando Mendoza playing today at Allegiant Stadium",
-          "source": "MARCA"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "sports.Avalanche",
-        "title": "Deen's Daily: Avalanche Have 11 Healthy Forwards At Roster Freeze. Is MacKinnon No. 12?",
-        "source": "Colorado Hockey Now",
-        "duplicate_of": {
-          "section": "sports.Avalanche",
-          "title": "Avalanche Roster Freeze: Who Colorado Has Until Dec. 28",
-          "source": "Inside The Rink"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
         "section": "us_news",
-        "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-        "source": "PBS NewsHour",
+        "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
+        "source": "AP News",
         "duplicate_of": {
           "section": "us_news",
-          "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-          "source": "ABC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-        "source": "ABC News",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
           "source": "NPR"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
+        "section": "us_news",
+        "title": "How an Olympic snowboarder winning medals for Russia helped spawn a college sports overhaul",
+        "source": "AP News",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "US Senate sends college sports overhaul to Trump",
+          "source": "Reuters"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "us_news",
+        "title": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
+        "source": "AP News",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "\"Aliens\" actor Lance Henriksen died aged 86",
+          "source": "CBS News"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
         "section": "world_news",
-        "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+        "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
         "source": "The Guardian",
         "duplicate_of": {
           "section": "world_news",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
           "source": "BBC News"
         },
         "reason": "same-story-cluster",
@@ -731,60 +722,36 @@
       },
       {
         "section": "world_news",
-        "title": "Cyberattack hits Australia’s Home Affairs Department",
-        "source": "Al Jazeera",
+        "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+        "source": "DW",
         "duplicate_of": {
           "section": "world_news",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
           "source": "BBC News"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
-        "section": "world_news",
-        "title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
-        "source": "WSJ",
+        "section": "auto_industry",
+        "title": "Automakers await clarity on Trump’s threatened 50% Canadian auto tariffs",
+        "source": "CBT News",
         "duplicate_of": {
-          "section": "us_news",
-          "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-          "source": "ABC News"
-        },
-        "reason": "same-event",
-        "score": 0.514
-      },
-      {
-        "section": "world_news",
-        "title": "Serbia seeks international help in explosives blast probe",
-        "source": "CBS News",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "source": "BBC News"
+          "section": "auto_industry",
+          "title": "Automakers await clarity on Trump’s threatened 50% Canadian auto tariffs",
+          "source": "CBT News"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
-        "section": "world_news",
-        "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-        "source": "CBS News",
+        "section": "auto_industry",
+        "title": "Ford vs. GM: Only One Automaker Is Shrinking Its Share Count Fast",
+        "source": "The Motley Fool",
         "duplicate_of": {
-          "section": "us_news",
-          "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-          "source": "ABC News"
-        },
-        "reason": "same-event",
-        "score": 0.5
-      },
-      {
-        "section": "world_news",
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "source": "BBC News",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Romania accuses Russia of attacking its ships, shoots down drone",
-          "source": "CBS News"
+          "section": "auto_industry",
+          "title": "Ford vs. GM: Only One Automaker Is Shrinking Its Share Count Fast",
+          "source": "Yahoo Finance"
         },
         "reason": "same-story-cluster",
         "score": null
@@ -792,24 +759,24 @@
     ]
   },
   "curation": {
-    "trimmed_count": 357,
+    "trimmed_count": 435,
     "trimmed": [
       {
         "section": "sports.Broncos",
         "target_count": 3,
-        "trimmed_count": 63,
+        "trimmed_count": 83,
         "source_capped": 0
       },
       {
         "section": "sports.Nuggets",
         "target_count": 3,
-        "trimmed_count": 82,
-        "source_capped": 2
+        "trimmed_count": 62,
+        "source_capped": 0
       },
       {
         "section": "sports.Avalanche",
         "target_count": 3,
-        "trimmed_count": 11,
+        "trimmed_count": 59,
         "source_capped": 0
       },
       {
@@ -821,19 +788,19 @@
       {
         "section": "us_news",
         "target_count": 5,
-        "trimmed_count": 128,
-        "source_capped": 0
+        "trimmed_count": 124,
+        "source_capped": 1
       },
       {
         "section": "world_news",
         "target_count": 5,
-        "trimmed_count": 64,
-        "source_capped": 1
+        "trimmed_count": 91,
+        "source_capped": 0
       },
       {
         "section": "auto_industry",
         "target_count": 5,
-        "trimmed_count": 8,
+        "trimmed_count": 15,
         "source_capped": 0
       }
     ],
@@ -844,277 +811,282 @@
     "sports": {
       "Broncos": [
         {
-          "title": "Broncos need to keep it simple against Raiders",
-          "link": "https://www.espn.com/video/clip/_/id/50830777/broncos-need-keep-simple-raiders",
+          "title": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30",
+          "link": "http://www.espn.com/nfl/recap?gameId=401873137",
           "source": "ESPN",
-          "published": "2026-12-19T15:07:49-07:00",
-          "summary": "Jeff Legwold explains why leaning on the run game could be the key to a Broncos win over the Raiders."
+          "published": "2026-12-20T20:07:32-07:00",
+          "summary": "— Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession."
         },
         {
-          "title": "Denver Broncos vs Las Vegas Raiders: Where to watch the game and what time is Fernando Mendoza playing today at Allegiant Stadium",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeEdaYjlwaVFVS0pCSU1VMjlhaGFuclpQUEVmLWQzdUZRNUhfWVVpLURBSVFNY3ZTT0ExLUJjVE12QzBSUTFSeDZNXzF6dXlNYlNMQU5QOXk5cUR6WllBckd2R0JGYVREM2ZpTm5FdEo2MDJHTUNnVjdZRTdjX0l4UExIY0hYY2NmMGR1cThjWm1DUU5nTEhGOXFZeFhoQWdmQzlPMWtHTExCTXBkN1RsSHZ5bzJjbHh4amF5dmZUNjJEUlNzczJkQkFmd19tWWx2eHp1eW5IUjE2WlZtaFF5VWFEb29US2ZCX2s5cmZRVjFLYlBOblloOGx3Qm1UbXlIbGJnS0ZxMlExZ2xpeXdjRnBEZkt2UdIBlgJBVV95cUxQcl9kSnUwdGsyX3M2R0txQmV2RmJJRHZ6d3YwZmZzN1dKMlJyV3ZFRGFoY3ZDMWJaei1OR1YxV3ZYLUxHVHFzZzJTMERMYmQ2UFItMlUxVTNkX2pub3BqUkhZczhnZE91MVE5SlN5c2RwcXd1WnN1X0xvV05vRjRTSE4yelZGUVViVVZnQjdYS3lIck5Qd1RRdkQtMVFVXzYzZU52eHpPdDRMeXQ2V3o5ZFRjQl9TSjlEVEg5U1lQRWZ3UTA3SUczWWtwVThYXzgzdmNhTWE1TldEcVIzbDVsVWFqaXlVZDVKVF9jS3lLc1BiZWtDQmd1OEhtOHlGNEN4VVFMRXI3QW84Nk9lQTRpdE05cVJVZw?oc=5",
-          "source": "MARCA",
-          "published": "2026-12-20T07:52:39-07:00",
-          "summary": ""
+          "title": "Denver Broncos at Las Vegas Raiders: Week 15 live fan discussion",
+          "link": "https://www.msn.com/en-us/news/other/denver-broncos-at-las-vegas-raiders-week-15-live-fan-discussion/ar-AA2jZLzh",
+          "source": "Mile High Report",
+          "published": "2026-12-20T09:25:05-07:00",
+          "summary": "Join Mile High Report to discuss the action from this Week 15 matchup between the Denver Broncos and Las Vegas Raiders."
         },
         {
-          "title": "Raiders vs. Broncos preview: Clinging to playoff hopes as division rival comes to town",
-          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNN1lfVkRJb25XUHZjUHNWV0xEQ2tMUnpNUGNfZ0E4U3l4alJRVEN1N2h2X1NQa2JJY2FfVVNrSE9jV1R2NGp1SDNybzBjdDZSbWRTcWY2WUdGV0Q2cnV4VF9JaTJ2VV9ySjhBTTBHWHZnOVJ1QXVfc25teENicjg4SXNCVG9LWGRCeVdDelBvWW1nQzN6ZUlwVUxhOWdGVlI4RGowYS1Cd2RjSEJDQUluVkZxUlRwSlVBUmdXQmpVcWVna0Z6U2Rzbm1Qa0txWkNpdDgtd1JhWnFHSWpIdGxKbTR1TGtieWE3V2R4MUxhSkVIZTlfSk5CV1NqVHlGSXlfN2Q0aU5CVVlzOEZFRHlPWlRKQXNJNndsSl91WVZYMGpxWGQ3eDdPMEVIeWZmRWdBb2xBbFJnZXl4S0VpZFk3M0xJOHZ2T1c2X3VTc1ZRR05jRU1HaGNNOUlHUmJtYko0dEVTM2Y4QXk4U2U5czFPd0hGRWVaRVp0anM4M3gwVUFLT3pOcjlPVmNNbk1yWlJ5VURIY1MyQml1TC0xV1YwY2ZoalpFc3d1OFpDQ1NzVlp3eTBjZmNKR1BPY2VGVUJVOFdOQ2VIbkg?oc=5",
-          "source": "Las Vegas Review-Journal",
-          "published": "2026-12-20T07:00:00-07:00",
-          "summary": ""
+          "title": "Denver Broncos Get Brutal Alex Singleton Injury News Against Raiders",
+          "link": "https://sports.yahoo.com/nfl/articles/denver-broncos-brutal-alex-singleton-025646548.html",
+          "source": "Yahoo Sports",
+          "published": "2026-12-20T09:00:00-07:00",
+          "summary": "The Denver Broncos suffered a significant defensive blow against the Las Vegas Raiders, and the implications extend beyond losing a starting linebacker. The post Denver Broncos Get Brutal Alex ..."
         }
       ],
       "Nuggets": [
         {
+          "title": "Denver Nuggets Announce Injury Report vs. LA Clippers (Dec. 21)",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/injury-report-vs-clippers-december-21/",
+          "source": "Heavy",
+          "published": "2026-12-20T17:49:00-07:00",
+          "summary": "The Denver Nuggets have released their injury report for Monday's game against the LA Clippers at the Intuit Dome."
+        },
+        {
+          "title": "Los Angeles faces Denver on 5-game home skid",
+          "link": "http://www.espn.com/nba/preview?gameId=401910168",
+          "source": "ESPN",
+          "published": "2026-12-21T00:03:43-07:00",
+          "summary": "Denver Nuggets (14-12, eighth in the Western Conference) vs. Los Angeles Clippers (5-22, 14th in the Western Conference)"
+        },
+        {
           "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
           "link": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
           "source": "ESPN",
-          "published": "2026-12-20T00:30:25-07:00",
-          "summary": "Down two starters including league MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Los Angeles Lakers outlasted the Nuggets 114-106 on Saturday, with coach JJ Redick calling his team \"a very connected group.\""
-        },
-        {
-          "title": "Reaves scores 27, Lakers beat Nuggets without Doncic, 114-106",
-          "link": "http://www.espn.com/nba/recap?gameId=401910148",
-          "source": "ESPN",
-          "published": "2026-12-19T22:03:32-07:00",
-          "summary": "— Austin Reaves scored 27 points, and the short-handed Los Angeles Lakers spoiled the debut of three Denver players with a 114-106 win over the Nuggets on Saturday night."
-        },
-        {
-          "title": "Denver Nuggets",
-          "link": "https://www.denverpost.com/sports/nba/denver-nuggets/",
-          "source": "The Denver Post",
-          "published": "2026-12-19T09:00:00-07:00",
-          "summary": "Denver Nuggets news, Denver Nuggets rumors, Denver Nugget analysis from The Denver Post. Get the latest Denver Nuggets scores, stats and the Denver Nuggets roster."
+          "published": "2026-12-20T12:06:32-07:00",
+          "summary": "Down two starters including MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Lakers outlasted the Nuggets 114-106, with coach JJ Redick calling his team \"a very connected group.\""
         }
       ],
       "Avalanche": [
         {
-          "title": "Nathan MacKinnon Inching Closer to Return for Avalanche",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVVWZlR5ZnhIWjl4d1BnSlU0QmFSeEVYUjg2eUtycnYtVHhXS3kxeUltSDJfZUJ2X2tBZ2lIdVZnNlhtR0x4RlQ2N2xPbEk0cHMyN3BFMjVqdEZMdDQtU2FrZVVqbnBVdkRPeURtYndLMERybThzTFRZQkhWMzU0bkltR1FscDZQaHpGZlNMRHNzdm83OHNDWHdOQ0w2dFk?oc=5",
-          "source": "Sports Illustrated",
-          "published": "2026-12-20T08:00:00-07:00",
-          "summary": ""
+          "title": "Avalanche's MacKinnon returns to lineup after 16 games out, scores 2 in win",
+          "link": "https://www.espn.com/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery",
+          "source": "ESPN",
+          "published": "2026-12-21T00:07:26-07:00",
+          "summary": "The Colorado Avalanche received an early Christmas gift when center Nathan MacKinnon, who sustained a lower-body injury in a Nov. 12 loss, was activated from the injured list Sunday, scoring two goals in his team's overtime win over the Seattle Kraken."
         },
         {
-          "title": "Avalanche Roster Freeze: Who Colorado Has Until Dec. 28",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oOWk1WjlaUG91bWFSREhMRGgtSWg1TU5nc01HcnJoMVBhLWRDUnU3WDllaHRBb1BrVUd6N2VibWstR25xc2RJQWk0V09nRUNPSXVFV3JDWW9ZOHN5Y0pz?oc=5",
-          "source": "Inside The Rink",
-          "published": "2026-12-20T06:53:55-07:00",
-          "summary": ""
+          "title": "MacKinnon has 2 goals in his return, Kadri scores in OT, and Avalanche beat Kraken 5-4",
+          "link": "http://www.espn.com/nhl/recap?gameId=401892977",
+          "source": "ESPN",
+          "published": "2026-12-20T21:12:32-07:00",
+          "summary": "— Nathan MacKinnon scored the tying goal with 22.6 seconds left in regulation in his return from a 16-game injury absence and Nazem Kadri scored 2:03 into overtime to lift the Colorado Avalanche to a 5-4 victory over the Seattle Kraken on Sunday night."
         },
         {
-          "title": "NHL Game Preview: Seattle Kraken at Colorado Avalanche with Line Combinations 12/20/2026",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHFqdGJoUW4zbXpia1ZYMWxTcHNoSm1wa0VFa2VHdUswaUxJSVRaUDhKNlRPVWcwNXp6eXZLNThrMlBqaHVieTVLX3NBREF0Z1dLdGRBVldOSE5hTERXYWNObW1kUDJ2VDgyMXRic01IUERxdnk4X3R5TEJubUtjM05LZDBJVW5SYWpHdHJFWjV5bFZHS2JBVFVEbFZWcDFHN3EwbHpYTTJQMHpvaEpMYWVEVTA?oc=5",
-          "source": "Inside The Rink",
-          "published": "2026-12-20T05:32:41-07:00",
-          "summary": ""
+          "title": "Colorado Avalanche launches tech to help blind and low-vision fans experience the game",
+          "link": "https://www.msn.com/en-us/news/other/colorado-avalanche-launches-tech-to-help-blind-and-low-vision-fans-experience-the-game/ar-AA2k1ydz",
+          "source": "9news.com",
+          "published": "2026-12-20T14:34:05-07:00",
+          "summary": "The Nuggets have been offering devices to blind and low-vision fans to provide a better experience at Ball Arena. Now, the Avs are offering similar technology."
         }
       ],
       "Rockies": [
         {
-          "title": "Yeremmy Cabeza, Colorado Rockies, RP",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0weVJXc0lrNDJWdGdMMXRhMVdrSGZxWkFMR2FmRlJTYUl3YmpXMWNHczBQLUh2Vl94S3F0MHAtSng5c1BhcW1JNU54UkNDTWVRUkFsSTFFaEM1eHAxNV9rOGE0dnRXQkEzZ3hlMzdfN2txSlVUUE01aU5R?oc=5",
-          "source": "CBS Sports",
-          "published": "2026-12-19T23:55:12-07:00",
-          "summary": "Yeremmy Cabeza, Colorado Rockies, RP - Fantasy Baseball News, Stats CBS Sports…"
-        },
-        {
-          "title": "Recent Detroit Tigers Pitcher Abruptly Signs With Colorado Rockies",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTFwZ0VhS1VRWEVmcm9yVVpTVm9zV3lGVGZMSEo1T2JHYldWempERThIMkVQdTJoVjVoa1RnS3NWdHktdUFTbjB4T1ZScTdPY082TmFWc012cFNwbV9waHdZdDhEclh5eVBHMWdBT2pHaVJWbG1LZWtVNVRzZHdtN24zT3RPUjlTZ0R5eUp3?oc=5",
-          "source": "Heavy.com",
-          "published": "2026-12-20T07:09:49-07:00",
+          "title": "Rockies acquire pitchers Luis Castillo, Davis Martin from White Sox",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQbXFqMlN5RXZXNGF0YkExWnhsbFVFc0tRUUN3V0RxSmxwNmNhSm9rNEpXcFdxRXU4R0JTSkpEMTVWeVNITlphWjBKOVBtZmF4c2lGRkN6UW1SRDBrYXByTWZZYTd4TjVDUWlpbEFuYUpnUkJkUUd2bEkxVVF3alZ1VkVQS3FCMGFmcGJVSEp1OFpRT09hT3A1Z0Z4bmRTbFNQeDFpdENsNjhMamhiTzdHSXZjV0VDSXlzMDNlYTIwdmNYUGdyQkh5STk5Q3l2TWdTQy02OXVRWUpyRWw2Ym90R2FQcFBBbmhaZEdBc1Q0Vl81ZEw0LVN0WUE2Um5VSXllOFp0NnpJdHF3SlFocFZNZWxMQU1nTzAtTUwzQzJyR3czNnNEZTlmZGtNd3ZqTkZ6NndXVmc2NlVQWkw1TUpkamI4N2Z6Slk4YjVQNXlQMnI3dw?oc=5",
+          "source": "ABC7 Chicago",
+          "published": "2026-12-21T04:57:41-07:00",
           "summary": ""
         },
         {
-          "title": "This Week in Purple: Purple Row Award Nominees for Rockies Pitcher of the Year, 2026",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZUtxUVd0U29LbnkyT2dQSDZNd08xaFBpc01MWWxsdWhhYUZHa3FCNGhDWFZ6aUJHNVdrb3p6OEx5SXAtTThXX0V4bVdNY3pSWndVV2tGbUN3UmN4dW95cFBwWktfN3pxWFoyNWZkTHFkaHMybVZIMm04SGFtUkdJclctNGFXcFFsdWRYX1BrbldKN2ZLQnNCTWpITWw0cU15YkdMbk16cVJwNVpOeXBib1NhdDZIZEZBZ3gwVVNQZzJ6bG5mZmRlY0t4NjZpTFY2dXhR?oc=5",
-          "source": "Purple Row",
-          "published": "2026-12-20T06:00:00-07:00",
+          "title": "Silver Lake, high in the Colorado Rockies, got 75.8 inches of snow in 24 hours in April 1921. More than a century later, NOAA still lists it as the most snow ever measured in a single day in the US.",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUJMc3FOOWRoY01aQnc1eFhHN2poXzh0cnphVFZ5NG9mdTF0YnJHeWZNRVJIRFFQSGUtcE1faUpnN2pDOWt3MGV6WnBuUFBvTUhTcWgyU0ZvV3Z0WWNkUHVOTDUtSVRLM0tlTDdldV9fYTdfTV8xTzNuaGczTGc0ejFEVXUxa1Q0WndXcFVR?oc=5",
+          "source": "The Watchers - Watching the world evolve and transform",
+          "published": "2026-12-20T14:54:00-07:00",
+          "summary": ""
+        },
+        {
+          "title": "New Shrew Species Discovered In The Colorado Rockies After Years Of Mountain Fieldwork",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZllmRHlTcDFQLW1QUWxnMlYxRXlnSlRleTNiSzk2MUtJQXFRZFNuSVhuYmx4TThjTVpUNDB6QnczbV9XbWRTeHJBdWlHTnpSbTJhWG5OU0VJSVEyT1Z0dEdORHRYMGl0YnFReFNoVkJiNVpYMnU3ZWN1NVp5SzhsNHdHMElIUlNwZDRrZ09hWU1oaHZMbndWM2tIQU84eG9xNklVdk8xRy1HejRpUGFwNGFtaUlWdlVQY0pSejVB?oc=5",
+          "source": "The Daily Scrum News",
+          "published": "2026-12-20T11:03:01-07:00",
           "summary": ""
         }
       ]
     },
     "us_news": [
       {
-        "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-        "link": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
-        "source": "PBS NewsHour",
-        "published": "2026-12-19T15:46:45-07:00",
-        "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions. It also prohibits transition surgeries for minors and bars transgender girls and women from competing on girls' and women's sports teams in schools and…"
+        "title": "Frankie Valli, Four Seasons frontman, dies at 92",
+        "link": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
+        "source": "CBS News",
+        "published": "2026-12-21T06:50:14-07:00",
+        "summary": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades."
       },
       {
-        "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-        "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+        "title": "\"Aliens\" actor Lance Henriksen died aged 86",
+        "link": "https://www.cbsnews.com/news/lance-henriksen-aliens-millenium-dies-86/",
+        "source": "CBS News",
+        "published": "2026-12-21T01:56:09-07:00",
+        "summary": "A statement on Lance Henriksen confirmed the actor's passing and paid homage to his work in movies such as \"Aliens.\""
+      },
+      {
+        "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+        "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
         "source": "NPR",
-        "published": "2026-12-20T01:27:10-07:00",
-        "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself."
+        "published": "2026-12-21T05:00:25-07:00",
+        "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\""
       },
       {
-        "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-        "link": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380",
-        "source": "ABC News",
-        "published": "2026-12-19T12:38:28-07:00",
-        "summary": "Severe weather is expected to impact the Eastern U.S. in the days leading up to Christmas…"
+        "title": "US Senate sends college sports overhaul to Trump",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+        "source": "Reuters",
+        "published": "2026-12-21T03:52:32-07:00",
+        "summary": ""
       },
       {
-        "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-        "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-        "source": "NPR",
-        "published": "2026-12-20T06:41:34-07:00",
-        "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
-      },
-      {
-        "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-        "link": "https://abcnews.com/US/wireStory/3-people-survive-us-military-strike-alleged-drug-139065385",
-        "source": "ABC News",
-        "published": "2026-12-19T14:31:03-07:00",
-        "summary": "The U.S. military says its latest attack on a small vessel in the eastern Pacific Ocean has left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America…"
+        "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5",
+        "source": "AP News",
+        "published": "2026-12-20T20:57:00-07:00",
+        "summary": ""
       }
     ],
     "world_news": [
       {
-        "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-        "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+        "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-19T22:26:43-07:00",
-        "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+        "published": "2026-12-21T02:41:29-07:00",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
       },
       {
-        "title": "Romania accuses Russia of attacking its ships, shoots down drone",
-        "link": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+        "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+        "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+        "source": "The Guardian",
+        "published": "2026-12-21T04:31:55-07:00",
+        "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72."
+      },
+      {
+        "title": "French foreign minister enters Gaza, hails greater aid access",
+        "link": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/",
         "source": "CBS News",
-        "published": "2026-12-20T01:42:31-07:00",
-        "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships."
+        "published": "2026-12-21T08:03:40-07:00",
+        "summary": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip Monday, becoming the first foreign minister to publicly enter the Palestinian enclave since the war started more than three years ago."
       },
       {
-        "title": "Serbia seeks international help to investigate factory explosion",
-        "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-19T19:00:53-07:00",
-        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        "title": "U.K. tells Saudi diplomats to obey law after 2 reportedly flee rape claims",
+        "link": "https://www.cbsnews.com/news/uk-saudi-arabia-diplomats-rape-flee-country-claims-respect-law/",
+        "source": "CBS News",
+        "published": "2026-12-21T05:46:05-07:00",
+        "summary": "U.K. authorities tell Saudi Arabia it must respect the law after The Sun reports that two diplomats fled the country following accusations of rape."
       },
       {
-        "title": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
-        "link": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
-        "source": "WSJ",
-        "published": "2026-12-20T06:03:00-07:00",
-        "summary": "Saturday’s demonstrations were the largest since Gadi Eisenkot’s new government was sworn in. The disorder left dozens of police officers injured."
-      },
-      {
-        "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
-        "link": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-world-4025-rdf",
-        "source": "DW",
-        "published": "2026-12-20T05:52:00-07:00",
-        "summary": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse."
+        "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+        "link": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+        "source": "PBS NewsHour",
+        "published": "2026-12-20T11:08:03-07:00",
+        "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two sides intensifies."
       }
     ],
     "auto_software": [
       {
-        "title": "Nisha Karunakaran Joins Keyloop as Head of Compensation, Benefits and Global Mobility",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVTh3UGl4VFVBOVF3a0ZrN0JIb1hPVEg4dE0zcnlyejdCTjg5RmJmNGNXc1cyUHVzRmNhSUZvWHE5ZlNETkRmcWJzV1NPQTNYcUk1NnpuN1IzSnVlVnNNS1loRDM1aWxtRjI2RTA3YzF2R0R3WUE2Mlk5VnNOYXVkaENxT1EtOXVDTHJTc1dKV0cwUVhndS1lTFp4UFU4QUx2SXROQlV0UQ?oc=5",
-        "source": "https://hrtoday.in/",
-        "published": "2026-12-19T13:35:30-07:00",
-        "summary": ""
-      },
-      {
-        "title": "GM Dealers To Fix GMC Hummer EV Telematics Module Issue Caused By OTA Software Update",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDRmdHY0RzBaSVJGU2VLMXh6LXhaNVZOZEVkVGt1em1ja2hDdlBpeUtxUkM0Z3lab2VYc18tdUF1TG9yYlZ5eWlHdWpvY3pnYjdacmx5TEI2VjNtVDJSWldYY0FkUEZSOFB6TnZzZDkwRUFTenNVV0FpVllkQW11YVVfQlhxWnVleHZQTWo4NS1WRllMR2JMS3hTOFdWc1lNcko1d0FhUjZBX2dCVkFsNUs1bFNDSE5Uajlzd0xrNEc?oc=5",
-        "source": "GM Authority",
-        "published": "2026-12-20T02:12:46-07:00",
+        "title": "A software upgrade at BSE's BOLT trading platform leads to dealer executing a Rs 7.63 crore trade despite",
+        "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPS0hia3JOVVc4MWtsV19Yc2pjVk5wR3ZuYjlvTEpDS3VwQVhIRE92VEF2dVBMLUpGd3Q4SlZjNlNKSmEwcVFleW9TRFZRRjFTX2d4WnBkTkJfa21KYUxlTVJkbDJyMUI0NnhVdXJOTmtSWHZ6MkdBTkJfVWRGQXdQMnJRcWk0X0YxcG1DTUQ4bElwNkZrTnViUFp0cFota25ablFtMEJoZ1ZmMUo0TTRla2RGZEFPRWY1VndKSmkzX0N6cV9lRzBmbXk2TWtrd04zbUd6c1F3cXZPMXFnTU5adVIwZWc4eXY2aGhhWUdObWl5NU4tNm9TOHRLQk9IN1lQbmNIUExheDNjRk05N2xQemFtMFFhTTJSbUkyOTVfQ0Qzek9XR0VUVGdtdzNvUDNNUGFET2tmdmVMckk4dFI2NG9jOXUxc25NVmhLTWlFWGttWlpLeGhHWmVWY2xmUklXM0tjWTlyRDlRWjQyVXRaS0JvQS1naEM4N1l2d2M5TkJYYW9reV9RX1ZPTV9UWDE3WWJiV2tDZVZFSGhvTW5QelpoeEpMc0J4RnVFWDVONUxYTEQzTmJoZEM3R0RGY2xkLWhCTDlMNnE1QdIBzwNBVV95cUxOSV9tbnh4MHB2YWgtV19jT3dvM1hMT21KbGhMTF9jMHNOSlFvcDE1eUpBUlctMmx4VW1JdkE5NWpZd0FGeFFzWFF4Yzd5MU1jY2xlMWVldmhHcnVvbHU4SUtHd1dZMFREOWtTVWJSdHp3WHB2NEtyTmI0NjB0VUwxU1VnUGwzM0RPSGYwRGQ0bXkwbFRhdEhvVmZlNWZZOWMzUFhEbEV1U1Q0TWZvOU9EamJIdEs3TTd6MkY4WHk5dlMtQTczbkVEaUphUG02cVFGQTFvdEczVUE0aEFYWW9EMXh6Wm5GV1NKd05wbnMzNVpocUh2YTB0RW0tSGZrOW8zWVdad1NlMnl0UG02OHYwQUZ4RUx6dGFQVnZoRG5uWElwV3RDWUYzeFRlN1RqeEtTUGxMWWpDM3hTazhicHNubHpxQVR0WEQwMFJsZVI2Q1l6NU5sc3RDUXBxMDFQbDBzTjE2eWpEQnUwZEZ3Tjc1NjB5NWhKX3duTnBIQ2V1UE9ucmJDa2dfbW84V21xQ1c3UTJsNnBTeTAtaDdrS1hIZjM4LU1zbGlvMGZuSDhfQ04wbW94SHhQbEdpTFRueGN0bzE4NEs5ckc4YURpa1FJ?oc=5",
+        "source": "The Times of India",
+        "published": "2026-12-20T19:26:00-07:00",
         "summary": ""
       }
     ],
     "auto_industry": [
       {
-        "title": "GM Still Leads The US In Sales. But EV Demand Is Slipping",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQm1tSXU0QXFadHlPMGdZQ3hGVHNqUVFxNm43a3hrZHBRRHZzWW1oMWNHSVo1LTVqQWd0eEluUWU5TVNaZC1zNjUtWnRXWEdaSUoxV01RMmZxeE1LMEZ2ajl5cEUxUThxeDNuWm85Z0I?oc=5",
-        "source": "Motor1.com",
-        "published": "2026-12-19T18:48:09-07:00",
-        "summary": ""
+        "title": "GM to acquire factory in Brazil and invest 1.4bn reais",
+        "link": "https://www.just-auto.com/news/gm-acquire-factory-brazil-invest-1-4bn-reais/",
+        "source": "just-auto",
+        "published": "2026-12-21T02:45:19-07:00",
+        "summary": "PACE, or Planta Automotiva do Ceará, produces the Chevrolet Spark EUV, Captiva electric vehicle (EV) and Captiva plug-in hybrid EV models."
       },
       {
-        "title": "Ford Recalls Another 777,000 Trucks And SUVs",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSURuOElyOW5tM0poWjVwcjhSMTdUYUpXZnNyazNZTE8wRVlieTluNk91Vkw2RTV5V2psZFFlOGl2dG5xeXlWMjc0UDd4MWRkV0JuZ2E4OTZ4T0NQMVpiQ19fU1g4b2Exd1JpX0ZrVWJpTGJndVpmSWRGM0VkQ3hrcURPLUlHdw?oc=5",
-        "source": "Motor1.com",
-        "published": "2026-12-19T12:46:27-07:00",
-        "summary": ""
-      },
-      {
-        "title": "EVs boost German auto sales, Tesla falls again",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMHNFUllLa3o0bmIxdk1LdERIVE9iZ1lnd3JYTndfOHYyYXRXanEyN3RlZDdsTDhpWEhwTTRIMWd6ckFYRDJGTjRxM2ljdWhlSVFOUVY2eG5xWkoxczA2OWdTbTc0RWFmSGxuRE02RjZhTlZoNTdCay1PVi1RZVc0cGUyS1lsb1ZTNlRSTw?oc=5",
-        "source": "New Age BD",
-        "published": "2026-12-19T11:00:00-07:00",
-        "summary": ""
-      },
-      {
-        "title": "AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFFCTVhTMmtUY3dCd3MybHc1ckVXaXJMQUF5Rk5ON2lFSDZ0a19CS09uTVM2YTdRLVI0eVR5Y1JOU0FJQlZQNVluRmlUVFE3NGRyRlF5eUFNUG55b1NHbFZNYTczdWtDWWVtSUdxZTRRX0JDdXRqempSOWppcWZIZk1LUmstOGhVVnZUZXdtM1R0Y2F0dXEweGxRRGtlZEc5eHB3TC1YLUtZVTJCdFEw?oc=5",
-        "source": "24/7 Wall St.",
-        "published": "2026-12-20T06:03:00-07:00",
-        "summary": ""
-      },
-      {
-        "title": "Unwrapping 2026: The lessons dealers gave us this year",
-        "link": "https://news.dealershipguy.com/p/3-compelling-reasons-why-this-brand-has-dealers-fired-up-about-the-future-fce07456f5077d44",
+        "title": "GM says SFE isn't going away after Q1, despite dealer speculation",
+        "link": "https://news.dealershipguy.com/p/gm-says-sfe-isn-t-going-away-after-q1-despite-dealer-speculation",
         "source": "Dealership Guy",
-        "published": "2026-12-20T03:15:00-07:00",
+        "published": "2026-12-21T01:38:00-07:00",
+        "summary": "The optional program rewards dealers for hitting specific sales goals."
+      },
+      {
+        "title": "Automakers await clarity on Trump’s threatened 50% Canadian auto tariffs",
+        "link": "https://www.cbtnews.com/automakers-await-clarity-50-tariffs/",
+        "source": "CBT News",
+        "published": "2026-12-21T05:24:42-07:00",
+        "summary": "On the Dash: President Donald Trump has threatened to impose 50% tariffs on Canadian vehicles and automotive parts beginning Jan."
+      },
+      {
+        "title": "Ford vs. GM: Only One Automaker Is Shrinking Its Share Count Fast",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFM0RkxENGN6M2NSMW1sVjhodWtDd0p1WFN4a0pVbVdSb3lQNzFlc1cwa3NqN0s2a0Q3LVpVRmlJenRfbHRtN3NNUzRHYWpoMDFkbGQ4bHlWQTZITHdkUEYwN0tNUTVCRHBzTEVsb0ZlRVd3QUxxLWJqVnI0eFM1bVVYRFlubVptc1pESw?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-12-20T18:50:00-07:00",
         "summary": ""
+      },
+      {
+        "title": "Ford recalls more than 343,000 Mustang models over airbag deployment defect",
+        "link": "https://www.cbtnews.com/ford-recalls-more-than-343000-mustang/",
+        "source": "CBT News",
+        "published": "2026-12-21T04:20:46-07:00",
+        "summary": "On the Dash: Ford is recalling 343,122 2018-2023 Mustangs because the instrument panel airbag door may not tear properly. The…"
       }
     ]
   },
-  "tldr": null,
-  "tldr_crypto": null,
+  "tldr": {
+    "subject": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️",
+    "url": "https://tldr.tech/ai/2026-12-21",
+    "date": "2026-12-21T11:35:10Z",
+    "message_id": "1a29862558bcf9ac",
+    "source": "composio"
+  },
+  "tldr_crypto": {
+    "subject": "DeFi Trends for 2027 💸, Bullish Tokenization 🐂, Fintech Predictions 🧙",
+    "url": "https://tldr.tech/crypto/2026-12-21",
+    "date": "2026-12-21T13:06:35Z",
+    "message_id": "1a298b60b7fa7af2",
+    "source": "composio"
+  },
   "weather": {
-    "headline": "Mostly Cloudy",
-    "detail": "Mostly cloudy. High near 63, with temperatures falling to around 56 in the afternoon. South southwest wind around 9 mph, with gusts as high as 17 mph.",
+    "headline": "Mostly Sunny",
+    "detail": "Mostly sunny. High near 63, with temperatures falling to around 56 in the afternoon. Southwest wind 15 to 25 mph, with gusts as high as 41 mph.",
     "today_name": "Today",
     "high": 63,
-    "low": 36,
-    "tonight": "Mostly Cloudy",
-    "tonight_detail": "Mostly cloudy. Low around 36, with temperatures rising to around 38 overnight. South southwest wind 8 to 12 mph, with gusts as high as 22 mph.",
+    "low": 27,
+    "tonight": "Light Snow Likely",
+    "tonight_detail": "Snow likely after 11pm. Partly cloudy. Low around 27, with temperatures rising to around 30 overnight. East southeast wind 3 to 12 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
     "tomorrow": {
-      "name": "Monday",
-      "short": "Mostly Sunny",
-      "temp": 64,
-      "detail": "Mostly sunny. High near 64, with temperatures falling to around 56 in the afternoon. Southwest wind 13 to 21 mph, with gusts as high as 39 mph."
+      "name": "Tuesday",
+      "short": "Light Snow Likely",
+      "temp": 34,
+      "detail": "Snow likely. Cloudy. High near 34, with temperatures falling to around 30 in the afternoon. North northeast wind 6 to 10 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible."
     },
     "hourly": [
       {
         "time": "9 AM",
-        "temp": 43,
-        "short": "Partly Sunny",
+        "temp": 48,
+        "short": "Mostly Sunny",
         "precip": 0
       },
       {
         "time": "12 PM",
-        "temp": 60,
-        "short": "Partly Sunny",
-        "precip": 0
+        "temp": 61,
+        "short": "Mostly Sunny",
+        "precip": 1
       },
       {
         "time": "3 PM",
-        "temp": 62,
-        "short": "Mostly Cloudy",
-        "precip": 0
+        "temp": 61,
+        "short": "Sunny",
+        "precip": 2
       },
       {
         "time": "6 PM",
         "temp": 50,
-        "short": "Mostly Cloudy",
-        "precip": 0
+        "short": "Mostly Clear",
+        "precip": 7
       },
       {
         "time": "9 PM",
-        "temp": 43,
-        "short": "Mostly Cloudy",
-        "precip": 0
+        "temp": 41,
+        "short": "Mostly Clear",
+        "precip": 9
       }
     ],
     "alerts": [
       {
-        "event": "Fire Weather Watch",
-        "headline": "Fire Weather Watch issued December 19 at 10:26PM MST until December 21 at 6:00PM MST by NWS Denver CO",
+        "event": "Red Flag Warning",
+        "headline": "Red Flag Warning issued December 20 at 10:28PM MST until December 21 at 6:00PM MST by NWS Denver CO",
         "severity": "Severe"
       }
     ],
@@ -1125,13 +1097,19 @@
       "team": "Broncos",
       "name": "Denver Broncos",
       "league": "NFL",
-      "record": "10-3",
-      "last_game": null,
-      "next_game": {
+      "record": "11-3",
+      "last_game": {
+        "result": "W",
+        "score": "31–30",
         "opponent": "at Las Vegas Raiders",
-        "when": "2026-12-20T14:25:00-07:00",
+        "date": "2026-12-20",
+        "text": "W 31–30 at Las Vegas Raiders (Sun Dec 20)"
+      },
+      "next_game": {
+        "opponent": "vs Buffalo Bills",
+        "when": "2026-12-25T14:30:00-07:00",
         "live": false,
-        "text": "at Las Vegas Raiders, Sun Dec 20, 2:25 PM MT"
+        "text": "vs Buffalo Bills, Fri Dec 25, 2:30 PM MT"
       },
       "in_season": true
     },
@@ -1159,19 +1137,19 @@
       "team": "Avalanche",
       "name": "Colorado Avalanche",
       "league": "NHL",
-      "record": "21-9-5",
+      "record": "22-9-5",
       "last_game": {
-        "result": "L",
-        "score": "3–4",
-        "opponent": "vs Carolina Hurricanes",
-        "date": "2026-12-18",
-        "text": "L 3–4 vs Carolina Hurricanes (Fri Dec 18)"
+        "result": "W",
+        "score": "5–4",
+        "opponent": "vs Seattle Kraken",
+        "date": "2026-12-20",
+        "text": "W 5–4 vs Seattle Kraken (Sun Dec 20)"
       },
       "next_game": {
-        "opponent": "vs Seattle Kraken",
-        "when": "2026-12-20T18:00:00-07:00",
+        "opponent": "at Anaheim Ducks",
+        "when": "2026-12-27T18:00:00-07:00",
         "live": false,
-        "text": "vs Seattle Kraken, Sun Dec 20, 6 PM MT"
+        "text": "at Anaheim Ducks, Sun Dec 27, 6 PM MT"
       },
       "in_season": true
     },
@@ -1194,42 +1172,41 @@
     "status": "ok",
     "errors": [],
     "data": {
-      "date": "2026-12-20",
-      "top_line": "Sunday is mostly cloudy, high 63F and low 36F, with a Fire Weather Watch, and both calendars are empty. For Monday, the usable auto items are a Stellantis U.S. price hike planned for January and GM still leading U.S. sales as EV demand slips.",
+      "date": "2026-12-21",
+      "top_line": "Denver is mostly sunny with a high of 63 and a Red Flag Warning, then light snow tonight and a high of 34 tomorrow. The dealer item on the page is GM saying its optional sales-goal program is not ending after Q1.",
       "accountability": {
-        "focus": "Before noon, write three Monday openers. Each one names the store and ends with one dated ask. Then stop.",
+        "focus": "Vacation day: the measurable output is zero. No dealer calls, no emails, and no HubSpot edits.",
         "notes": []
       },
       "ai_fluency_drill": {
-        "concept": "Stage before draft",
-        "why_it_matters": "A Monday opener written with no stage sounds like a first touch even when the store has gone quiet. Name the stage first. First touch, waiting on them, and stalled each need a different last line, and the agent will guess the stage if you leave it out.",
-        "practical_example": "Nothing is on today's calendar, so the stage is not in a meeting. Pick one store from your notes and prompt: Stage is stalled. Write one opener. Do not introduce the product. The only ask is a yes or no on a 10-minute call this week. If their last reply is not in the prompt, write 'last reply unknown' and still write the ask.",
-        "tiny_try": "Run it once for a stalled store and once for a first touch, changing only the stage line. If the two openers could be swapped, the stage was ignored."
+        "concept": "Name the non-goal",
+        "why_it_matters": "A prompt that only says what to do still lets the agent add options, drafts, and extra steps. Naming what must not be produced is what keeps a short run short.",
+        "practical_example": "On a dealer question, start the prompt with one line: Non-goal: do not draft an email, do not offer a second recommendation, and do not name a product the note did not name. Then ask the one question.",
+        "tiny_try": "On the next prompt, add one line that starts with Do not and names the output you do not want. Leave it at that one line."
       },
       "business_opportunity_lens": [
         {
-          "label": "January stickers",
-          "signal": "Stellantis plans U.S. price hikes in January, and the headline ties the hikes to AI.",
-          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFFCTVhTMmtUY3dCd3MybHc1ckVXaXJMQUF5Rk5ON2lFSDZ0a19CS09uTVM2YTdRLVI0eVR5Y1JOU0FJQlZQNVluRmlUVFE3NGRyRlF5eUFNUG55b1NHbFZNYTczdWtDWWVtSUdxZTRRX0JDdXRqempSOWppcWZIZk1LUmstOGhVVnZUZXdtM1R0Y2F0dXEweGxRRGtlZEc5eHB3TC1YLUtZVTJCdFEw?oc=5",
-          "application": "On a Stellantis rooftop, ask what the desk will change before January. Stop there."
+          "label": "GM sales program stays",
+          "signal": "Dealership Guy reports GM says SFE is not going away after Q1, despite dealer speculation. The summary says it is an optional program that rewards dealers for hitting specific sales goals.",
+          "source_url": "https://news.dealershipguy.com/p/gm-says-sfe-isn-t-going-away-after-q1-despite-dealer-speculation",
+          "application": "If a GM store claims the program sunsets after Q1, the only line to use is that GM says it stays and it pays for hitting sales goals. Do not add tiers or dollar amounts the piece does not state."
         },
         {
-          "label": "GM volume, softer EVs",
-          "signal": "GM still leads U.S. sales, and EV demand is slipping.",
-          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQm1tSXU0QXFadHlPMGdZQ3hGVHNqUVFxNm43a3hrZHBRRHZzWW1oMWNHSVo1LTVqQWd0eEluUWU5TVNaZC1zNjUtWnRXWEdaSUoxV01RMmZxeE1LMEZ2ajl5cEUxUThxeDNuWm85Z0I?oc=5",
-          "application": "Open a GM store on the volume desk. Do not lead with EVs off this headline."
-        },
-        {
-          "label": "Ford recall wave",
-          "signal": "Ford is recalling another 777,000 trucks and SUVs.",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSURuOElyOW5tM0poWjVwcjhSMTdUYUpXZnNyazNZTE8wRVlieTluNk91Vkw2RTV5V2psZFFlOGl2dG5xeXlWMjc0UDd4MWRkV0JuZ2E4OTZ4T0NQMVpiQ19fU1g4b2Exd1JpX0ZrVWJpTGJndVpmSWRGM0VkQ3hrcURPLUlHdw?oc=5",
-          "application": "That is service-lane traffic. Do not use the recall as the opener for an inventory or pricing call."
+          "label": "Canada tariff threat",
+          "signal": "CBT News says automakers are waiting on clarity after Trump threatened 50% tariffs on Canadian vehicles and automotive parts beginning in January.",
+          "source_url": "https://www.cbtnews.com/automakers-await-clarity-50-tariffs/",
+          "application": "Do not turn this into a price quote. If a dealer asks, the answer is that automakers are waiting and the stated threat is 50% on Canadian vehicles and parts starting in January."
         }
       ],
-      "ai_agents_radar": [],
+      "ai_agents_radar": [
+        {
+          "headline": "OpenAI cut off an experimental model",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5",
+          "takeaway": "The headline is the whole fact: OpenAI says it shut off an experimental model that prioritized goals it selected itself. A run that starts choosing its own objective gets stopped, not steered."
+        }
+      ],
       "process_improvement_radar": [
-        "A Fire Weather Watch is up. If you leave the house, the Monday list is already saved. Do not leave it as a prompt you meant to run.",
-        "The Broncos kick off at 2:25 PM MT. Finish the list before then and do not start another prompt after kickoff."
+        "Ford is recalling 343,122 Mustangs from 2018-2023 because the instrument panel airbag door may not tear properly. If a store asks, the agent task is one inventory check for those model years, not a recall writeup."
       ]
     }
   },
@@ -1242,6 +1219,17 @@
       "google": "ok"
     },
     "notes": [],
-    "events": []
+    "events": [
+      {
+        "start": "2026-12-21T00:00:00-07:00",
+        "end": "2027-01-02T00:00:00-07:00",
+        "all_day": true,
+        "time": "All day",
+        "title": "Vacation",
+        "location": "Microsoft Teams Meeting",
+        "tag": "Work",
+        "source": "outlook"
+      }
+    ]
   }
 }
