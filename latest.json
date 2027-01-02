@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generated_at": "2027-01-01T08:12:03.372307-07:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T08:11:47.825655-07:00",
+  "date": "2027-01-02",
   "news_window_hours": 24,
   "component_status": {
     "weather": {
@@ -29,56 +29,10 @@
       "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 71,
-      "with_summary": 1,
+      "candidate_count": 86,
+      "with_summary": 2,
       "sources_used": [
-        "BVM Sports",
-        "ESPN",
-        "Sports Illustrated"
-      ],
-      "sources": [
-        {
-          "name": "ESPN",
-          "url_host": "site.api.espn.com",
-          "status": "ok",
-          "raw_count": 25,
-          "candidate_count": 1,
-          "dropped": {
-            "not-relevant": 6,
-            "outside-window": 18
-          }
-        },
-        {
-          "name": "Bing News",
-          "url_host": "www.bing.com",
-          "status": "ok",
-          "raw_count": 12,
-          "candidate_count": 0,
-          "dropped": {
-            "not-relevant": 1,
-            "outside-window": 11
-          }
-        },
-        {
-          "name": "Google News",
-          "url_host": "news.google.com",
-          "status": "ok",
-          "raw_count": 100,
-          "candidate_count": 70,
-          "dropped": {
-            "not-relevant": 30
-          }
-        }
-      ]
-    },
-    "sports.nuggets": {
-      "label": "Denver Sports / Nuggets",
-      "status": "ok",
-      "count": 3,
-      "target_count": 3,
-      "candidate_count": 72,
-      "with_summary": 3,
-      "sources_used": [
+        "Broncos Wire",
         "ESPN",
         "Yahoo Sports"
       ],
@@ -88,10 +42,10 @@
           "url_host": "site.api.espn.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 2,
+          "candidate_count": 1,
           "dropped": {
             "not-relevant": 1,
-            "outside-window": 22
+            "outside-window": 23
           }
         },
         {
@@ -99,9 +53,9 @@
           "url_host": "www.bing.com",
           "status": "ok",
           "raw_count": 12,
-          "candidate_count": 2,
+          "candidate_count": 1,
           "dropped": {
-            "outside-window": 10
+            "outside-window": 11
           }
         },
         {
@@ -109,23 +63,24 @@
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 68,
+          "candidate_count": 84,
           "dropped": {
-            "not-relevant": 32
+            "not-relevant": 16
           }
         }
       ]
     },
-    "sports.avalanche": {
-      "label": "Denver Sports / Avalanche",
+    "sports.nuggets": {
+      "label": "Denver Sports / Nuggets",
       "status": "ok",
       "count": 3,
       "target_count": 3,
-      "candidate_count": 42,
-      "with_summary": 3,
+      "candidate_count": 60,
+      "with_summary": 2,
       "sources_used": [
-        "CBS News",
-        "ESPN"
+        "Covers.com",
+        "ESPN",
+        "Yahoo Sports"
       ],
       "sources": [
         {
@@ -133,18 +88,17 @@
           "url_host": "site.api.espn.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 2,
+          "candidate_count": 1,
           "dropped": {
-            "not-relevant": 4,
-            "outside-window": 19
+            "outside-window": 24
           }
         },
         {
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 10,
-          "candidate_count": 2,
+          "raw_count": 11,
+          "candidate_count": 3,
           "dropped": {
             "outside-window": 8
           }
@@ -154,9 +108,56 @@
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 38,
+          "candidate_count": 56,
           "dropped": {
-            "not-relevant": 62
+            "not-relevant": 44
+          }
+        }
+      ]
+    },
+    "sports.avalanche": {
+      "label": "Denver Sports / Avalanche",
+      "status": "ok",
+      "count": 3,
+      "target_count": 3,
+      "candidate_count": 21,
+      "with_summary": 0,
+      "sources_used": [
+        "Bleacher Nation",
+        "Field Level Media",
+        "Inside The Rink"
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "url_host": "site.api.espn.com",
+          "status": "ok",
+          "raw_count": 25,
+          "candidate_count": 0,
+          "dropped": {
+            "not-relevant": 2,
+            "outside-window": 23
+          }
+        },
+        {
+          "name": "Bing News",
+          "url_host": "www.bing.com",
+          "status": "ok",
+          "raw_count": 11,
+          "candidate_count": 0,
+          "dropped": {
+            "outside-window": 10,
+            "not-relevant": 1
+          }
+        },
+        {
+          "name": "Google News",
+          "url_host": "news.google.com",
+          "status": "ok",
+          "raw_count": 86,
+          "candidate_count": 21,
+          "dropped": {
+            "not-relevant": 65
           }
         }
       ]
@@ -164,13 +165,14 @@
     "sports.rockies": {
       "label": "Denver Sports / Rockies",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "target_count": 3,
-      "candidate_count": 3,
+      "candidate_count": 5,
       "with_summary": 0,
       "sources_used": [
         "USA Today",
-        "懂球帝"
+        "Yahoo Sports",
+        "roundtable.io"
       ],
       "sources": [
         {
@@ -187,20 +189,20 @@
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 9,
+          "raw_count": 10,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 9
+            "outside-window": 10
           }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 50,
-          "candidate_count": 3,
+          "raw_count": 45,
+          "candidate_count": 5,
           "dropped": {
-            "not-relevant": 47
+            "not-relevant": 40
           }
         }
       ]
@@ -210,12 +212,12 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 148,
+      "candidate_count": 138,
       "with_summary": 5,
       "sources_used": [
         "ABC News",
         "CBS News",
-        "PBS NewsHour"
+        "NPR"
       ],
       "sources": [
         {
@@ -223,10 +225,10 @@
           "url_host": "www.cbsnews.com",
           "status": "ok",
           "raw_count": 30,
-          "candidate_count": 18,
+          "candidate_count": 8,
           "dropped": {
-            "not-relevant": 8,
-            "outside-window": 4
+            "not-relevant": 3,
+            "outside-window": 19
           }
         },
         {
@@ -234,9 +236,9 @@
           "url_host": "feeds.npr.org",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 4,
+          "candidate_count": 3,
           "dropped": {
-            "outside-window": 6
+            "outside-window": 7
           }
         },
         {
@@ -244,9 +246,9 @@
           "url_host": "abcnews.go.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 9,
+          "candidate_count": 7,
           "dropped": {
-            "outside-window": 16
+            "outside-window": 18
           }
         },
         {
@@ -254,10 +256,9 @@
           "url_host": "www.pbs.org",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 11,
+          "candidate_count": 14,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 8
+            "outside-window": 6
           }
         },
         {
@@ -265,16 +266,20 @@
           "url_host": "feeds.npr.org",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 6,
-          "dropped": {}
+          "candidate_count": 7,
+          "dropped": {
+            "outside-window": 2
+          }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
           "raw_count": 100,
-          "candidate_count": 100,
-          "dropped": {}
+          "candidate_count": 99,
+          "dropped": {
+            "not-relevant": 1
+          }
         }
       ]
     },
@@ -283,12 +288,11 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 87,
+      "candidate_count": 76,
       "with_summary": 5,
       "sources_used": [
+        "Al Jazeera",
         "BBC News",
-        "CBS News",
-        "PBS NewsHour",
         "WSJ"
       ],
       "sources": [
@@ -296,11 +300,11 @@
           "name": "BBC News",
           "url_host": "feeds.bbci.co.uk",
           "status": "ok",
-          "raw_count": 40,
-          "candidate_count": 12,
+          "raw_count": 42,
+          "candidate_count": 13,
           "dropped": {
-            "not-relevant": 7,
-            "outside-window": 21
+            "not-relevant": 5,
+            "outside-window": 24
           }
         },
         {
@@ -308,9 +312,10 @@
           "url_host": "feeds.content.dowjones.io",
           "status": "ok",
           "raw_count": 72,
-          "candidate_count": 16,
+          "candidate_count": 11,
           "dropped": {
-            "outside-window": 56
+            "outside-window": 60,
+            "not-relevant": 1
           }
         },
         {
@@ -318,19 +323,19 @@
           "url_host": "www.aljazeera.com",
           "status": "ok",
           "raw_count": 25,
-          "candidate_count": 14,
+          "candidate_count": 15,
           "dropped": {
-            "not-relevant": 11
+            "not-relevant": 10
           }
         },
         {
           "name": "DW",
           "url_host": "rss.dw.com",
           "status": "ok",
-          "raw_count": 11,
-          "candidate_count": 5,
+          "raw_count": 12,
+          "candidate_count": 4,
           "dropped": {
-            "outside-window": 6
+            "outside-window": 8
           }
         },
         {
@@ -338,10 +343,10 @@
           "url_host": "www.theguardian.com",
           "status": "ok",
           "raw_count": 45,
-          "candidate_count": 25,
+          "candidate_count": 19,
           "dropped": {
-            "outside-window": 16,
-            "not-relevant": 4
+            "outside-window": 23,
+            "not-relevant": 3
           }
         },
         {
@@ -349,10 +354,10 @@
           "url_host": "www.pbs.org",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 10,
+          "candidate_count": 9,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 9
+            "not-relevant": 4,
+            "outside-window": 7
           }
         },
         {
@@ -362,8 +367,8 @@
           "raw_count": 30,
           "candidate_count": 5,
           "dropped": {
-            "not-relevant": 4,
-            "outside-window": 21
+            "not-relevant": 3,
+            "outside-window": 22
           }
         }
       ]
@@ -371,15 +376,14 @@
     "auto_software": {
       "label": "Automotive SaaS / Dealer Software",
       "status": "ok",
-      "count": 5,
+      "count": 3,
       "target_count": 5,
-      "candidate_count": 12,
-      "with_summary": 3,
+      "candidate_count": 4,
+      "with_summary": 0,
       "sources_used": [
-        "01net",
-        "Ad Hoc News",
-        "Dealership Guy",
-        "Tom's Hardware"
+        "AD HOC NEWS",
+        "Pasquale Pillitteri",
+        "The Times of India"
       ],
       "sources": [
         {
@@ -389,8 +393,8 @@
           "raw_count": 10,
           "candidate_count": 0,
           "dropped": {
-            "not-relevant": 4,
-            "outside-window": 6
+            "not-relevant": 1,
+            "outside-window": 9
           }
         },
         {
@@ -408,10 +412,10 @@
           "url_host": "news.dealershipguy.com",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 3,
+          "candidate_count": 0,
           "dropped": {
-            "not-relevant": 3,
-            "outside-window": 14
+            "not-relevant": 1,
+            "outside-window": 19
           }
         },
         {
@@ -431,8 +435,7 @@
           "raw_count": 10,
           "candidate_count": 0,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 9
+            "outside-window": 10
           }
         },
         {
@@ -442,8 +445,8 @@
           "raw_count": 20,
           "candidate_count": 0,
           "dropped": {
-            "not-relevant": 17,
-            "outside-window": 3
+            "not-relevant": 2,
+            "outside-window": 18
           }
         },
         {
@@ -470,30 +473,30 @@
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 31,
-          "candidate_count": 6,
+          "raw_count": 19,
+          "candidate_count": 2,
           "dropped": {
-            "not-relevant": 24
+            "not-relevant": 17
           }
         },
         {
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 10,
+          "raw_count": 12,
           "candidate_count": 1,
           "dropped": {
-            "not-relevant": 7
+            "not-relevant": 10
           }
         },
         {
           "name": "Bing News",
           "url_host": "www.bing.com",
           "status": "ok",
-          "raw_count": 7,
+          "raw_count": 8,
           "candidate_count": 0,
           "dropped": {
-            "outside-window": 7
+            "outside-window": 8
           }
         },
         {
@@ -511,9 +514,9 @@
           "url_host": "www.bing.com",
           "status": "ok",
           "raw_count": 12,
-          "candidate_count": 1,
+          "candidate_count": 0,
           "dropped": {
-            "outside-window": 11
+            "outside-window": 12
           }
         },
         {
@@ -533,14 +536,14 @@
       "status": "ok",
       "count": 5,
       "target_count": 5,
-      "candidate_count": 82,
+      "candidate_count": 68,
       "with_summary": 3,
       "sources_used": [
+        "Autoblog",
         "CBT News",
+        "CNBC",
         "Dealership Guy",
-        "Simply Wall St",
-        "Stocktwits",
-        "Trendonomist"
+        "Stocktwits"
       ],
       "sources": [
         {
@@ -548,9 +551,9 @@
           "url_host": "www.wardsauto.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 1,
+          "candidate_count": 0,
           "dropped": {
-            "outside-window": 9
+            "outside-window": 10
           }
         },
         {
@@ -558,10 +561,9 @@
           "url_host": "www.cbtnews.com",
           "status": "ok",
           "raw_count": 10,
-          "candidate_count": 3,
+          "candidate_count": 1,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 6
+            "outside-window": 9
           }
         },
         {
@@ -579,10 +581,9 @@
           "url_host": "news.dealershipguy.com",
           "status": "ok",
           "raw_count": 20,
-          "candidate_count": 5,
+          "candidate_count": 1,
           "dropped": {
-            "not-relevant": 1,
-            "outside-window": 14
+            "outside-window": 19
           }
         },
         {
@@ -619,10 +620,10 @@
           "name": "Google News",
           "url_host": "news.google.com",
           "status": "ok",
-          "raw_count": 100,
-          "candidate_count": 70,
+          "raw_count": 99,
+          "candidate_count": 64,
           "dropped": {
-            "not-relevant": 30
+            "not-relevant": 35
           }
         },
         {
@@ -630,16 +631,16 @@
           "url_host": "www.bing.com",
           "status": "ok",
           "raw_count": 8,
-          "candidate_count": 2,
+          "candidate_count": 1,
           "dropped": {
-            "outside-window": 6
+            "outside-window": 7
           }
         }
       ]
     },
     "tldr": {
       "label": "TLDR AI",
-      "status": "ok",
+      "status": "empty",
       "source": "composio-gmail"
     },
     "tldr_crypto": {
@@ -647,63 +648,123 @@
       "status": "empty",
       "source": "composio-gmail"
     },
-    "calendar": "ok: 3 events"
+    "calendar": "ok: 0 events"
   },
   "failures": [],
   "counts": {
     "us_news": 5,
     "world_news": 5,
     "auto_industry": 5,
-    "auto_software": 5,
+    "auto_software": 3,
     "sports": {
       "Broncos": 3,
       "Nuggets": 3,
       "Avalanche": 3,
-      "Rockies": 2
+      "Rockies": 3
     },
-    "calendar": 3,
+    "calendar": 0,
     "with_summary": {
       "us_news": 5,
       "world_news": 5,
       "auto_industry": 3,
-      "auto_software": 3
+      "auto_software": 0
     },
     "open_loops": 0
   },
   "deduplication": {
-    "duplicate_count": 24,
+    "duplicate_count": 19,
     "dropped": [
       {
         "section": "sports.Nuggets",
-        "title": "Revenge! Jamal Murray Leads the Denver Nuggets Past Minnesota on New Year’s Eve",
+        "title": "Denver Nuggets Announce Injury Report vs. New York Knicks (Jan. 2)",
         "source": "Heavy",
         "duplicate_of": {
           "section": "sports.Nuggets",
-          "title": "Quotes From Jamal Murray’s Big Game as Denver Nuggets Exact Revenge vs. Timberwolves",
+          "title": "Denver Nuggets Must Do's Vs New York Knicks",
           "source": "Yahoo Sports"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
+        "section": "sports.Nuggets",
+        "title": "Denver Nuggets guard Kris Dunn suspended following altercation with Rudy Gobert",
+        "source": "Sports Now",
+        "duplicate_of": {
+          "section": "sports.Nuggets",
+          "title": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
+          "source": "ESPN"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "sports.Nuggets",
+        "title": "Denver Nuggets vs New York Knicks on 02 Jan, 22:00 in USA NBA",
+        "source": "Football.com",
+        "duplicate_of": {
+          "section": "sports.Nuggets",
+          "title": "Denver Nuggets Must Do's Vs New York Knicks",
+          "source": "Yahoo Sports"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "sports.Nuggets",
+        "title": "Kris Dunn's suspension will be costly for Nuggets against Knicks",
+        "source": "Nugg Love",
+        "duplicate_of": {
+          "section": "sports.Nuggets",
+          "title": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
+          "source": "ESPN"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
         "section": "sports.Avalanche",
-        "title": "Colorado Avalanche fall late to Utah Mammoth in Salt Lake City Winter Classic",
-        "source": "CBS News",
+        "title": "Colorado Avalanche vs. Vegas Golden Knights",
+        "source": "ESPN",
         "duplicate_of": {
           "section": "sports.Avalanche",
-          "title": "Colorado Avalanche fall to Utah Mammoth in final minute of regulation at Winter Classic",
-          "source": "CBS News"
+          "title": "Avalanche Golden Knights Series: Is Colorado Better Now?",
+          "source": "Inside The Rink"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "sports.Avalanche",
+        "title": "Colorado Avalanche @ Vegas Golden Knights: Live game updates, stats, play-by-play",
+        "source": "Yahoo Sports",
+        "duplicate_of": {
+          "section": "sports.Avalanche",
+          "title": "Avalanche Golden Knights Series: Is Colorado Better Now?",
+          "source": "Inside The Rink"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
         "section": "sports.Rockies",
-        "title": "2026 Was A Year Of Change For The Colorado Rockies",
-        "source": "WUSA9",
+        "title": "Philadelphia Phillies at Colorado Rockies - MLB Box Score - Aug 10, 2027",
+        "source": "USA Today",
         "duplicate_of": {
           "section": "sports.Rockies",
-          "title": "Houston Astros at Colorado Rockies - MLB Game Summary - Apr 07, 2026",
+          "title": "Colorado Rockies at Texas Rangers - MLB Box Score - Jun 16, 2027",
+          "source": "USA Today"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "sports.Rockies",
+        "title": "Which Rockies Prospect Will Be the First to Reach MLB in 2027?",
+        "source": "Yahoo Sports",
+        "duplicate_of": {
+          "section": "sports.Rockies",
+          "title": "Colorado Rockies at Texas Rangers - MLB Box Score - Jun 16, 2027",
           "source": "USA Today"
         },
         "reason": "same-story-cluster",
@@ -711,35 +772,11 @@
       },
       {
         "section": "us_news",
-        "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+        "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
         "source": "NPR",
         "duplicate_of": {
           "section": "us_news",
-          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-          "source": "ABC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "California high court rejects Newsom's request on death row commutations",
-        "source": "CBS News",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-          "source": "ABC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
-        "source": "Reuters",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+          "title": "Storm batters California with flash floods, tornadoes and a blizzard",
           "source": "CBS News"
         },
         "reason": "same-story-cluster",
@@ -747,131 +784,95 @@
       },
       {
         "section": "us_news",
-        "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
-        "source": "AP News",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
-          "source": "CBS News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "us_news",
-        "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-        "source": "AP News",
-        "duplicate_of": {
-          "section": "us_news",
-          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-          "source": "ABC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-        "source": "The Guardian",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "source": "BBC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Trump Raises Tariffs on Canadian Autos to 35%",
-        "source": "WSJ",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "source": "BBC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-        "source": "BBC News",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-          "source": "PBS NewsHour"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-        "source": "Al Jazeera",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "source": "BBC News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Ukraine reports six civilians killed during new year truce with Russia",
-        "source": "Al Jazeera",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-          "source": "CBS News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-        "source": "The Guardian",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-          "source": "CBS News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Israeli strikes in Gaza kill at least 14",
-        "source": "The Guardian",
-        "duplicate_of": {
-          "section": "world_news",
-          "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-          "source": "PBS NewsHour"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "world_news",
-        "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+        "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
         "source": "PBS NewsHour",
         "duplicate_of": {
           "section": "us_news",
-          "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-          "source": "PBS NewsHour"
+          "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+          "source": "CBS News"
         },
-        "reason": "url",
-        "score": 1.0
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "us_news",
+        "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+        "source": "AP News",
+        "duplicate_of": {
+          "section": "us_news",
+          "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+          "source": "CBS News"
+        },
+        "reason": "same-story-cluster",
+        "score": null
       },
       {
         "section": "world_news",
-        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "title": "Live updates: U.S., Israel launch new strikes against Iran",
+        "source": "PBS NewsHour",
+        "duplicate_of": {
+          "section": "world_news",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC News"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "world_news",
+        "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+        "source": "PBS NewsHour",
+        "duplicate_of": {
+          "section": "world_news",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC News"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "world_news",
+        "title": "As US, Israel resume strikes on Iran, what happens next?",
+        "source": "Al Jazeera",
+        "duplicate_of": {
+          "section": "world_news",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC News"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "world_news",
+        "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
         "source": "The Guardian",
         "duplicate_of": {
           "section": "world_news",
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC News"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "world_news",
+        "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+        "source": "The Guardian",
+        "duplicate_of": {
+          "section": "world_news",
+          "title": "U.S. and Israel Launch Airstrikes Against Iran",
+          "source": "WSJ"
+        },
+        "reason": "same-story-cluster",
+        "score": null
+      },
+      {
+        "section": "world_news",
+        "title": "Cuba says drones at military site bombed by U.S. were defensive",
+        "source": "CBS News",
+        "duplicate_of": {
+          "section": "world_news",
+          "title": "Cuba says drones targeted in US strikes were for defensive use",
           "source": "BBC News"
         },
         "reason": "same-story-cluster",
@@ -879,133 +880,67 @@
       },
       {
         "section": "auto_software",
-        "title": "Brookfield stock: CDK completes recapitalization with sponsor support",
-        "source": "AD HOC NEWS",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "Brookfield stock: CDK completes recapitalization with sponsor support",
-          "source": "Ad Hoc News"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "auto_software",
-        "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue - dealers fight back with bot-detection…",
+        "title": "AI Agents Are Negotiating Car Prices Now. Dealers Are Building Bots to Catch Them.",
         "source": "Yahoo Autos",
         "duplicate_of": {
           "section": "auto_software",
-          "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue - dealers fight back with bot-detection…",
-          "source": "Tom's Hardware"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "auto_software",
-        "title": "AI Agents Negotiate Car Prices With Dealerships",
-        "source": "KarloBag.eu",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue - dealers fight back with bot-detection…",
-          "source": "Tom's Hardware"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "auto_software",
-        "title": "Single-point dealer’s homegrown AI adds $1,900 in front-end gross per car + Car shoppers’ searches fall short on price",
-        "source": "Dealership Guy",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "Single-point dealer’s homegrown AI adds $1,900 in front-end gross per car",
-          "source": "Dealership Guy"
-        },
-        "reason": "same-story-cluster",
-        "score": null
-      },
-      {
-        "section": "auto_software",
-        "title": "Single-point dealer’s homegrown AI adds $1,900 in front-end gross per car",
-        "source": "Car Dealership Guy News",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "Single-point dealer’s homegrown AI adds $1,900 in front-end gross per car",
-          "source": "Dealership Guy"
+          "title": "AI car buying agents arrive to haggle with dealers",
+          "source": "Pasquale Pillitteri"
         },
         "reason": "same-story-cluster",
         "score": null
       },
       {
         "section": "auto_industry",
-        "title": "Trump hikes Canada auto tariffs to 35%",
-        "source": "CNBC",
+        "title": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford?",
+        "source": "TIKR.com",
         "duplicate_of": {
-          "section": "us_news",
-          "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-          "source": "PBS NewsHour"
+          "section": "auto_industry",
+          "title": "Trump Raises Canadian Auto Tariffs to 35%, Raising SUV Prices at Risk",
+          "source": "Autoblog"
         },
-        "reason": "near-title-stemmed",
-        "score": 0.75
-      },
-      {
-        "section": "auto_industry",
-        "title": "Single-point dealer’s homegrown AI adds $1,900 in front-end gross per car + Car shoppers’ searches fall short on price",
-        "source": "Dealership Guy",
-        "duplicate_of": {
-          "section": "auto_software",
-          "title": "Single-point dealer’s homegrown AI adds $1,900 in front-end gross per car",
-          "source": "Dealership Guy"
-        },
-        "reason": "near-title",
-        "score": 0.9
+        "reason": "same-story-cluster",
+        "score": null
       }
     ]
   },
   "curation": {
-    "trimmed_count": 462,
+    "trimmed_count": 409,
     "trimmed": [
       {
         "section": "sports.Broncos",
         "target_count": 3,
-        "trimmed_count": 68,
+        "trimmed_count": 83,
         "source_capped": 0
       },
       {
         "section": "sports.Nuggets",
         "target_count": 3,
-        "trimmed_count": 68,
+        "trimmed_count": 53,
         "source_capped": 0
       },
       {
         "section": "sports.Avalanche",
         "target_count": 3,
-        "trimmed_count": 38,
+        "trimmed_count": 16,
         "source_capped": 0
       },
       {
         "section": "us_news",
         "target_count": 5,
-        "trimmed_count": 138,
+        "trimmed_count": 130,
         "source_capped": 0
       },
       {
         "section": "world_news",
         "target_count": 5,
-        "trimmed_count": 73,
+        "trimmed_count": 65,
         "source_capped": 1
-      },
-      {
-        "section": "auto_software",
-        "target_count": 5,
-        "trimmed_count": 2,
-        "source_capped": 0
       },
       {
         "section": "auto_industry",
         "target_count": 5,
-        "trimmed_count": 75,
+        "trimmed_count": 62,
         "source_capped": 0
       }
     ],
@@ -1016,291 +951,278 @@
     "sports": {
       "Broncos": [
         {
-          "title": "Broncos, Patriots meet in AFC championship game rematch with playoff positioning still up in the air",
-          "link": "http://www.espn.com/nfl/preview?gameId=401873157",
+          "title": "Can the Broncos get to DeVito in Week 17?",
+          "link": "https://www.espn.com/video/clip/_/id/50941060/can-broncos-get-devito-week-17",
           "source": "ESPN",
-          "published": "2026-12-31T12:00:34-07:00",
-          "summary": "— The Denver Broncos ' visit to the New England Patriots on Sunday was always going to have meaning since it's a rematch of last season’s AFC..."
+          "published": "2027-01-01T16:03:37-07:00",
+          "summary": "Jeff Legwold discusses how the Broncos must pressure Tommy DeVito in Week 17."
         },
         {
-          "title": "6 Broncos Who May Have Deserved Better From Pro Bowl Voters",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDZ3TVhxNUg5TzE5LTgzbURpRlVXajNicFlOS2FSSWdxOW1LREhnR2o1djJ2NW5wWXBDakJVZEVLVHNRcy1TWEpXSGFzS2NuU2cyQnpsdWR5d08zRVRVVnlmOVcxclI4RC1sRzRuRXctWlZhWnNOWUFzeTZhTkxObjhyX2VRS1dCS3pvNFFYc2NFY2k1NmF5eFlXTQ?oc=5",
-          "source": "Sports Illustrated",
-          "published": "2027-01-01T07:00:03-07:00",
-          "summary": ""
+          "title": "Aqib Talib says whether the Denver Broncos can win the 2027 Super Bowl",
+          "link": "https://sports.yahoo.com/nfl/articles/aqib-talib-says-whether-denver-124200398.html",
+          "source": "Yahoo Sports",
+          "published": "2027-01-01T21:42:00-07:00",
+          "summary": "Former Denver Broncos player Aqib Talib has been asked whether he thinks the Denver Broncos are capable of winning the Super Bowl this year. Talib spent three years with the Broncos and during that ..."
         },
         {
-          "title": "Broncos’ Playoff Push: Can Denver Bounce Back vs. Patriots? - Building the Broncos",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckU2NDF5ZjVzQjVIbld4TjdWYmh3NTcxT3RMN09HdlVsdl9ReHBybGd2SkRLS2tiWldwRkZ3UlZKVUJaOEhyWEI3RTlZSEpPTHBxdlhsY05BNG1lYklfUmNVczQtcVJITFc5N1dzeVZqOGI2VjlaVmZYQXItbnpOZzdQMVZ2N3RRT25DcHVYNlZfYmlSRC1hSHRYWDlHWDlRWjZwdzJXUWdWRG5xT3JV?oc=5",
-          "source": "BVM Sports",
-          "published": "2027-01-01T06:54:16-07:00",
+          "title": "Broncos vs. Patriots: 5 things to know about New England’s squad",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjJlQU9qVGgzNWx0VmdQb1dZOElhRTgzN3Jxb3Z1SG94bE5GQzVaVmQ5T1EtV2F3U1R2MFlYYkExRzVnNU9MVXk5TkNQWU5kLXY1VzN0TDcxandZT0JoR2F6ZVBGa2FpRVBZbmpYRWJZLWZ5OElmUFNlTy14M2taY1lIZ29rdnRFTlo2X1hDM2VySVJPNHpPdktvMUlwQ0dPNktIZzJWQTJmXzdxVmNnRU91bHBSSl9xdnRqYmRhUGFnT3pm?oc=5",
+          "source": "Broncos Wire",
+          "published": "2027-01-02T08:00:00-07:00",
           "summary": ""
         }
       ],
       "Nuggets": [
         {
-          "title": "Murray scores 32 points, Nuggets pull away in second half to beat Timberwolves 123-114",
-          "link": "http://www.espn.com/nba/recap?gameId=401910230",
+          "title": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
+          "link": "https://www.espn.com/nba/story/_/id/50942409/nuggets-kris-dunn-suspended-1-game-nba",
           "source": "ESPN",
-          "published": "2026-12-31T17:10:36-07:00",
-          "summary": "— Jamal Murray scored 32 points, Cam Johnson added a season-high 27 and the Denver Nuggets pulled away in the second half to beat the Minnesota Timberwolves 123-114 on Thursday."
+          "published": "2027-01-01T19:48:50-07:00",
+          "summary": "The NBA on Friday suspended Nuggets guard Kris Dunn for one game without pay for what it said was \"forcibly shoving\" Wolves center Rudy Gobert in the face."
         },
         {
-          "title": "Quotes From Jamal Murray’s Big Game as Denver Nuggets Exact Revenge vs. Timberwolves",
-          "link": "https://sports.yahoo.com/nba/articles/quotes-jamal-murray-big-game-061723784.html",
+          "title": "Denver Nuggets Must Do's Vs New York Knicks",
+          "link": "https://sports.yahoo.com/nba/articles/denver-nuggets-must-dos-vs-123640732.html",
           "source": "Yahoo Sports",
-          "published": "2026-12-31T15:17:00-07:00",
-          "summary": "Post game quotes and highlights following Jamal Murray's big performance in Denver's revenge win vs. Minnesota. The post Quotes From Jamal Murray’s Big Game as Denver Nuggets Exact Revenge vs."
+          "published": "2027-01-01T21:36:00-07:00",
+          "summary": "There are some Denver Nuggets must dos against the New York Knicks in their next game. Given the history and the players unable to play, they have a lot to prove. Here are my two biggest things."
         },
         {
-          "title": "Jokic and Denver take on the Knicks in non-conference play",
-          "link": "http://www.espn.com/nba/preview?gameId=401910242",
-          "source": "ESPN",
-          "published": "2027-01-01T00:04:32-07:00",
-          "summary": "New York Knicks (17-17, seventh in the Eastern Conference) vs. Denver Nuggets (19-13, seventh in the Western Conference)"
+          "title": "Knicks vs Nuggets Game Overview, Stats, Injuries, Records - NBA Game on January 02, 2027",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QTHh5b3J6UFpkSjlTTFVhSTZ2WmJ0TWJPZElPZG9uUVZFWTlabDE5ZlY2Wjd3b3dmZTlHd2k1R2FxZzkxc2FnSWg4UEt4WnlpVDhWckxpVVZRc2EtVXBldUpvU0ROZ0VsUGc?oc=5",
+          "source": "Covers.com",
+          "published": "2027-01-02T07:56:40-07:00",
+          "summary": ""
         }
       ],
       "Avalanche": [
         {
-          "title": "Trocheck breaks late tie, Mammoth beat Avs 2-1 in Winter Classic",
-          "link": "http://www.espn.com/nhl/recap?gameId=401891812",
-          "source": "ESPN",
-          "published": "2026-12-31T19:28:34-07:00",
-          "summary": "— Vincent Trocheck broke a tie with 44 seconds left and the Utah Mammoth beat the Colorado Avalanche 2-1 on Thursday night in the 18th NHL Winter Classic."
+          "title": "Avalanche Golden Knights Series: Is Colorado Better Now?",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBobkp1ZWpqSlNBREdNc1U2ZHVvYU1KeFdjQ3Z4cmhvM0IxaFp5d2xYTW5PNXlKZkp5Z0szQXpZZGY4SUs4bW9YLTJDdzd1bEg1ZFRUd0tQdnZ2a3JPREF2M0lmNVQ5UjlNVEE?oc=5",
+          "source": "Inside The Rink",
+          "published": "2027-01-02T07:04:01-07:00",
+          "summary": ""
         },
         {
-          "title": "Colorado Avalanche fall to Utah Mammoth in final minute of regulation at Winter Classic",
-          "link": "https://www.msn.com/en-us/sports/ice_hockey/colorado-avalanche-fall-to-utah-mammoth-in-final-minute-of-regulation-at-winter-classic/ar-AA2kItfd",
-          "source": "CBS News",
-          "published": "2026-12-31T13:46:22-07:00",
-          "summary": "The Colorado Avalanche fell behind 2-1 in the final minute of regulation play in a loss to the Utah Mammoth at the Winter Classic."
+          "title": "Will Jack Eichel Score a Goal vs. the Colorado Avalanche on January 2?",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZEoyWkJ2bFI2QXlfOWY1a2RjcnpwT0hVSHlqTFRuUE1KelcxeDRuTmx1cmRVdHNFWGZyUFBmcnlnVloyaVc4bFVlVHVLTTJ2WTBzWG1GUmdWVGV5YUtQN0U2VWNOTzhTekM0ZnpWRGZKZmxtWUN3TkVUN0NQQ0FRYmlDRF9MdzZ5Um9Bdk1teV8wOUFUcVlQMmV0YS1YWmNRWXFXZ3Zwam9tejU3azcyY1o2aTV1bUYt?oc=5",
+          "source": "Bleacher Nation",
+          "published": "2027-01-02T04:13:42-07:00",
+          "summary": ""
         },
         {
-          "title": "Avalanche visit the Golden Knights, look to end road losing streak",
-          "link": "http://www.espn.com/nhl/preview?gameId=401893059",
-          "source": "ESPN",
-          "published": "2027-01-01T02:11:32-07:00",
-          "summary": "Colorado Avalanche (23-11-5, in the Central Division) vs. Vegas Golden Knights (21-10-11, in the Pacific Division)"
+          "title": "NHL roundup: Mammoth win Winter Classic debut against Avalanche",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdE1HUGFNaklfdi1TUTcyejNoOHpET2R3M2tmRHowbGx3NFhVcVl3MmhLWmplRnhHQ2pwNlFDMy0yRlVFSUdfdnNVS2I0MVBWc19URkJ0MjRLUENxejhKUXBCdU9DeHBxLXBBZUFIeXVXYWxaS3VZRlYzdkczdzJSdW9nWjFFMmZvZVJONDZkdmtaS3V2cWpXdlVCSDY?oc=5",
+          "source": "Field Level Media",
+          "published": "2027-01-02T00:10:04-07:00",
+          "summary": ""
         }
       ],
       "Rockies": [
         {
-          "title": "Houston Astros at Colorado Rockies - MLB Game Summary - Apr 07, 2026",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVjdfTE9zeGlDeEh5LWxmY1RDVng1eUF4ZnBVc3hwaC1qLVNwWGZYRmtmWmtZcmxZMUViQ2lxVTYtZHpPWThfRWVGTFBxbjIzcHF6cm92X05US0JrTFV5Yjl1MTJ5aWR1WnBiY3BhTl96S1FTeVNTTWpSOU93bnR0Q1hHZFdZM0RjdjhYVGJRRGZXYUw1VlhvT214Tm42Q3JQWXctYnVQZXJ2V2RfWGwtRFVTc1drV1ZUQTFYRW45RGltYlNoY0k1V0FLck1pVFdTbUo1Z1d2ekVZMWFmUTl5UUxvQlJORnN5U0RpQXZxYw?oc=5",
+          "title": "Colorado Rockies at Texas Rangers - MLB Box Score - Jun 16, 2027",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pOWZtM0RVdE04U1RXZXVqNkpqMTVsendVS0ZBclZJZFRHemRKb1YtOUJYWUpHQ19iT2lHcS1fb2QwNnpZcVd4dFR3WnZxeUlZdko5MmFlajJGNzhKTnRDbHBldURPaGxVR1E?oc=5",
           "source": "USA Today",
-          "published": "2026-12-31T11:35:50-07:00",
+          "published": "2027-01-01T17:47:41-07:00",
           "summary": ""
         },
         {
-          "title": "Cleveland Guardians vs Colorado Rockies Head-to-Head Record, Stats & Win Probability (2026 MLB) - 懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ydzE2NVVfbEp4aEJpMGV0a1JlNUZ0UjRoRjFYcHNBZVVsV0gtWUNIem13c1ZTOElPWjFseTJFSnNlQTFtMm9sd09DbEJ4bmpaQVktVWpLV2U?oc=5",
-          "source": "懂球帝",
-          "published": "2026-12-31T11:31:41-07:00",
+          "title": "ESPN MLB Insider Predicts Rockies' Pitching Will Improve in 2027",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZXBXMTh6U2xxTFpESzBnYWNlZFppeHU3RnVMalBqc0ZzaEdsMVlhdE82Znk0dDNxR1dneEpoNzZBaEtzWVNXaTBTYl91Q3Q0ZElrcHlidG9XclFHWmlRQXRXZGJHVDlDanJoQjRUM1R1bW5ZQ3Q1eTZJam9ONzc2MGtRcTVjZmRNTUhrZl9naUJqTzlHWl8yTVNYLThleWZlN2RVbU5raWZITGtvdWc?oc=5",
+          "source": "roundtable.io",
+          "published": "2027-01-01T14:09:45-07:00",
+          "summary": ""
+        },
+        {
+          "title": "Rockies Enter 2027 Waiting for MLB Lockout to End",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUVJFVmhSRjdVT29OT3hVWU5haHBGZHRiaU5rWmhsd01aaU4zdmc2dE1VcC1aNTA2Y1BBU2tPdktMU3dUX2tlY1RrVHJscXltamtFaFVwSUJkdTFHZkJTTXJBczE1bXZ3SHdLY0RtOHJKTVE1dGR4QVNwWUhJZFpBSy0tUVlBeW54c19v?oc=5",
+          "source": "Yahoo Sports",
+          "published": "2027-01-01T10:01:36-07:00",
           "summary": ""
         }
       ]
     },
     "us_news": [
       {
-        "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-        "link": "https://abcnews.com/US/wireStory/california-high-court-rejects-governors-request-commute-hundreds-139294286",
-        "source": "ABC News",
-        "published": "2026-12-31T22:50:50-07:00",
-        "summary": "The California Supreme Court has rejected Gov. Gavin Newsom’s request to commute hundreds of prisoners’ death sentences to life in prison without the possibility of parole…"
-      },
-      {
-        "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
-        "link": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
-        "source": "PBS NewsHour",
-        "published": "2026-12-31T10:55:31-07:00",
-        "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with systems that help pilots locate nearby aircraft, with one exception."
-      },
-      {
-        "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
-        "link": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+        "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+        "link": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
         "source": "CBS News",
-        "published": "2026-12-31T16:36:45-07:00",
-        "summary": "Lee Zeldin, like Mike Waltz, is an Army veteran, lawyer and former congressman who is known for his snappy defenses of President Trump."
+        "published": "2027-01-02T08:10:04-07:00",
+        "summary": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game."
       },
       {
-        "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-        "link": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
-        "source": "PBS NewsHour",
-        "published": "2027-01-01T07:23:29-07:00",
-        "summary": "President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States' largest export markets."
+        "title": "Man charged in NYC truck explosion that injured 8, sources say",
+        "link": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+        "source": "CBS News",
+        "published": "2027-01-01T18:57:33-07:00",
+        "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show."
       },
       {
-        "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
-        "link": "https://abcnews.com/US/wireStory/new-year-starts-california-drenching-rains-blizzard-conditions-139296188",
+        "title": "'Making a Murderer' subject gets life prison sentence commuted",
+        "link": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507",
         "source": "ABC News",
-        "published": "2027-01-01T07:10:30-07:00",
-        "summary": "Another powerful winter storm battered California on New Year’s Day, with downpours that flooded streets and caused mudslides across southern areas…"
+        "published": "2027-01-01T13:50:30-07:00",
+        "summary": "He was convicted of rape and murder as a teenager."
+      },
+      {
+        "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+        "source": "NPR",
+        "published": "2027-01-01T18:13:46-07:00",
+        "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off."
+      },
+      {
+        "title": "The U.S. and Israel have launched new strikes against Iran",
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+        "source": "NPR",
+        "published": "2027-01-01T16:48:46-07:00",
+        "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response."
       }
     ],
     "world_news": [
       {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-31T21:10:27-07:00",
-        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+        "published": "2027-01-02T07:05:09-07:00",
+        "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
       },
       {
-        "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-        "link": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
-        "source": "PBS NewsHour",
-        "published": "2027-01-01T08:07:11-07:00",
-        "summary": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said…"
-      },
-      {
-        "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-        "link": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
-        "source": "CBS News",
-        "published": "2027-01-01T05:26:21-07:00",
-        "summary": "Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times."
-      },
-      {
-        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-31T23:13:43-07:00",
-        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
-      },
-      {
-        "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
-        "link": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews",
+        "title": "U.S. and Israel Launch Airstrikes Against Iran",
+        "link": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
         "source": "WSJ",
-        "published": "2026-12-31T20:00:00-07:00",
-        "summary": "Five years in, the country’s property slump has left deep scars on the economy."
+        "published": "2027-01-01T16:17:00-07:00",
+        "summary": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site."
+      },
+      {
+        "title": "Cuba says drones targeted in US strikes were for defensive use",
+        "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published": "2027-01-01T11:18:02-07:00",
+        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+      },
+      {
+        "title": "How Trump calculated it was time to launch strikes against Iran again",
+        "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2027-01-02T06:10:36-07:00",
+        "summary": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House."
+      },
+      {
+        "title": "U.S.-Israeli Strikes on Iran Trigger Mideast-Wide Retaliation",
+        "link": "https://www.wsj.com/world/u-s-israeli-strikes-on-iran-trigger-mideast-wide-retaliation-01440435?mod=rss_worldnews",
+        "source": "WSJ",
+        "published": "2027-01-02T05:02:00-07:00",
+        "summary": "Plus, the U.S. prepares for a possible second round of strikes on Cuba, and a JetBlue plane skids to a stop on its nose in Fort Lauderdale."
       }
     ],
     "auto_software": [
       {
-        "title": "Brookfield stock: CDK completes recapitalization with sponsor support",
-        "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/brookfield-stock-cdk-completes-recapitalization-with-sponsor-support/70716519",
-        "source": "Ad Hoc News",
-        "published": "2026-12-31T21:44:00-07:00",
-        "summary": "Brookfield supported CDK's recapitalization completed on December 31, according to CDK Global. The transaction involved a significant majority of CDK's lenders and Brookfield as the automotive ..."
-      },
-      {
-        "title": "CDK Substantially Completes Capital Structure Solution with Broad Lender Support",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZS1Hdk5CbHBxdHBPRHJXdWN0UUphYWhzc3lReUx2YXNiMmY1T1VTb1JHTGZGLUw5MjU4SE9WY292eEVVSjBEMGxaMGNkN3ZUTXA3MlpWTWFUWEhhQXA0NXBlclJiWFhVdmZ2WUhlRjA2RUlUaEZyNElrUUkyeURNUEFWREtNLWZqSjF5NDg4VFVTWTRfc2VFVzlGREpEakRlQUVFQw?oc=5",
-        "source": "01net",
-        "published": "2026-12-31T10:00:00-07:00",
+        "title": "Brookfield stock: CDK completes recapitalization with lender support",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVzg4X0VHY0U3Uk9nMm1jbkpkbXNjaFhzTkxVeEhyU2lSbVZNNmRlQXd5alBjQlZjY0pJVUdsMHdsLWM3VUFhdzJoeDJKNnV6WTRITlRGV0c3X054MEhiZm1fdzdzc2lsOWh1YlFzNVhKcHdOaXVhQW1kMENXQTNGeXFaUnRmc2tkYzNxR0I5cnVqQ0ZTcHRHV1RiVXp3aWxBRVR4QTFyVUdXZzNoam9MLXhwLVpVNXlZQWVqSGRKa0NPSXNMWkVOV25B?oc=5",
+        "source": "AD HOC NEWS",
+        "published": "2027-01-02T02:39:03-07:00",
         "summary": ""
       },
       {
-        "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue - dealers fight back with bot-detection software",
-        "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZXNzbEUtQk1jV0ZvYTBQR09jQjUwNjgyeERUN0pGTVFXeXNVYzdHYi1KOG9jUVkwRVo4Q0psU3JHNDVpWU9NdkxPNnhHVUd3eVBxcjRoOEtsZUZwcjMyVDBjTEZ4WnR0US1NT0pfakMtWlRsSEF3b01TWWlIbkpGZG5nOFdJYXI5TkZjWU1mVnNZSGpVd2xhOEFiLUJMbnNfNlp2NnFZbDlJTEQ5MHJoZUttb1Fwa0ROSzRNdkF1Z0FyamNFR21CLTczc1BQM05JWnJRVWlZN0ZLb05wQmp4bkNRS0duclhnYkV0eGZCTVZJdlY1SHVVckxzYWxCaWtfVm9IdEJ6REJwMFhWQWxkck9fM3dhV0Y4YWJuc2FTajdBbEliTjFvaFl3ckFUNmVUMkd6TkJ4XzRWM0dD?oc=5",
-        "source": "Tom's Hardware",
-        "published": "2027-01-01T05:20:00-07:00",
+        "title": "How car buyers are using AI bots to dodge dealer add-ons and showroom traps and what software companies a",
+        "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQakdpYjN6amt4WmJxOV83SWNlZzVJUE82S2pnVFQ1NXU5VmQ5UHpzdzA5UGdrX29ORjQ0OVBjRk10cUFRaGdlM3BGYS1sbnJFaU8xaVVXcWREdzFPcVY0X2Rfc3EwaVJFNng3U2NadkFFNkZ3WHB5aTRlNmk4cHpUSFRCYkVhcWxvRmszNkVIU2JEUWpUWTlyVnN6c2tUWnZNRGJXZERsMVpUZU90Ti12YjFFTXdWVVVZNTd4MUM1VVVWdWVDaFVzc0t3VDlUNUpONFI5cXZUYlZVbHhKUUphQVZZemo4TWRLT05MQ19oQkxNUDFhZEhVYzhKY0hRemZzYzl5d3U0bEEzZ1FyT2I2LWx0Sm9QSVB2c0pENlpsbl8yNThPSFFYM0N6c1ZEWGxWOGppc9IBugJBVV95cUxOa2djcUx5QmFMT1J0U1NNVjduaDVuUTdQOE5jZGhWQzFob0lBMFBmMXJvWWxaY1JRUUE1dkxBdnh4cnE0RTlnTWQ3emJ5WXZDM2trbkVabUdJT3hUbXZPVEhMaENNb0VGOHRMZHlKaG9MeUpNeV9HQzFYWUlCSTRZVi16bEN5RTJVbDhVYmI0U1lLZGdZTXp4TWUwN3QycVBnWk5Ub2p2YWIxbnJKSFJzQktUa1owUUdQWlhvV1VYMjhLSTlYaDVrVktsY0FQUENlZjIyNkJhaDFUYXVXUHc1dXgxb3pMdVZXQlJpRndXMXVlQVB5TFdaT3BKb215cEcwMnRHSlNXNGJDX2lkZHZDZ3FMd205TzlZa1lLVGo0Z19INU54Q3B2UzM5Q09lUDVHbVNfRHgwV1BnUQ?oc=5",
+        "source": "The Times of India",
+        "published": "2027-01-02T04:31:00-07:00",
         "summary": ""
       },
       {
-        "title": "Single-point dealer’s homegrown AI adds $1,900 in front-end gross per car",
-        "link": "https://news.dealershipguy.com/p/single-point-dealer-s-homegrown-ai-lifts-used-gross-135-5",
-        "source": "Dealership Guy",
-        "published": "2027-01-01T02:05:00-07:00",
-        "summary": "Front-end gross per car was between break-even and $500 before the tool went live."
-      },
-      {
-        "title": "JD Power finds vehicle app satisfaction declining despite increased engagement among ICE owners",
-        "link": "https://news.dealershipguy.com/p/jd-power-finds-vehicle-app-satisfaction-declining-despite-increased-engagement-among-ice-owners",
-        "source": "Dealership Guy",
-        "published": "2027-01-01T01:59:00-07:00",
-        "summary": "Falling app satisfaction puts vehicle connectivity and customer experience in focus for dealers…"
+        "title": "AI car buying agents arrive to haggle with dealers",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckVtNHV4WmxGd1I5dlBKenduQlhqQllTTDZJeUp5LVJlanFYV0wyWmVHY05tSlQxYnpLaG51NTNMLVpNTGx1ZFR1MEZWaDc5RjJSZktPd2QtQkxRaDdlMHhqcXFtUVR1dy13cU5jT1VQZjRSb3VhNXYtLW1NNVcxZkpDdUlubzQ5T1NRMHp5N2JHSjUxRF8zTnNPYkdnZw?oc=5",
+        "source": "Pasquale Pillitteri",
+        "published": "2027-01-02T07:20:24-07:00",
+        "summary": ""
       }
     ],
     "auto_industry": [
       {
-        "title": "Colorado launches $3,000 EV rebate lottery as states to fill gap",
-        "link": "https://news.dealershipguy.com/p/colorado-launches-3-000-ev-rebate-lottery-as-states-to-fill-gap",
+        "title": "Best of 2026: Dealers say brokers crush profits + Mark Miller Subaru launches Carvana-style option",
+        "link": "https://news.dealershipguy.com/p/best-of-2026-dealers-say-brokers-crush-profits-mark-miller-subaru-launches-carvana-style-option",
         "source": "Dealership Guy",
-        "published": "2027-01-01T01:00:00-07:00",
-        "summary": "New state incentives could help dealers attract buyers after federal credits expire…"
+        "published": "2027-01-02T04:15:00-07:00",
+        "summary": "Plus, FTC sends $19M in refunds to Leader customers…"
       },
       {
-        "title": "Trump raises tariff on Canadian cars and SUVs to 35%, and parts are included",
-        "link": "https://www.cbtnews.com/canada-35-percent-auto-tariff/",
-        "source": "CBT News",
-        "published": "2026-12-31T17:03:33-07:00",
-        "summary": "On the Dash: The U.S. tariff on Canadian passenger vehicles is going from 25% to 35%, below the 50% President…"
-      },
-      {
-        "title": "Honda Stock And Toyota Shares As 35% Auto Tariffs Reshape US Imports",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT3ZDdzVLU1A0MlBYX0txbVRNYWdaalBqY2JlYTJraTIyX1lfMnRjNjZzV3ppZkFuWm95cEU3cjhLOTFhNjNxVlFBLTB0WTVXakZ0OW5HUE01dmJtSW1KS25GdGdsNnpVZVFZbUlNLTlicWFhTnNadlJXSS1qeWc2b1hpeEpOY25FSklPRVJvWmkyV2FqR2dkV2RGRWM1OFZOVzFHd2ZfSnlZbmJMeTloTkFlS3dxdzZBNzdWYnJwbDdQQThFMU9UN0FsWVVfOHNkOVHSAdcBQVVfeXFMT0RIamRSOGUxMnNsbHlWTzVQXzdWY0h0WHFSaGJfa3AyeUQ3SnRVbDBfUzB5RVo5T25qbXhPWVpEQmhWZTN6Si1KcTlndVk3Z1FTRmxEREc4MWJDRXYtVUMwRUJpSVJpRlhuZklkYWdLQkZtOWw4bmZlUjg1c2VaZ19xVHRfQndKc2FXS1VxSDNFQ1B1WFByS3VBb1hHOUFoeEl3VU1NRlJyRm9mWUw2Q0ROcmRoUEF0NFg5NVVfcWo2aVA4RUZnTHJDeVhfeFk2bV9PcVF1b1U?oc=5",
-        "source": "Simply Wall St",
-        "published": "2026-12-31T18:11:59-07:00",
-        "summary": ""
-      },
-      {
-        "title": "Trump offers automakers lower tariffs on Canadian cars if they expand US factories and buy more American parts",
-        "link": "https://www.msn.com/en-ca/news/other/trump-offers-automakers-lower-tariffs-on-canadian-cars-if-they-expand-us-factories-and-buy-more-american-parts/ar-AA2kINlX",
-        "source": "Trendonomist",
-        "published": "2026-12-31T19:35:55-07:00",
-        "summary": "The tariff on a car built in Ontario could soon depend on what its manufacturer plans to build in the ..."
+        "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+        "link": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+        "source": "CNBC",
+        "published": "2027-01-02T07:44:45-07:00",
+        "summary": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China."
       },
       {
         "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0hHN0d4alAtU2FaRzNWUGFULTdTX2l4NDdBclJBYWpELUtxeU5QM1pqaHBhTWF3SjlFckZPWktJNldRMnVYcVBpWmwzTWJPOUlaV016cjNhbDJ1MXljY1oxQ2tRR2pnRlZ0VW1JRGI3cEdlX0pvcmFEVlF1WWRHVzlnSHEzVFFrS2RhekQweHhSdHJCWnBlYkNuOElKQ1U3SEJDRVRJYlIta0tUc3RLWWxkOW1CTG5yeXpzN01TNUpHeHc0ZGJ5NUI1VWxvZktIVEE?oc=5",
         "source": "Stocktwits",
-        "published": "2026-12-31T17:51:02-07:00",
+        "published": "2027-01-01T09:34:14-07:00",
         "summary": ""
+      },
+      {
+        "title": "Trump Raises Canadian Auto Tariffs to 35%, Raising SUV Prices at Risk",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONEl4MTBzUW00NG93UWt2bHVBTEEzcmRoelBsOFNSSzdMeTJxbFk4d2txellXSEdQUWhpZUEyR0xiTEo5RHlKVjhfZkVTRFVlV2lTMW5JUnJaclVxN1p1MXBlUTRhN181Y2xla0U1SGY5OFlsRDVjMVlXY1c1M3hvUlJPczlDd25ESHAwdjFCa3d1VnAwNkgyLWJyVERXQQ?oc=5",
+        "source": "Autoblog",
+        "published": "2027-01-02T06:15:00-07:00",
+        "summary": ""
+      },
+      {
+        "title": "Weekly roundup: Trump signs Chinese vehicle ban, Auto tariffs top $40.4 billion, FTC issues refund checks",
+        "link": "https://www.cbtnews.com/weekly-roundup-trump-signs-chinese-vehicle-ban-auto-tariffs-top-40-4-billion-ftc-issues-refund-checks/",
+        "source": "CBT News",
+        "published": "2027-01-02T03:00:48-07:00",
+        "summary": "b>ICYMI: President Trump signed a law that bans Chinese passenger vehicles through at least 2042. Auto tariffs reached $40.4 billion…"
       }
     ]
   },
-  "tldr": {
-    "subject": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
-    "url": "https://tldr.tech/ai/2027-01-01",
-    "date": "2027-01-01T14:04:50Z",
-    "message_id": "1a2d1914dc8d18eb",
-    "source": "composio"
-  },
+  "tldr": null,
   "tldr_crypto": null,
   "weather": {
-    "headline": "Mostly Sunny",
-    "detail": "Mostly sunny. High near 61, with temperatures falling to around 53 in the afternoon. South southeast wind 1 to 6 mph.",
-    "today_name": "New Year's Day",
-    "high": 61,
-    "low": 31,
-    "tonight": "Partly Cloudy",
-    "tonight_detail": "Partly cloudy, with a low around 31. South southwest wind 2 to 6 mph.",
+    "headline": "Partly Sunny",
+    "detail": "Partly sunny. High near 60, with temperatures falling to around 53 in the afternoon. South wind 5 to 20 mph, with gusts as high as 24 mph.",
+    "today_name": "Today",
+    "high": 60,
+    "low": 35,
+    "tonight": "Mostly Cloudy",
+    "tonight_detail": "Mostly cloudy. Low around 35, with temperatures rising to around 38 overnight. South southeast wind 0 to 10 mph, with gusts as high as 16 mph.",
     "tomorrow": {
-      "name": "Saturday",
-      "short": "Partly Sunny then Slight Chance Light Rain",
-      "temp": 61,
-      "detail": "A slight chance of rain after 5pm. Partly sunny. High near 61, with temperatures falling to around 54 in the afternoon. South wind 5 to 18 mph, with gusts as high as 35 mph. Chance of precipitation is 20%."
+      "name": "Sunday",
+      "short": "Mostly Sunny",
+      "temp": 52,
+      "detail": "Mostly sunny. High near 52, with temperatures falling to around 47 in the afternoon. West wind 6 to 10 mph, with gusts as high as 24 mph."
     },
     "hourly": [
       {
         "time": "9 AM",
-        "temp": 42,
+        "temp": 43,
         "short": "Mostly Sunny",
         "precip": 0
       },
       {
         "time": "12 PM",
-        "temp": 57,
-        "short": "Mostly Sunny",
+        "temp": 58,
+        "short": "Partly Sunny",
         "precip": 0
       },
       {
         "time": "3 PM",
-        "temp": 60,
-        "short": "Mostly Sunny",
-        "precip": 0
+        "temp": 59,
+        "short": "Partly Sunny",
+        "precip": 2
       },
       {
         "time": "6 PM",
         "temp": 50,
-        "short": "Mostly Clear",
-        "precip": 0
+        "short": "Mostly Cloudy",
+        "precip": 6
       },
       {
         "time": "9 PM",
-        "temp": 39,
-        "short": "Mostly Clear",
-        "precip": 0
+        "temp": 45,
+        "short": "Mostly Cloudy",
+        "precip": 8
       }
     ],
     "alerts": [],
@@ -1380,50 +1302,50 @@
     "status": "ok",
     "errors": [],
     "data": {
-      "date": "2027-01-01",
-      "top_line": "Denver is mostly sunny, high 61F and low 31F, with a slight chance of light rain tomorrow. The deal-desk number is the Canada auto tariff: CBT News puts cars and SUVs at 35%, up from 25%, and says parts are included.",
+      "date": "2027-01-02",
+      "top_line": "Denver is partly sunny with a high of 60F. The lead stories are new U.S. and Israeli strikes on Iran, and a California storm that postponed the Rose Bowl.",
       "accountability": {
-        "focus": "Leave the 3:00–3:30 Dealerslink National Meeting with three written lines: the decision, the owner, and the date. If there is no decision, write that and stop.",
+        "focus": "Before the 3pm Nuggets tip, finish one Monday opener: the dealer's words, one gap, one question. Stop after that note.",
         "notes": [
           "No open loops are on the list."
         ]
       },
       "ai_fluency_drill": {
-        "concept": "Word budget",
-        "why_it_matters": "A follow-up gets worse as it gets longer. Put a hard word cap in the prompt and tell the agent to delete extra facts instead of squeezing them in with commas. One idea that fits is the finished note.",
-        "practical_example": "After a short call, use this prompt: write at most 40 words, include the ask and the date, and delete any recap of what was said. If the ask and the date do not both fit, cut background first. Never cut the date to keep a recap.",
-        "tiny_try": "Write a two-sentence fake recap, run that prompt, and count the words. If the result restates the call before the ask, run it once more with the line: delete the recap and do not replace it."
+        "concept": "Mirror, gap, ask",
+        "why_it_matters": "A dealer note fails when it opens with the product. Lock the reply to three beats: mirror the complaint in the dealer's words, name one gap, then ask one question. An agent will pitch unless the shape is the instruction.",
+        "practical_example": "Prompt: A GM said brokers are eating front-end gross. Write three sentences. Sentence one mirrors that complaint and adds nothing. Sentence two names one gap: he cannot see the broker number before the deal. Sentence three asks if he wants a 15-minute look. No product name before sentence three. No statistic.",
+        "tiny_try": "Take one sentence a dealer actually sent you. Produce only the three beats. If sentence two names a feature, delete it and write the gap again."
       },
       "business_opportunity_lens": [
         {
-          "label": "CDK recap closed",
-          "signal": "Ad Hoc News, citing CDK Global: Brookfield supported a CDK recapitalization that completed on December 31, with a significant majority of CDK's lenders involved.",
-          "source_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/brookfield-stock-cdk-completes-recapitalization-with-sponsor-support/70716519",
-          "application": "On a CDK conversation, the usable fact is that the recap closed with lender and sponsor support. Ask for the store's contract date. Do not say pricing or ownership changed. This article does not say that."
+          "label": "Broker gross",
+          "signal": "Dealership Guy's best-of headline says dealers say brokers crush profits, and that Mark Miller Subaru launched a Carvana-style option. The summary adds that the FTC sent $19M in refunds to Leader customers.",
+          "source_url": "https://news.dealershipguy.com/p/best-of-2026-dealers-say-brokers-crush-profits-mark-miller-subaru-launches-carvana-style-option",
+          "application": "Ask one store which problem is live: broker deals cutting gross, or shoppers who want a pickup-style online path. Do not quote the $19M refund as if it were their store."
         },
         {
-          "label": "Store-built gross tool",
-          "signal": "Dealership Guy headline: a single-point store's homegrown AI added $1,900 in front-end gross per car. The summary only says gross was break-even to $500 before the tool went live.",
-          "source_url": "https://news.dealershipguy.com/p/single-point-dealer-s-homegrown-ai-lifts-used-gross-135-5",
-          "application": "This is a build-versus-buy objection, not a benchmark. Ask what the tool prices and who maintains it. Do not tell a dealer that $1,900 is a normal result."
+          "label": "China ban clock",
+          "signal": "CBT News says Trump signed a law banning Chinese passenger vehicles through at least 2042, and that auto tariffs reached $40.4 billion. It is a weekly roundup, so those two clauses are the usable facts.",
+          "source_url": "https://www.cbtnews.com/weekly-roundup-trump-signs-chinese-vehicle-ban-auto-tariffs-top-40-4-billion-ftc-issues-refund-checks/",
+          "application": "For a store with import inventory, ask whether they have priced against a ban that runs to 2042. Leave the Canadian tariff headline out of this note."
         },
         {
-          "label": "Colorado EV lottery",
-          "signal": "Dealership Guy: Colorado launched a $3,000 EV rebate lottery as states move to fill the gap. The summary ties new state incentives to the period after federal credits expire.",
-          "source_url": "https://news.dealershipguy.com/p/colorado-launches-3-000-ev-rebate-lottery-as-states-to-fill-gap",
-          "application": "For a Colorado store, the sayable line is a $3,000 lottery, not a rebate every EV buyer gets. Use it as a January phone opener. Do not promise the payout."
+          "label": "CDK recap",
+          "signal": "The headline says CDK completed a recapitalization with lender support, on a Brookfield stock item. Say that, and do not add a date, a price, or an ownership change.",
+          "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVzg4X0VHY0U3Uk9nMm1jbkpkbXNjaFhzTkxVeEhyU2lSbVZNNmRlQXd5alBjQlZjY0pJVUdsMHdsLWM3VUFhdzJoeDJKNnV6WTRITlRGV0c3X054MEhiZm1fdzdzc2lsOWh1YlFzNVhKcHdOaXVhQW1kMENXQTNGeXFaUnRmc2tkYzNxR0I5cnVqQ0ZTcHRHV1RiVXp3aWxBRVR4QTFyVUdXZzNoam9MLXhwLVpVNXlZQWVqSGRKa0NPSXNMWkVOV25B?oc=5",
+          "application": "If a store is on CDK, ask whether their support contact changed after the recap. Do not say pricing or the contract changed. This item does not say that."
         }
       ],
       "ai_agents_radar": [
         {
-          "headline": "Buyers' AI agents are negotiating at the desk",
-          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZXNzbEUtQk1jV0ZvYTBQR09jQjUwNjgyeERUN0pGTVFXeXNVYzdHYi1KOG9jUVkwRVo4Q0psU3JHNDVpWU9NdkxPNnhHVUd3eVBxcjRoOEtsZUZwcjMyVDBjTEZ4WnR0US1NT0pfakMtWlRsSEF3b01TWWlIbkpGZG5nOFdJYXI5TkZjWU1mVnNZSGpVd2xhOEFiLUJMbnNfNlp2NnFZbDlJTEQ5MHJoZUttb1Fwa0ROSzRNdkF1Z0FyamNFR21CLTczc1BQM05JWnJRVWlZN0ZLb05wQmp4bkNRS0duclhnYkV0eGZCTVZJdlY1SHVVckxzYWxCaWtfVm9IdEJ6REJwMFhWQWxkck9fM3dhV0Y4YWJuc2FTajdBbEliTjFvaFl3ckFUNmVUMkd6TkJ4XzRWM0dD?oc=5",
-          "takeaway": "The headline says shoppers' agents are cutting potential upsells and that dealers are answering with bot-detection software. The product point is who may negotiate and what a manager still has to approve. Do not add a feature the headline does not name."
+          "headline": "AI car buying agents arrive to haggle with dealers",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckVtNHV4WmxGd1I5dlBKenduQlhqQllTTDZJeUp5LVJlanFYV0wyWmVHY05tSlQxYnpLaG51NTNMLVpNTGx1ZFR1MEZWaDc5RjJSZktPd2QtQkxRaDdlMHhqcXFtUVR1dy13cU5jT1VQZjRSb3VhNXYtLW1NNVcxZkpDdUlubzQ5T1NRMHp5N2JHSjUxRF8zTnNPYkdnZw?oc=5",
+          "takeaway": "The headline is the fact: AI car-buying agents are here to haggle with dealers. Ask a desk manager whether a bot is already the one asking for the discount. Do not name a product."
         }
       ],
       "process_improvement_radar": [
-        "On a Canadian-built unit, write two facts from CBT News and stop: the tariff goes from 25% to 35%, and parts are included. A lower rate if automakers expand US factories is a different article (Trendonomist). Do not put that exception in the CBT sentence.",
-        "If a store brings up the vehicle app, Dealership Guy's JD Power item says satisfaction is falling even while ICE owners engage more. Say that, then ask which app task they want done. Do not treat more engagement as the win."
+        "Write the Monday opener before the Nuggets tip at 3pm MT. The Avalanche plays at 8pm. Do not start that note after the first game.",
+        "One store, one question, then stop. A second store is a different pass, not a longer Saturday."
       ]
     }
   },
@@ -1436,37 +1358,6 @@
       "google": "ok"
     },
     "notes": [],
-    "events": [
-      {
-        "start": "2026-12-21T00:00:00-07:00",
-        "end": "2027-01-02T00:00:00-07:00",
-        "all_day": true,
-        "time": "All day",
-        "title": "Vacation",
-        "location": "Microsoft Teams Meeting",
-        "tag": "Work",
-        "source": "outlook"
-      },
-      {
-        "start": "2027-01-01T00:00:00-07:00",
-        "end": "2027-01-02T00:00:00-07:00",
-        "all_day": true,
-        "time": "All day",
-        "title": "New Year's Day",
-        "location": "",
-        "tag": "Personal",
-        "source": "google"
-      },
-      {
-        "start": "2027-01-01T15:00:00-07:00",
-        "end": "2027-01-01T15:30:00-07:00",
-        "all_day": false,
-        "time": "3:00–3:30 PM",
-        "title": "Dealerslink National Meeting",
-        "location": "",
-        "tag": "Work",
-        "source": "outlook"
-      }
-    ]
+    "events": []
   }
 }
